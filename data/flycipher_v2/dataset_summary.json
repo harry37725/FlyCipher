@@ -1,0 +1,57 @@
+{
+  "dataset_version": "2.0",
+  "seed": 20261219,
+  "encryption": "random monoalphabetic substitution",
+  "key_scope": "one independent key per passage episode",
+  "support_fraction_target": 0.35,
+  "query_plaintext_separated": true,
+  "splits": {
+    "train": {
+      "episodes": 60,
+      "categories": {
+        "engineering": 15,
+        "everyday": 7,
+        "history": 8,
+        "literature": 11,
+        "philosophy": 8,
+        "science": 11
+      },
+      "support_letters": 13261,
+      "query_letters": 24273
+    },
+    "validation": {
+      "episodes": 10,
+      "categories": {
+        "engineering": 2,
+        "everyday": 2,
+        "history": 1,
+        "literature": 2,
+        "philosophy": 1,
+        "science": 2
+      },
+      "support_letters": 2171,
+      "query_letters": 3943
+    },
+    "test": {
+      "episodes": 10,
+      "categories": {
+        "engineering": 3,
+        "everyday": 1,
+        "history": 1,
+        "literature": 2,
+        "philosophy": 1,
+        "science": 2
+      },
+      "support_letters": 2212,
+      "query_letters": 4053
+    },
+    "benchmark": {
+      "episodes": 20,
+      "categories": {
+        "old": 20
+      },
+      "support_letters": 4027,
+      "query_letters": 7324
+    }
+  }
+}

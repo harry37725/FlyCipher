@@ -1,0 +1,61 @@
+{
+  "version": "FlyCipher V3",
+  "alphabet": "7-bit ASCII",
+  "alphabet_size": 128,
+  "ascii_min": 0,
+  "ascii_max": 127,
+  "encryption": "random bijective monoalphabetic substitution",
+  "key_scope": "one independent key per episode",
+  "support_fraction": 0.05,
+  "seed": 20261220,
+  "total_passages": 100,
+  "splits": {
+    "train": {
+      "episodes": 60,
+      "support_characters": 2286,
+      "query_characters": 43518,
+      "categories": {
+        "engineering": 15,
+        "everyday": 7,
+        "history": 6,
+        "literature": 12,
+        "philosophy": 9,
+        "science": 11
+      }
+    },
+    "validation": {
+      "episodes": 10,
+      "support_characters": 389,
+      "query_characters": 7346,
+      "categories": {
+        "engineering": 3,
+        "everyday": 2,
+        "history": 3,
+        "literature": 1,
+        "philosophy": 1
+      }
+    },
+    "test": {
+      "episodes": 10,
+      "support_characters": 389,
+      "query_characters": 7381,
+      "categories": {
+        "engineering": 2,
+        "everyday": 1,
+        "history": 1,
+        "literature": 2,
+        "science": 4
+      }
+    },
+    "benchmark": {
+      "episodes": 20,
+      "support_characters": 672,
+      "query_characters": 12804,
+      "categories": {
+        "old": 20
+      }
+    }
+  },
+  "key_storage": "keys are not stored in dataset files",
+  "query_labels_storage": "separate query_labels.jsonl file"
+}

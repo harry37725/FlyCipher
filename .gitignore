@@ -1,0 +1,69 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Raw FlyWire datasets
+*.feather
+*.parquet
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.arrow
+
+# Model checkpoints and weights
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.pkl
+*.pickle
+*.joblib
+
+# Generated experiment outputs
+results/
+outputs/
+checkpoints/
+runs/
+wandb/
+
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+# Preserve project datasets and annotations
+!data/
+!data/**/*.feather
+!data/**/*.parquet
+!data/**/*.npy
+!data/**/*.npz
+!data/**/*.pt
+!data/**/*.pkl
+!data/**/*.pickle
+!annotations/
+!annotations/**/*.tsv

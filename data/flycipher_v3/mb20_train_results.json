@@ -1,0 +1,3107 @@
+{
+  "experiment": "FlyCipher V3 MB-2.0",
+  "description": "Persistent symbol-level associative memory trained on support ciphertext/plaintext pairs.",
+  "protocol": {
+    "episodes_evaluated": 60,
+    "workers": 10,
+    "active_kc": 48,
+    "seed": 42,
+    "representation": "context-independent single-symbol encoding",
+    "learning": "Hebbian-style averaged association",
+    "query_plaintext_loaded_during_prediction": false,
+    "query_labels_loaded_during_prediction": false,
+    "substitution_key_loaded": false,
+    "query_labels_loaded_after_predictions": true
+  },
+  "summary": {
+    "kc": {
+      "episodes": 60,
+      "micro_accuracy": 0.8338848292660508,
+      "mean_episode_accuracy": 0.8333044172819267,
+      "exact_episodes": 0,
+      "exact_episode_rate": 0.0,
+      "total_characters": 43518,
+      "correct_characters": 36289
+    },
+    "mbon": {
+      "episodes": 60,
+      "micro_accuracy": 0.512178868514178,
+      "mean_episode_accuracy": 0.5123831013952874,
+      "exact_episodes": 0,
+      "exact_episode_rate": 0.0,
+      "total_characters": 43518,
+      "correct_characters": 22289
+    },
+    "direct": {
+      "episodes": 60,
+      "micro_accuracy": 0.8338848292660508,
+      "mean_episode_accuracy": 0.8333044172819267,
+      "exact_episodes": 0,
+      "exact_episode_rate": 0.0,
+      "total_characters": 43518,
+      "correct_characters": 36289
+    }
+  },
+  "episodes": [
+    {
+      "episode_id": "train__001",
+      "split": "train",
+      "query_length": 722,
+      "support_length": 38,
+      "query_symbol_coverage": 0.4473684210526316,
+      "query_char_coverage": 0.8462603878116344,
+      "unseen_query_symbols": 21,
+      "scores": {
+        "kc": {
+          "characters": 722,
+          "correct": 611,
+          "accuracy": 0.8462603878116344,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 722,
+          "correct": 178,
+          "accuracy": 0.24653739612188366,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 722,
+          "correct": 611,
+          "accuracy": 0.8462603878116344,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 111,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 111,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 111,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 17,
+        "mbon_outputs": 17,
+        "direct_mapping_size": 17
+      }
+    },
+    {
+      "episode_id": "train__002",
+      "split": "train",
+      "query_length": 768,
+      "support_length": 40,
+      "query_symbol_coverage": 0.625,
+      "query_char_coverage": 0.8385416666666666,
+      "unseen_query_symbols": 12,
+      "scores": {
+        "kc": {
+          "characters": 768,
+          "correct": 644,
+          "accuracy": 0.8385416666666666,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 768,
+          "correct": 355,
+          "accuracy": 0.4622395833333333,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 768,
+          "correct": 644,
+          "accuracy": 0.8385416666666666,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 124,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 124,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 124,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 20,
+        "mbon_outputs": 20,
+        "direct_mapping_size": 20
+      }
+    },
+    {
+      "episode_id": "train__003",
+      "split": "train",
+      "query_length": 779,
+      "support_length": 41,
+      "query_symbol_coverage": 0.5,
+      "query_char_coverage": 0.8754813863928113,
+      "unseen_query_symbols": 17,
+      "scores": {
+        "kc": {
+          "characters": 779,
+          "correct": 682,
+          "accuracy": 0.8754813863928113,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 779,
+          "correct": 434,
+          "accuracy": 0.5571245186136072,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 779,
+          "correct": 682,
+          "accuracy": 0.8754813863928113,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 97,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 97,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 97,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 17,
+        "mbon_outputs": 17,
+        "direct_mapping_size": 17
+      }
+    },
+    {
+      "episode_id": "train__004",
+      "split": "train",
+      "query_length": 766,
+      "support_length": 40,
+      "query_symbol_coverage": 0.46153846153846156,
+      "query_char_coverage": 0.8590078328981723,
+      "unseen_query_symbols": 21,
+      "scores": {
+        "kc": {
+          "characters": 766,
+          "correct": 658,
+          "accuracy": 0.8590078328981723,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 766,
+          "correct": 382,
+          "accuracy": 0.49869451697127937,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 766,
+          "correct": 658,
+          "accuracy": 0.8590078328981723,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 108,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 108,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 108,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 18,
+        "mbon_outputs": 18,
+        "direct_mapping_size": 18
+      }
+    },
+    {
+      "episode_id": "train__005",
+      "split": "train",
+      "query_length": 778,
+      "support_length": 41,
+      "query_symbol_coverage": 0.47058823529411764,
+      "query_char_coverage": 0.8727506426735219,
+      "unseen_query_symbols": 18,
+      "scores": {
+        "kc": {
+          "characters": 778,
+          "correct": 679,
+          "accuracy": 0.8727506426735219,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 778,
+          "correct": 494,
+          "accuracy": 0.6349614395886889,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 778,
+          "correct": 679,
+          "accuracy": 0.8727506426735219,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 99,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 99,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 99,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 16,
+        "mbon_outputs": 16,
+        "direct_mapping_size": 16
+      }
+    },
+    {
+      "episode_id": "train__006",
+      "split": "train",
+      "query_length": 693,
+      "support_length": 36,
+      "query_symbol_coverage": 0.5,
+      "query_char_coverage": 0.8686868686868687,
+      "unseen_query_symbols": 17,
+      "scores": {
+        "kc": {
+          "characters": 693,
+          "correct": 602,
+          "accuracy": 0.8686868686868687,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 693,
+          "correct": 421,
+          "accuracy": 0.6075036075036075,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 693,
+          "correct": 602,
+          "accuracy": 0.8686868686868687,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 91,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 91,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 91,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 18,
+        "mbon_outputs": 18,
+        "direct_mapping_size": 18
+      }
+    },
+    {
+      "episode_id": "train__007",
+      "split": "train",
+      "query_length": 686,
+      "support_length": 36,
+      "query_symbol_coverage": 0.53125,
+      "query_char_coverage": 0.8454810495626822,
+      "unseen_query_symbols": 15,
+      "scores": {
+        "kc": {
+          "characters": 686,
+          "correct": 580,
+          "accuracy": 0.8454810495626822,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 686,
+          "correct": 421,
+          "accuracy": 0.6137026239067055,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 686,
+          "correct": 580,
+          "accuracy": 0.8454810495626822,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 106,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 106,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 106,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 18,
+        "mbon_outputs": 18,
+        "direct_mapping_size": 18
+      }
+    },
+    {
+      "episode_id": "train__008",
+      "split": "train",
+      "query_length": 701,
+      "support_length": 37,
+      "query_symbol_coverage": 0.5757575757575758,
+      "query_char_coverage": 0.9001426533523538,
+      "unseen_query_symbols": 14,
+      "scores": {
+        "kc": {
+          "characters": 701,
+          "correct": 631,
+          "accuracy": 0.9001426533523538,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 701,
+          "correct": 445,
+          "accuracy": 0.6348074179743224,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 701,
+          "correct": 631,
+          "accuracy": 0.9001426533523538,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 70,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 70,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 70,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 19,
+        "mbon_outputs": 19,
+        "direct_mapping_size": 19
+      }
+    },
+    {
+      "episode_id": "train__009",
+      "split": "train",
+      "query_length": 729,
+      "support_length": 38,
+      "query_symbol_coverage": 0.5135135135135135,
+      "query_char_coverage": 0.8765432098765432,
+      "unseen_query_symbols": 18,
+      "scores": {
+        "kc": {
+          "characters": 729,
+          "correct": 639,
+          "accuracy": 0.8765432098765432,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 729,
+          "correct": 540,
+          "accuracy": 0.7407407407407407,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 729,
+          "correct": 639,
+          "accuracy": 0.8765432098765432,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 90,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 90,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 90,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 20,
+        "mbon_outputs": 20,
+        "direct_mapping_size": 20
+      }
+    },
+    {
+      "episode_id": "train__010",
+      "split": "train",
+      "query_length": 743,
+      "support_length": 39,
+      "query_symbol_coverage": 0.45714285714285713,
+      "query_char_coverage": 0.8263795423956931,
+      "unseen_query_symbols": 19,
+      "scores": {
+        "kc": {
+          "characters": 743,
+          "correct": 614,
+          "accuracy": 0.8263795423956931,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 743,
+          "correct": 379,
+          "accuracy": 0.5100942126514132,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 743,
+          "correct": 614,
+          "accuracy": 0.8263795423956931,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 129,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 129,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 129,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 16,
+        "mbon_outputs": 16,
+        "direct_mapping_size": 16
+      }
+    },
+    {
+      "episode_id": "train__011",
+      "split": "train",
+      "query_length": 732,
+      "support_length": 39,
+      "query_symbol_coverage": 0.4864864864864865,
+      "query_char_coverage": 0.8524590163934426,
+      "unseen_query_symbols": 19,
+      "scores": {
+        "kc": {
+          "characters": 732,
+          "correct": 624,
+          "accuracy": 0.8524590163934426,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 732,
+          "correct": 395,
+          "accuracy": 0.5396174863387978,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 732,
+          "correct": 624,
+          "accuracy": 0.8524590163934426,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 108,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 108,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 108,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 19,
+        "mbon_outputs": 19,
+        "direct_mapping_size": 19
+      }
+    },
+    {
+      "episode_id": "train__012",
+      "split": "train",
+      "query_length": 778,
+      "support_length": 41,
+      "query_symbol_coverage": 0.5483870967741935,
+      "query_char_coverage": 0.903598971722365,
+      "unseen_query_symbols": 14,
+      "scores": {
+        "kc": {
+          "characters": 778,
+          "correct": 703,
+          "accuracy": 0.903598971722365,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 778,
+          "correct": 398,
+          "accuracy": 0.5115681233933161,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 778,
+          "correct": 703,
+          "accuracy": 0.903598971722365,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 75,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 75,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 75,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 19,
+        "mbon_outputs": 19,
+        "direct_mapping_size": 19
+      }
+    },
+    {
+      "episode_id": "train__013",
+      "split": "train",
+      "query_length": 766,
+      "support_length": 40,
+      "query_symbol_coverage": 0.48484848484848486,
+      "query_char_coverage": 0.8655352480417755,
+      "unseen_query_symbols": 17,
+      "scores": {
+        "kc": {
+          "characters": 766,
+          "correct": 663,
+          "accuracy": 0.8655352480417755,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 766,
+          "correct": 458,
+          "accuracy": 0.597911227154047,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 766,
+          "correct": 663,
+          "accuracy": 0.8655352480417755,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 103,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 103,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 103,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 17,
+        "mbon_outputs": 17,
+        "direct_mapping_size": 17
+      }
+    },
+    {
+      "episode_id": "train__014",
+      "split": "train",
+      "query_length": 668,
+      "support_length": 35,
+      "query_symbol_coverage": 0.5151515151515151,
+      "query_char_coverage": 0.8458083832335329,
+      "unseen_query_symbols": 16,
+      "scores": {
+        "kc": {
+          "characters": 668,
+          "correct": 565,
+          "accuracy": 0.8458083832335329,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 668,
+          "correct": 517,
+          "accuracy": 0.7739520958083832,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 668,
+          "correct": 565,
+          "accuracy": 0.8458083832335329,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 103,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 103,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 103,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 18,
+        "mbon_outputs": 18,
+        "direct_mapping_size": 18
+      }
+    },
+    {
+      "episode_id": "train__015",
+      "split": "train",
+      "query_length": 682,
+      "support_length": 36,
+      "query_symbol_coverage": 0.4117647058823529,
+      "query_char_coverage": 0.7580645161290323,
+      "unseen_query_symbols": 20,
+      "scores": {
+        "kc": {
+          "characters": 682,
+          "correct": 517,
+          "accuracy": 0.7580645161290323,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 682,
+          "correct": 259,
+          "accuracy": 0.37976539589442815,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 682,
+          "correct": 517,
+          "accuracy": 0.7580645161290323,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 165,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 165,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 165,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 17,
+        "mbon_outputs": 17,
+        "direct_mapping_size": 17
+      }
+    },
+    {
+      "episode_id": "train__016",
+      "split": "train",
+      "query_length": 776,
+      "support_length": 41,
+      "query_symbol_coverage": 0.43243243243243246,
+      "query_char_coverage": 0.8324742268041238,
+      "unseen_query_symbols": 21,
+      "scores": {
+        "kc": {
+          "characters": 776,
+          "correct": 646,
+          "accuracy": 0.8324742268041238,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 776,
+          "correct": 323,
+          "accuracy": 0.4162371134020619,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 776,
+          "correct": 646,
+          "accuracy": 0.8324742268041238,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 130,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 130,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 130,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 18,
+        "mbon_outputs": 18,
+        "direct_mapping_size": 18
+      }
+    },
+    {
+      "episode_id": "train__017",
+      "split": "train",
+      "query_length": 739,
+      "support_length": 39,
+      "query_symbol_coverage": 0.5454545454545454,
+      "query_char_coverage": 0.8457374830852503,
+      "unseen_query_symbols": 15,
+      "scores": {
+        "kc": {
+          "characters": 739,
+          "correct": 625,
+          "accuracy": 0.8457374830852503,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 739,
+          "correct": 382,
+          "accuracy": 0.516914749661705,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 739,
+          "correct": 625,
+          "accuracy": 0.8457374830852503,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 114,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 114,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 114,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 19,
+        "mbon_outputs": 19,
+        "direct_mapping_size": 19
+      }
+    },
+    {
+      "episode_id": "train__018",
+      "split": "train",
+      "query_length": 756,
+      "support_length": 40,
+      "query_symbol_coverage": 0.5128205128205128,
+      "query_char_coverage": 0.8148148148148148,
+      "unseen_query_symbols": 19,
+      "scores": {
+        "kc": {
+          "characters": 756,
+          "correct": 616,
+          "accuracy": 0.8148148148148148,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 756,
+          "correct": 482,
+          "accuracy": 0.6375661375661376,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 756,
+          "correct": 616,
+          "accuracy": 0.8148148148148148,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 140,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 140,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 140,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 20,
+        "mbon_outputs": 20,
+        "direct_mapping_size": 20
+      }
+    },
+    {
+      "episode_id": "train__019",
+      "split": "train",
+      "query_length": 662,
+      "support_length": 35,
+      "query_symbol_coverage": 0.45161290322580644,
+      "query_char_coverage": 0.7643504531722054,
+      "unseen_query_symbols": 17,
+      "scores": {
+        "kc": {
+          "characters": 662,
+          "correct": 506,
+          "accuracy": 0.7643504531722054,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 662,
+          "correct": 262,
+          "accuracy": 0.3957703927492447,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 662,
+          "correct": 506,
+          "accuracy": 0.7643504531722054,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 156,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 156,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 156,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 15,
+        "mbon_outputs": 15,
+        "direct_mapping_size": 15
+      }
+    },
+    {
+      "episode_id": "train__020",
+      "split": "train",
+      "query_length": 703,
+      "support_length": 37,
+      "query_symbol_coverage": 0.5,
+      "query_char_coverage": 0.8349928876244666,
+      "unseen_query_symbols": 15,
+      "scores": {
+        "kc": {
+          "characters": 703,
+          "correct": 587,
+          "accuracy": 0.8349928876244666,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 703,
+          "correct": 487,
+          "accuracy": 0.6927453769559033,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 703,
+          "correct": 587,
+          "accuracy": 0.8349928876244666,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 116,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 116,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 116,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 16,
+        "mbon_outputs": 16,
+        "direct_mapping_size": 16
+      }
+    },
+    {
+      "episode_id": "train__021",
+      "split": "train",
+      "query_length": 680,
+      "support_length": 36,
+      "query_symbol_coverage": 0.4375,
+      "query_char_coverage": 0.7823529411764706,
+      "unseen_query_symbols": 18,
+      "scores": {
+        "kc": {
+          "characters": 680,
+          "correct": 532,
+          "accuracy": 0.7823529411764706,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 680,
+          "correct": 221,
+          "accuracy": 0.325,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 680,
+          "correct": 532,
+          "accuracy": 0.7823529411764706,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 148,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 148,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 148,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 15,
+        "mbon_outputs": 15,
+        "direct_mapping_size": 15
+      }
+    },
+    {
+      "episode_id": "train__022",
+      "split": "train",
+      "query_length": 688,
+      "support_length": 36,
+      "query_symbol_coverage": 0.39473684210526316,
+      "query_char_coverage": 0.7311046511627907,
+      "unseen_query_symbols": 23,
+      "scores": {
+        "kc": {
+          "characters": 688,
+          "correct": 503,
+          "accuracy": 0.7311046511627907,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 688,
+          "correct": 477,
+          "accuracy": 0.6933139534883721,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 688,
+          "correct": 503,
+          "accuracy": 0.7311046511627907,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 185,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 185,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 185,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 15,
+        "mbon_outputs": 15,
+        "direct_mapping_size": 15
+      }
+    },
+    {
+      "episode_id": "train__023",
+      "split": "train",
+      "query_length": 765,
+      "support_length": 40,
+      "query_symbol_coverage": 0.42424242424242425,
+      "query_char_coverage": 0.7699346405228759,
+      "unseen_query_symbols": 19,
+      "scores": {
+        "kc": {
+          "characters": 765,
+          "correct": 589,
+          "accuracy": 0.7699346405228759,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 765,
+          "correct": 460,
+          "accuracy": 0.6013071895424836,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 765,
+          "correct": 589,
+          "accuracy": 0.7699346405228759,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 176,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 176,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 176,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 15,
+        "mbon_outputs": 15,
+        "direct_mapping_size": 15
+      }
+    },
+    {
+      "episode_id": "train__024",
+      "split": "train",
+      "query_length": 724,
+      "support_length": 38,
+      "query_symbol_coverage": 0.4722222222222222,
+      "query_char_coverage": 0.8273480662983426,
+      "unseen_query_symbols": 19,
+      "scores": {
+        "kc": {
+          "characters": 724,
+          "correct": 599,
+          "accuracy": 0.8273480662983426,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 724,
+          "correct": 290,
+          "accuracy": 0.4005524861878453,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 724,
+          "correct": 599,
+          "accuracy": 0.8273480662983426,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 125,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 125,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 125,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 18,
+        "mbon_outputs": 18,
+        "direct_mapping_size": 18
+      }
+    },
+    {
+      "episode_id": "train__025",
+      "split": "train",
+      "query_length": 742,
+      "support_length": 39,
+      "query_symbol_coverage": 0.47058823529411764,
+      "query_char_coverage": 0.7695417789757413,
+      "unseen_query_symbols": 18,
+      "scores": {
+        "kc": {
+          "characters": 742,
+          "correct": 571,
+          "accuracy": 0.7695417789757413,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 742,
+          "correct": 102,
+          "accuracy": 0.13746630727762804,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 742,
+          "correct": 571,
+          "accuracy": 0.7695417789757413,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 171,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 171,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 171,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 17,
+        "mbon_outputs": 17,
+        "direct_mapping_size": 17
+      }
+    },
+    {
+      "episode_id": "train__026",
+      "split": "train",
+      "query_length": 694,
+      "support_length": 36,
+      "query_symbol_coverage": 0.45714285714285713,
+      "query_char_coverage": 0.7867435158501441,
+      "unseen_query_symbols": 19,
+      "scores": {
+        "kc": {
+          "characters": 694,
+          "correct": 546,
+          "accuracy": 0.7867435158501441,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 694,
+          "correct": 144,
+          "accuracy": 0.207492795389049,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 694,
+          "correct": 546,
+          "accuracy": 0.7867435158501441,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 148,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 148,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 148,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 18,
+        "mbon_outputs": 18,
+        "direct_mapping_size": 18
+      }
+    },
+    {
+      "episode_id": "train__027",
+      "split": "train",
+      "query_length": 666,
+      "support_length": 35,
+      "query_symbol_coverage": 0.5806451612903226,
+      "query_char_coverage": 0.8843843843843844,
+      "unseen_query_symbols": 13,
+      "scores": {
+        "kc": {
+          "characters": 666,
+          "correct": 589,
+          "accuracy": 0.8843843843843844,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 666,
+          "correct": 433,
+          "accuracy": 0.6501501501501501,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 666,
+          "correct": 589,
+          "accuracy": 0.8843843843843844,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 77,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 77,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 77,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 18,
+        "mbon_outputs": 18,
+        "direct_mapping_size": 18
+      }
+    },
+    {
+      "episode_id": "train__028",
+      "split": "train",
+      "query_length": 743,
+      "support_length": 39,
+      "query_symbol_coverage": 0.45714285714285713,
+      "query_char_coverage": 0.8398384925975774,
+      "unseen_query_symbols": 19,
+      "scores": {
+        "kc": {
+          "characters": 743,
+          "correct": 624,
+          "accuracy": 0.8398384925975774,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 743,
+          "correct": 356,
+          "accuracy": 0.4791386271870794,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 743,
+          "correct": 624,
+          "accuracy": 0.8398384925975774,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 119,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 119,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 119,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 16,
+        "mbon_outputs": 16,
+        "direct_mapping_size": 16
+      }
+    },
+    {
+      "episode_id": "train__029",
+      "split": "train",
+      "query_length": 654,
+      "support_length": 34,
+      "query_symbol_coverage": 0.5454545454545454,
+      "query_char_coverage": 0.8211009174311926,
+      "unseen_query_symbols": 15,
+      "scores": {
+        "kc": {
+          "characters": 654,
+          "correct": 537,
+          "accuracy": 0.8211009174311926,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 654,
+          "correct": 358,
+          "accuracy": 0.5474006116207951,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 654,
+          "correct": 537,
+          "accuracy": 0.8211009174311926,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 117,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 117,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 117,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 18,
+        "mbon_outputs": 18,
+        "direct_mapping_size": 18
+      }
+    },
+    {
+      "episode_id": "train__030",
+      "split": "train",
+      "query_length": 671,
+      "support_length": 35,
+      "query_symbol_coverage": 0.5294117647058824,
+      "query_char_coverage": 0.8897168405365127,
+      "unseen_query_symbols": 16,
+      "scores": {
+        "kc": {
+          "characters": 671,
+          "correct": 597,
+          "accuracy": 0.8897168405365127,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 671,
+          "correct": 425,
+          "accuracy": 0.6333830104321908,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 671,
+          "correct": 597,
+          "accuracy": 0.8897168405365127,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 74,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 74,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 74,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 18,
+        "mbon_outputs": 18,
+        "direct_mapping_size": 18
+      }
+    },
+    {
+      "episode_id": "train__031",
+      "split": "train",
+      "query_length": 757,
+      "support_length": 40,
+      "query_symbol_coverage": 0.45714285714285713,
+      "query_char_coverage": 0.8745046235138706,
+      "unseen_query_symbols": 19,
+      "scores": {
+        "kc": {
+          "characters": 757,
+          "correct": 662,
+          "accuracy": 0.8745046235138706,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 757,
+          "correct": 531,
+          "accuracy": 0.7014531043593131,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 757,
+          "correct": 662,
+          "accuracy": 0.8745046235138706,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 95,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 95,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 95,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 16,
+        "mbon_outputs": 16,
+        "direct_mapping_size": 16
+      }
+    },
+    {
+      "episode_id": "train__032",
+      "split": "train",
+      "query_length": 696,
+      "support_length": 37,
+      "query_symbol_coverage": 0.4838709677419355,
+      "query_char_coverage": 0.8390804597701149,
+      "unseen_query_symbols": 16,
+      "scores": {
+        "kc": {
+          "characters": 696,
+          "correct": 584,
+          "accuracy": 0.8390804597701149,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 696,
+          "correct": 435,
+          "accuracy": 0.625,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 696,
+          "correct": 584,
+          "accuracy": 0.8390804597701149,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 112,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 112,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 112,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 16,
+        "mbon_outputs": 16,
+        "direct_mapping_size": 16
+      }
+    },
+    {
+      "episode_id": "train__033",
+      "split": "train",
+      "query_length": 791,
+      "support_length": 42,
+      "query_symbol_coverage": 0.5625,
+      "query_char_coverage": 0.8912768647281921,
+      "unseen_query_symbols": 14,
+      "scores": {
+        "kc": {
+          "characters": 791,
+          "correct": 705,
+          "accuracy": 0.8912768647281921,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 791,
+          "correct": 365,
+          "accuracy": 0.461441213653603,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 791,
+          "correct": 705,
+          "accuracy": 0.8912768647281921,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 86,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 86,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 86,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 18,
+        "mbon_outputs": 18,
+        "direct_mapping_size": 18
+      }
+    },
+    {
+      "episode_id": "train__034",
+      "split": "train",
+      "query_length": 665,
+      "support_length": 35,
+      "query_symbol_coverage": 0.5294117647058824,
+      "query_char_coverage": 0.8180451127819549,
+      "unseen_query_symbols": 16,
+      "scores": {
+        "kc": {
+          "characters": 665,
+          "correct": 544,
+          "accuracy": 0.8180451127819549,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 665,
+          "correct": 480,
+          "accuracy": 0.7218045112781954,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 665,
+          "correct": 544,
+          "accuracy": 0.8180451127819549,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 121,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 121,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 121,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 19,
+        "mbon_outputs": 19,
+        "direct_mapping_size": 19
+      }
+    },
+    {
+      "episode_id": "train__035",
+      "split": "train",
+      "query_length": 772,
+      "support_length": 41,
+      "query_symbol_coverage": 0.5142857142857142,
+      "query_char_coverage": 0.9183937823834197,
+      "unseen_query_symbols": 17,
+      "scores": {
+        "kc": {
+          "characters": 772,
+          "correct": 709,
+          "accuracy": 0.9183937823834197,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 772,
+          "correct": 259,
+          "accuracy": 0.33549222797927464,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 772,
+          "correct": 709,
+          "accuracy": 0.9183937823834197,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 63,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 63,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 63,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 19,
+        "mbon_outputs": 19,
+        "direct_mapping_size": 19
+      }
+    },
+    {
+      "episode_id": "train__036",
+      "split": "train",
+      "query_length": 723,
+      "support_length": 38,
+      "query_symbol_coverage": 0.40625,
+      "query_char_coverage": 0.7745504840940526,
+      "unseen_query_symbols": 19,
+      "scores": {
+        "kc": {
+          "characters": 723,
+          "correct": 560,
+          "accuracy": 0.7745504840940526,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 723,
+          "correct": 101,
+          "accuracy": 0.1396957123098202,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 723,
+          "correct": 560,
+          "accuracy": 0.7745504840940526,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 163,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 163,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 163,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 14,
+        "mbon_outputs": 14,
+        "direct_mapping_size": 14
+      }
+    },
+    {
+      "episode_id": "train__037",
+      "split": "train",
+      "query_length": 676,
+      "support_length": 36,
+      "query_symbol_coverage": 0.5294117647058824,
+      "query_char_coverage": 0.8476331360946746,
+      "unseen_query_symbols": 16,
+      "scores": {
+        "kc": {
+          "characters": 676,
+          "correct": 573,
+          "accuracy": 0.8476331360946746,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 676,
+          "correct": 324,
+          "accuracy": 0.47928994082840237,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 676,
+          "correct": 573,
+          "accuracy": 0.8476331360946746,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 103,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 103,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 103,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 19,
+        "mbon_outputs": 19,
+        "direct_mapping_size": 19
+      }
+    },
+    {
+      "episode_id": "train__038",
+      "split": "train",
+      "query_length": 680,
+      "support_length": 36,
+      "query_symbol_coverage": 0.5806451612903226,
+      "query_char_coverage": 0.7955882352941176,
+      "unseen_query_symbols": 13,
+      "scores": {
+        "kc": {
+          "characters": 680,
+          "correct": 541,
+          "accuracy": 0.7955882352941176,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 680,
+          "correct": 246,
+          "accuracy": 0.36176470588235293,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 680,
+          "correct": 541,
+          "accuracy": 0.7955882352941176,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 139,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 139,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 139,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 18,
+        "mbon_outputs": 18,
+        "direct_mapping_size": 18
+      }
+    },
+    {
+      "episode_id": "train__039",
+      "split": "train",
+      "query_length": 633,
+      "support_length": 33,
+      "query_symbol_coverage": 0.47058823529411764,
+      "query_char_coverage": 0.8404423380726699,
+      "unseen_query_symbols": 18,
+      "scores": {
+        "kc": {
+          "characters": 633,
+          "correct": 532,
+          "accuracy": 0.8404423380726699,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 633,
+          "correct": 420,
+          "accuracy": 0.6635071090047393,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 633,
+          "correct": 532,
+          "accuracy": 0.8404423380726699,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 101,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 101,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 101,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 17,
+        "mbon_outputs": 17,
+        "direct_mapping_size": 17
+      }
+    },
+    {
+      "episode_id": "train__040",
+      "split": "train",
+      "query_length": 710,
+      "support_length": 37,
+      "query_symbol_coverage": 0.53125,
+      "query_char_coverage": 0.8450704225352113,
+      "unseen_query_symbols": 15,
+      "scores": {
+        "kc": {
+          "characters": 710,
+          "correct": 600,
+          "accuracy": 0.8450704225352113,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 710,
+          "correct": 310,
+          "accuracy": 0.43661971830985913,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 710,
+          "correct": 600,
+          "accuracy": 0.8450704225352113,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 110,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 110,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 110,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 18,
+        "mbon_outputs": 18,
+        "direct_mapping_size": 18
+      }
+    },
+    {
+      "episode_id": "train__041",
+      "split": "train",
+      "query_length": 724,
+      "support_length": 38,
+      "query_symbol_coverage": 0.5625,
+      "query_char_coverage": 0.8839779005524862,
+      "unseen_query_symbols": 14,
+      "scores": {
+        "kc": {
+          "characters": 724,
+          "correct": 640,
+          "accuracy": 0.8839779005524862,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 724,
+          "correct": 332,
+          "accuracy": 0.4585635359116022,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 724,
+          "correct": 640,
+          "accuracy": 0.8839779005524862,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 84,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 84,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 84,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 18,
+        "mbon_outputs": 18,
+        "direct_mapping_size": 18
+      }
+    },
+    {
+      "episode_id": "train__042",
+      "split": "train",
+      "query_length": 747,
+      "support_length": 39,
+      "query_symbol_coverage": 0.48484848484848486,
+      "query_char_coverage": 0.7376171352074966,
+      "unseen_query_symbols": 17,
+      "scores": {
+        "kc": {
+          "characters": 747,
+          "correct": 551,
+          "accuracy": 0.7376171352074966,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 747,
+          "correct": 300,
+          "accuracy": 0.40160642570281124,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 747,
+          "correct": 551,
+          "accuracy": 0.7376171352074966,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 196,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 196,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 196,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 16,
+        "mbon_outputs": 16,
+        "direct_mapping_size": 16
+      }
+    },
+    {
+      "episode_id": "train__043",
+      "split": "train",
+      "query_length": 787,
+      "support_length": 41,
+      "query_symbol_coverage": 0.48484848484848486,
+      "query_char_coverage": 0.7738246505717916,
+      "unseen_query_symbols": 17,
+      "scores": {
+        "kc": {
+          "characters": 787,
+          "correct": 609,
+          "accuracy": 0.7738246505717916,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 787,
+          "correct": 311,
+          "accuracy": 0.3951715374841169,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 787,
+          "correct": 609,
+          "accuracy": 0.7738246505717916,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 178,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 178,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 178,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 17,
+        "mbon_outputs": 17,
+        "direct_mapping_size": 17
+      }
+    },
+    {
+      "episode_id": "train__044",
+      "split": "train",
+      "query_length": 719,
+      "support_length": 38,
+      "query_symbol_coverage": 0.46875,
+      "query_char_coverage": 0.8553546592489569,
+      "unseen_query_symbols": 17,
+      "scores": {
+        "kc": {
+          "characters": 719,
+          "correct": 615,
+          "accuracy": 0.8553546592489569,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 719,
+          "correct": 352,
+          "accuracy": 0.48956884561891517,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 719,
+          "correct": 615,
+          "accuracy": 0.8553546592489569,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 104,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 104,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 104,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 16,
+        "mbon_outputs": 16,
+        "direct_mapping_size": 16
+      }
+    },
+    {
+      "episode_id": "train__045",
+      "split": "train",
+      "query_length": 690,
+      "support_length": 36,
+      "query_symbol_coverage": 0.45714285714285713,
+      "query_char_coverage": 0.7376811594202899,
+      "unseen_query_symbols": 19,
+      "scores": {
+        "kc": {
+          "characters": 690,
+          "correct": 509,
+          "accuracy": 0.7376811594202899,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 690,
+          "correct": 333,
+          "accuracy": 0.4826086956521739,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 690,
+          "correct": 509,
+          "accuracy": 0.7376811594202899,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 181,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 181,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 181,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 16,
+        "mbon_outputs": 16,
+        "direct_mapping_size": 16
+      }
+    },
+    {
+      "episode_id": "train__046",
+      "split": "train",
+      "query_length": 767,
+      "support_length": 40,
+      "query_symbol_coverage": 0.47058823529411764,
+      "query_char_coverage": 0.8161668839634941,
+      "unseen_query_symbols": 18,
+      "scores": {
+        "kc": {
+          "characters": 767,
+          "correct": 626,
+          "accuracy": 0.8161668839634941,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 767,
+          "correct": 461,
+          "accuracy": 0.6010430247718384,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 767,
+          "correct": 626,
+          "accuracy": 0.8161668839634941,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 141,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 141,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 141,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 17,
+        "mbon_outputs": 17,
+        "direct_mapping_size": 17
+      }
+    },
+    {
+      "episode_id": "train__047",
+      "split": "train",
+      "query_length": 679,
+      "support_length": 36,
+      "query_symbol_coverage": 0.4444444444444444,
+      "query_char_coverage": 0.8541973490427098,
+      "unseen_query_symbols": 20,
+      "scores": {
+        "kc": {
+          "characters": 679,
+          "correct": 580,
+          "accuracy": 0.8541973490427098,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 679,
+          "correct": 265,
+          "accuracy": 0.390279823269514,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 679,
+          "correct": 580,
+          "accuracy": 0.8541973490427098,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 99,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 99,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 99,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 17,
+        "mbon_outputs": 17,
+        "direct_mapping_size": 17
+      }
+    },
+    {
+      "episode_id": "train__048",
+      "split": "train",
+      "query_length": 755,
+      "support_length": 40,
+      "query_symbol_coverage": 0.45714285714285713,
+      "query_char_coverage": 0.8649006622516556,
+      "unseen_query_symbols": 19,
+      "scores": {
+        "kc": {
+          "characters": 755,
+          "correct": 653,
+          "accuracy": 0.8649006622516556,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 755,
+          "correct": 621,
+          "accuracy": 0.8225165562913908,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 755,
+          "correct": 653,
+          "accuracy": 0.8649006622516556,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 102,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 102,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 102,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 17,
+        "mbon_outputs": 17,
+        "direct_mapping_size": 17
+      }
+    },
+    {
+      "episode_id": "train__049",
+      "split": "train",
+      "query_length": 757,
+      "support_length": 40,
+      "query_symbol_coverage": 0.4473684210526316,
+      "query_char_coverage": 0.7952443857331571,
+      "unseen_query_symbols": 21,
+      "scores": {
+        "kc": {
+          "characters": 757,
+          "correct": 602,
+          "accuracy": 0.7952443857331571,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 757,
+          "correct": 330,
+          "accuracy": 0.43593130779392336,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 757,
+          "correct": 602,
+          "accuracy": 0.7952443857331571,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 155,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 155,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 155,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 17,
+        "mbon_outputs": 17,
+        "direct_mapping_size": 17
+      }
+    },
+    {
+      "episode_id": "train__050",
+      "split": "train",
+      "query_length": 788,
+      "support_length": 41,
+      "query_symbol_coverage": 0.45714285714285713,
+      "query_char_coverage": 0.8210659898477157,
+      "unseen_query_symbols": 19,
+      "scores": {
+        "kc": {
+          "characters": 788,
+          "correct": 647,
+          "accuracy": 0.8210659898477157,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 788,
+          "correct": 234,
+          "accuracy": 0.2969543147208122,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 788,
+          "correct": 647,
+          "accuracy": 0.8210659898477157,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 141,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 141,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 141,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 18,
+        "mbon_outputs": 18,
+        "direct_mapping_size": 18
+      }
+    },
+    {
+      "episode_id": "train__051",
+      "split": "train",
+      "query_length": 656,
+      "support_length": 34,
+      "query_symbol_coverage": 0.4375,
+      "query_char_coverage": 0.8064024390243902,
+      "unseen_query_symbols": 18,
+      "scores": {
+        "kc": {
+          "characters": 656,
+          "correct": 529,
+          "accuracy": 0.8064024390243902,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 656,
+          "correct": 197,
+          "accuracy": 0.3003048780487805,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 656,
+          "correct": 529,
+          "accuracy": 0.8064024390243902,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 127,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 127,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 127,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 15,
+        "mbon_outputs": 15,
+        "direct_mapping_size": 15
+      }
+    },
+    {
+      "episode_id": "train__052",
+      "split": "train",
+      "query_length": 780,
+      "support_length": 41,
+      "query_symbol_coverage": 0.5454545454545454,
+      "query_char_coverage": 0.8782051282051282,
+      "unseen_query_symbols": 15,
+      "scores": {
+        "kc": {
+          "characters": 780,
+          "correct": 685,
+          "accuracy": 0.8782051282051282,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 780,
+          "correct": 472,
+          "accuracy": 0.6051282051282051,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 780,
+          "correct": 685,
+          "accuracy": 0.8782051282051282,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 95,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 95,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 95,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 19,
+        "mbon_outputs": 19,
+        "direct_mapping_size": 19
+      }
+    },
+    {
+      "episode_id": "train__053",
+      "split": "train",
+      "query_length": 713,
+      "support_length": 38,
+      "query_symbol_coverage": 0.45714285714285713,
+      "query_char_coverage": 0.7713884992987378,
+      "unseen_query_symbols": 19,
+      "scores": {
+        "kc": {
+          "characters": 713,
+          "correct": 550,
+          "accuracy": 0.7713884992987378,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 713,
+          "correct": 231,
+          "accuracy": 0.32398316970546986,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 713,
+          "correct": 550,
+          "accuracy": 0.7713884992987378,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 163,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 163,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 163,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 17,
+        "mbon_outputs": 17,
+        "direct_mapping_size": 17
+      }
+    },
+    {
+      "episode_id": "train__054",
+      "split": "train",
+      "query_length": 729,
+      "support_length": 38,
+      "query_symbol_coverage": 0.59375,
+      "query_char_coverage": 0.8724279835390947,
+      "unseen_query_symbols": 13,
+      "scores": {
+        "kc": {
+          "characters": 729,
+          "correct": 636,
+          "accuracy": 0.8724279835390947,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 729,
+          "correct": 338,
+          "accuracy": 0.46364883401920437,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 729,
+          "correct": 636,
+          "accuracy": 0.8724279835390947,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 93,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 93,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 93,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 19,
+        "mbon_outputs": 19,
+        "direct_mapping_size": 19
+      }
+    },
+    {
+      "episode_id": "train__055",
+      "split": "train",
+      "query_length": 766,
+      "support_length": 40,
+      "query_symbol_coverage": 0.5454545454545454,
+      "query_char_coverage": 0.7780678851174935,
+      "unseen_query_symbols": 15,
+      "scores": {
+        "kc": {
+          "characters": 766,
+          "correct": 596,
+          "accuracy": 0.7780678851174935,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 766,
+          "correct": 420,
+          "accuracy": 0.5483028720626631,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 766,
+          "correct": 596,
+          "accuracy": 0.7780678851174935,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 170,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 170,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 170,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 18,
+        "mbon_outputs": 18,
+        "direct_mapping_size": 18
+      }
+    },
+    {
+      "episode_id": "train__056",
+      "split": "train",
+      "query_length": 687,
+      "support_length": 36,
+      "query_symbol_coverage": 0.5294117647058824,
+      "query_char_coverage": 0.8908296943231441,
+      "unseen_query_symbols": 16,
+      "scores": {
+        "kc": {
+          "characters": 687,
+          "correct": 612,
+          "accuracy": 0.8908296943231441,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 687,
+          "correct": 436,
+          "accuracy": 0.6346433770014556,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 687,
+          "correct": 612,
+          "accuracy": 0.8908296943231441,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 75,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 75,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 75,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 20,
+        "mbon_outputs": 20,
+        "direct_mapping_size": 20
+      }
+    },
+    {
+      "episode_id": "train__057",
+      "split": "train",
+      "query_length": 767,
+      "support_length": 40,
+      "query_symbol_coverage": 0.46875,
+      "query_char_coverage": 0.8213820078226858,
+      "unseen_query_symbols": 17,
+      "scores": {
+        "kc": {
+          "characters": 767,
+          "correct": 630,
+          "accuracy": 0.8213820078226858,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 767,
+          "correct": 608,
+          "accuracy": 0.7926988265971316,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 767,
+          "correct": 630,
+          "accuracy": 0.8213820078226858,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 137,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 137,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 137,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 16,
+        "mbon_outputs": 16,
+        "direct_mapping_size": 16
+      }
+    },
+    {
+      "episode_id": "train__058",
+      "split": "train",
+      "query_length": 704,
+      "support_length": 37,
+      "query_symbol_coverage": 0.4146341463414634,
+      "query_char_coverage": 0.7798295454545454,
+      "unseen_query_symbols": 24,
+      "scores": {
+        "kc": {
+          "characters": 704,
+          "correct": 549,
+          "accuracy": 0.7798295454545454,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 704,
+          "correct": 419,
+          "accuracy": 0.5951704545454546,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 704,
+          "correct": 549,
+          "accuracy": 0.7798295454545454,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 155,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 155,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 155,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 18,
+        "mbon_outputs": 18,
+        "direct_mapping_size": 18
+      }
+    },
+    {
+      "episode_id": "train__059",
+      "split": "train",
+      "query_length": 758,
+      "support_length": 40,
+      "query_symbol_coverage": 0.5142857142857142,
+      "query_char_coverage": 0.8773087071240105,
+      "unseen_query_symbols": 17,
+      "scores": {
+        "kc": {
+          "characters": 758,
+          "correct": 665,
+          "accuracy": 0.8773087071240105,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 758,
+          "correct": 366,
+          "accuracy": 0.48284960422163586,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 758,
+          "correct": 665,
+          "accuracy": 0.8773087071240105,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 93,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 93,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 93,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 19,
+        "mbon_outputs": 19,
+        "direct_mapping_size": 19
+      }
+    },
+    {
+      "episode_id": "train__060",
+      "split": "train",
+      "query_length": 788,
+      "support_length": 41,
+      "query_symbol_coverage": 0.4722222222222222,
+      "query_char_coverage": 0.9086294416243654,
+      "unseen_query_symbols": 19,
+      "scores": {
+        "kc": {
+          "characters": 788,
+          "correct": 716,
+          "accuracy": 0.9086294416243654,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 788,
+          "correct": 514,
+          "accuracy": 0.6522842639593909,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 788,
+          "correct": 716,
+          "accuracy": 0.9086294416243654,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 72,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 72,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 72,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 19,
+        "mbon_outputs": 19,
+        "direct_mapping_size": 19
+      }
+    }
+  ]
+}

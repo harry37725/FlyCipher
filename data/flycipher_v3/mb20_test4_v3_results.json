@@ -1,0 +1,251 @@
+{
+  "experiment": "FlyCipher V3 MB-2.0",
+  "description": "Persistent symbol-level associative memory trained on support ciphertext/plaintext pairs.",
+  "protocol": {
+    "episodes_evaluated": 4,
+    "workers": 4,
+    "active_kc": 48,
+    "seed": 42,
+    "representation": "context-independent single-symbol encoding",
+    "learning": "Hebbian-style averaged association",
+    "query_plaintext_loaded_during_prediction": false,
+    "query_labels_loaded_during_prediction": false,
+    "substitution_key_loaded": false,
+    "query_labels_loaded_after_predictions": true
+  },
+  "summary": {
+    "kc": {
+      "episodes": 4,
+      "micro_accuracy": 0.8550247116968699,
+      "mean_episode_accuracy": 0.8548228184423211,
+      "exact_episodes": 0,
+      "exact_episode_rate": 0.0,
+      "total_characters": 3035,
+      "correct_characters": 2595
+    },
+    "mbon": {
+      "episodes": 4,
+      "micro_accuracy": 0.4444810543657331,
+      "mean_episode_accuracy": 0.4411490037600259,
+      "exact_episodes": 0,
+      "exact_episode_rate": 0.0,
+      "total_characters": 3035,
+      "correct_characters": 1349
+    },
+    "direct": {
+      "episodes": 4,
+      "micro_accuracy": 0.8550247116968699,
+      "mean_episode_accuracy": 0.8548228184423211,
+      "exact_episodes": 0,
+      "exact_episode_rate": 0.0,
+      "total_characters": 3035,
+      "correct_characters": 2595
+    }
+  },
+  "episodes": [
+    {
+      "episode_id": "train__001",
+      "split": "train",
+      "query_length": 722,
+      "support_length": 38,
+      "query_symbol_coverage": 0.4473684210526316,
+      "query_char_coverage": 0.8462603878116344,
+      "unseen_query_symbols": 21,
+      "scores": {
+        "kc": {
+          "characters": 722,
+          "correct": 611,
+          "accuracy": 0.8462603878116344,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 722,
+          "correct": 178,
+          "accuracy": 0.24653739612188366,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 722,
+          "correct": 611,
+          "accuracy": 0.8462603878116344,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 111,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 111,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 111,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 17,
+        "mbon_outputs": 17,
+        "direct_mapping_size": 17
+      }
+    },
+    {
+      "episode_id": "train__002",
+      "split": "train",
+      "query_length": 768,
+      "support_length": 40,
+      "query_symbol_coverage": 0.625,
+      "query_char_coverage": 0.8385416666666666,
+      "unseen_query_symbols": 12,
+      "scores": {
+        "kc": {
+          "characters": 768,
+          "correct": 644,
+          "accuracy": 0.8385416666666666,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 768,
+          "correct": 355,
+          "accuracy": 0.4622395833333333,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 768,
+          "correct": 644,
+          "accuracy": 0.8385416666666666,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 124,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 124,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 124,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 20,
+        "mbon_outputs": 20,
+        "direct_mapping_size": 20
+      }
+    },
+    {
+      "episode_id": "train__003",
+      "split": "train",
+      "query_length": 779,
+      "support_length": 41,
+      "query_symbol_coverage": 0.5,
+      "query_char_coverage": 0.8754813863928113,
+      "unseen_query_symbols": 17,
+      "scores": {
+        "kc": {
+          "characters": 779,
+          "correct": 682,
+          "accuracy": 0.8754813863928113,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 779,
+          "correct": 434,
+          "accuracy": 0.5571245186136072,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 779,
+          "correct": 682,
+          "accuracy": 0.8754813863928113,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 97,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 97,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 97,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 17,
+        "mbon_outputs": 17,
+        "direct_mapping_size": 17
+      }
+    },
+    {
+      "episode_id": "train__004",
+      "split": "train",
+      "query_length": 766,
+      "support_length": 40,
+      "query_symbol_coverage": 0.46153846153846156,
+      "query_char_coverage": 0.8590078328981723,
+      "unseen_query_symbols": 21,
+      "scores": {
+        "kc": {
+          "characters": 766,
+          "correct": 658,
+          "accuracy": 0.8590078328981723,
+          "exact_recovery": false
+        },
+        "mbon": {
+          "characters": 766,
+          "correct": 382,
+          "accuracy": 0.49869451697127937,
+          "exact_recovery": false
+        },
+        "direct": {
+          "characters": 766,
+          "correct": 658,
+          "accuracy": 0.8590078328981723,
+          "exact_recovery": false
+        }
+      },
+      "unseen_symbol_scores": {
+        "kc": {
+          "characters": 108,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "mbon": {
+          "characters": 108,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "direct": {
+          "characters": 108,
+          "correct": 0,
+          "accuracy": 0.0
+        }
+      },
+      "memory": {
+        "kc_outputs": 18,
+        "mbon_outputs": 18,
+        "direct_mapping_size": 18
+      }
+    }
+  ]
+}

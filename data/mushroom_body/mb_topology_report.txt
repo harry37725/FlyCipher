@@ -1,0 +1,105 @@
+=================================================================
+FLYCIPHER - MUSHROOM BODY TOPOLOGY REPORT
+=================================================================
+
+GLOBAL GRAPH
+-----------------------------------------------------------------
+Input edge rows: 502,752
+Unique neurons: 5,606
+Directed neuron-to-neuron edges: 439,603
+Total synapses: 974,084
+Neuropils: 8
+
+EDGE SYNAPSE-COUNT DISTRIBUTION
+-----------------------------------------------------------------
+minimum: 1.00
+maximum: 589.00
+mean: 1.94
+median: 1.00
+std: 3.11
+p90: 4.00
+p95: 6.00
+p99: 11.00
+
+CONNECTED COMPONENTS
+-----------------------------------------------------------------
+Weak components: 1
+Largest weak component: 5,606
+Strong components: 4
+Largest strong component: 5,603
+Largest weak component sizes: [5606]
+Largest strong component sizes: [5603, 1, 1, 1]
+
+POPULATION METRICS
+-----------------------------------------------------------------
+population  neuron_count  in_degree_mean  in_degree_median  in_degree_max  in_degree_std  out_degree_count  out_degree_mean  out_degree_median  out_degree_max  out_degree_std  total_degree_count  total_degree_mean  total_degree_median  total_degree_max  total_degree_std  incoming_synapses_count  incoming_synapses_mean  incoming_synapses_median  incoming_synapses_max  incoming_synapses_std  outgoing_synapses_count  outgoing_synapses_mean  outgoing_synapses_median  outgoing_synapses_max  outgoing_synapses_std  total_synapses_count  total_synapses_mean  total_synapses_median  total_synapses_max  total_synapses_std
+       DAN           329      217.550152             129.0           3173     329.405893               329       126.765957               85.0            2196      208.391963                 329         344.316109                215.0              4459        520.729674                      329              342.264438                     157.0                   7463             732.353527                      329              200.696049                     106.0                   5134             446.564746                   329           542.960486                  277.0                9971         1129.541309
+        KC          5177       57.680317              58.0            209      18.063097              5177        72.908441               74.0             271       21.243040                5177         130.588758                132.0               480         37.123138                     5177               88.014294                      87.0                    287              30.876821                     5177              150.837358                     153.0                    509              51.300485                  5177           238.851652                  242.0                 742           77.907125
+      MBIN             4     2810.750000            2807.0           2850      32.785922                 4      2454.500000             2506.5            2842      450.087769                   4        5265.250000               5313.5              5692        481.378143                        4            44271.000000                   44806.0                  53678            8842.767214                        4            25678.250000                   24065.5                  48934           22566.401373                     4         69949.250000                68871.5              102612        31113.922665
+      MBON            96      605.989583             463.0           2224     545.686366                96       110.750000               39.5             563      144.144956                  96         716.739583                518.5              2645        664.151635                       96             2382.760417                    1285.0                  10769            2718.026342                       96              254.760417                     103.5                   2041             425.377374                    96          2637.520833                 1390.0               12624         3081.379858
+
+NEUROPIL SUMMARY
+-----------------------------------------------------------------
+neuropil  records  synapses  neuron_edges  presynaptic_neurons  postsynaptic_neurons
+ MB_ML_L   153755    293106        153755                 2936                  2942
+ MB_ML_R   129680    228172        129680                 2948                  2952
+ MB_VL_R    50196    105938         50196                 1764                  1750
+MB_PED_L    52970    104970         52970                 2591                  2610
+MB_PED_R    47384     89617         47384                 2592                  2615
+ MB_VL_L    39366     77346         39366                 1680                  1707
+ MB_CA_L    16202     39337         16202                 2443                  2496
+ MB_CA_R    13199     35598         13199                 2404                  2469
+
+TOP 20 NEURONS BY TOTAL DEGREE
+-----------------------------------------------------------------
+         neuron_id population  in_degree  out_degree  total_degree  total_synapses
+720575940624547622       MBIN       2850        2842          5692          102612
+720575940613583001       MBIN       2825        2831          5656           90136
+720575940620975696       MBIN       2789        2182          4971           47607
+720575940625934094       MBIN       2779        1963          4742           39442
+720575940617691170        DAN       3173        1286          4459            9522
+720575940621040737        DAN       3136        1288          4424            9871
+720575940627594568        DAN       2202        2176          4378            9971
+720575940631758393        DAN       2075        2196          4271            9283
+720575940623201833       MBON       2082         563          2645           10662
+720575940617749538       MBON       2224         343          2567           12498
+720575940617552340       MBON       1970         309          2279            6498
+720575940629856515       MBON       1708         404          2112            8369
+720575940629422086       MBON       1649         430          2079            8402
+720575940616463477       MBON       1752         235          1987            6263
+720575940610964946       MBON       1625         360          1985            7259
+720575940618943389        DAN       1262         718          1980            4892
+720575940647147908        DAN       1222         720          1942            3605
+720575940630864847       MBON       1602         338          1940            7246
+720575940635063135       MBON       1653         149          1802            5342
+720575940621164720       MBON       1278         496          1774            9350
+
+TOP 20 POPULATION CONNECTIONS
+-----------------------------------------------------------------
+neuropil pre_population post_population  neuron_edges  records  synapses  presynaptic_neurons  postsynaptic_neurons
+ MB_ML_L             KC              KC         76088    76088     86501                 2579                  2580
+ MB_ML_R             KC              KC         61531    61531     68657                 2596                  2598
+ MB_ML_L             KC            MBON         19047    19047     67407                 2579                    47
+ MB_ML_R             KC            MBON         16691    16691     49924                 2596                    43
+ MB_ML_L             KC            MBIN          5138     5138     43663                 2580                     3
+MB_PED_L             KC              KC         31870    31870     43636                 2526                  2557
+ MB_ML_L             KC             DAN         27218    27218     36844                 2578                   308
+MB_PED_R             KC              KC         27772    27772     36604                 2518                  2549
+ MB_ML_R             KC            MBIN          5077     5077     33965                 2588                     3
+ MB_VL_R             KC            MBON          8817     8817     31620                 1631                    36
+ MB_ML_R             KC             DAN         24162    24162     31100                 2553                   305
+ MB_VL_R             KC              KC         27207    27207     31043                 1624                  1618
+ MB_VL_L             KC              KC         19867    19867     22571                 1568                  1576
+ MB_VL_L             KC            MBON          7366     7366     20643                 1573                    37
+MB_PED_L             KC            MBIN          4672     4672     20637                 2487                     2
+ MB_ML_L            DAN              KC         15696    15696     19508                  308                  2547
+ MB_ML_L           MBIN              KC          4069     4069     19229                    3                  2557
+ MB_VL_R             KC            MBIN          2941     2941     16767                 1587                     2
+MB_PED_R             KC            MBIN          4602     4602     16438                 2489                     2
+ MB_ML_R            DAN              KC         13730    13730     16395                  303                  2502
+
+IMPORTANT INTERPRETATION
+-----------------------------------------------------------------
+This graph represents structural connectivity, not neural activity or measured synaptic plasticity.
+Synapse counts are anatomical connection measurements and should not automatically be interpreted as biological learning weights.
+Connected-component results describe graph reachability, not functional communication or information flow in an active brain.

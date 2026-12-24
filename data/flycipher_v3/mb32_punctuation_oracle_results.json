@@ -1,0 +1,5701 @@
+{
+  "model": "FlyCipher MB-3.2 Punctuation Oracle Diagnostics",
+  "split": "train",
+  "workers": 10,
+  "parallelism": "episode_level",
+  "source_results": "/Users/harry/FlyStudy/FlyCipher/brain/data/flycipher_v3/mb30_global_assignment_results.json",
+  "oracle_labels_used_after_frozen_predictions": true,
+  "oracle_interventions_preserve_bijection": true,
+  "scenarios": {
+    "baseline": {
+      "character_accuracy": 0.9865343076428145,
+      "unseen_mapping_accuracy": 0.7761767531219981,
+      "exact_plaintext_episodes": 0,
+      "episodes": 60,
+      "characters_correct": 42932,
+      "characters_total": 43518,
+      "unseen_mappings_correct": 808,
+      "unseen_mappings_total": 1041
+    },
+    "period_only": {
+      "character_accuracy": 0.9950595156027391,
+      "unseen_mapping_accuracy": 0.8338136407300673,
+      "exact_plaintext_episodes": 0,
+      "episodes": 60,
+      "characters_correct": 43303,
+      "characters_total": 43518,
+      "unseen_mappings_correct": 868,
+      "unseen_mappings_total": 1041,
+      "character_gain_vs_baseline": 0.008525207959924619,
+      "mapping_gain_vs_baseline": 0.057636887608069176
+    },
+    "newline_only": {
+      "character_accuracy": 0.9879130474746082,
+      "unseen_mapping_accuracy": 0.8338136407300673,
+      "exact_plaintext_episodes": 0,
+      "episodes": 60,
+      "characters_correct": 42992,
+      "characters_total": 43518,
+      "unseen_mappings_correct": 868,
+      "unseen_mappings_total": 1041,
+      "character_gain_vs_baseline": 0.0013787398317937072,
+      "mapping_gain_vs_baseline": 0.057636887608069176
+    },
+    "punctuation_all": {
+      "character_accuracy": 0.996484213428926,
+      "unseen_mapping_accuracy": 0.8731988472622478,
+      "exact_plaintext_episodes": 0,
+      "episodes": 60,
+      "characters_correct": 43365,
+      "characters_total": 43518,
+      "unseen_mappings_correct": 909,
+      "unseen_mappings_total": 1041,
+      "character_gain_vs_baseline": 0.009949905786111546,
+      "mapping_gain_vs_baseline": 0.09702209414024976
+    },
+    "punctuation_and_newline": {
+      "character_accuracy": 0.9978629532607197,
+      "unseen_mapping_accuracy": 0.930835734870317,
+      "exact_plaintext_episodes": 24,
+      "episodes": 60,
+      "characters_correct": 43425,
+      "characters_total": 43518,
+      "unseen_mappings_correct": 969,
+      "unseen_mappings_total": 1041,
+      "character_gain_vs_baseline": 0.011328645617905253,
+      "mapping_gain_vs_baseline": 0.15465898174831894
+    }
+  },
+  "punctuation_errors_by_true_symbol": {
+    ".": 60,
+    "\\n": 60,
+    ":": 16,
+    "'": 8,
+    ";": 6,
+    "?": 4,
+    ",": 3,
+    "-": 2,
+    "!": 1,
+    "_": 1
+  },
+  "most_common_wrong_punctuation_mappings": [
+    {
+      "true_symbol": ".",
+      "predicted_symbol": ";",
+      "episodes": 43
+    },
+    {
+      "true_symbol": "\\n",
+      "predicted_symbol": "A",
+      "episodes": 12
+    },
+    {
+      "true_symbol": "\\n",
+      "predicted_symbol": "I",
+      "episodes": 12
+    },
+    {
+      "true_symbol": "\\n",
+      "predicted_symbol": "U+0000",
+      "episodes": 9
+    },
+    {
+      "true_symbol": ":",
+      "predicted_symbol": "'",
+      "episodes": 8
+    },
+    {
+      "true_symbol": "\\n",
+      "predicted_symbol": "'",
+      "episodes": 6
+    },
+    {
+      "true_symbol": ".",
+      "predicted_symbol": "U+0001",
+      "episodes": 6
+    },
+    {
+      "true_symbol": "'",
+      "predicted_symbol": "-",
+      "episodes": 5
+    },
+    {
+      "true_symbol": ";",
+      "predicted_symbol": "'",
+      "episodes": 4
+    },
+    {
+      "true_symbol": ".",
+      "predicted_symbol": "-",
+      "episodes": 4
+    },
+    {
+      "true_symbol": ":",
+      "predicted_symbol": "-",
+      "episodes": 3
+    },
+    {
+      "true_symbol": "\\n",
+      "predicted_symbol": "j",
+      "episodes": 3
+    },
+    {
+      "true_symbol": ".",
+      "predicted_symbol": ",",
+      "episodes": 3
+    },
+    {
+      "true_symbol": ".",
+      "predicted_symbol": "U+0000",
+      "episodes": 3
+    },
+    {
+      "true_symbol": "\\n",
+      "predicted_symbol": "-",
+      "episodes": 3
+    },
+    {
+      "true_symbol": "\\n",
+      "predicted_symbol": "D",
+      "episodes": 2
+    },
+    {
+      "true_symbol": "-",
+      "predicted_symbol": "U+0000",
+      "episodes": 2
+    },
+    {
+      "true_symbol": ",",
+      "predicted_symbol": ";",
+      "episodes": 2
+    },
+    {
+      "true_symbol": "\\n",
+      "predicted_symbol": "E",
+      "episodes": 2
+    },
+    {
+      "true_symbol": "\\n",
+      "predicted_symbol": "S",
+      "episodes": 2
+    },
+    {
+      "true_symbol": ":",
+      "predicted_symbol": "U+0004",
+      "episodes": 2
+    },
+    {
+      "true_symbol": "\\n",
+      "predicted_symbol": "q",
+      "episodes": 2
+    },
+    {
+      "true_symbol": ":",
+      "predicted_symbol": ";",
+      "episodes": 2
+    },
+    {
+      "true_symbol": "?",
+      "predicted_symbol": "'",
+      "episodes": 2
+    },
+    {
+      "true_symbol": "'",
+      "predicted_symbol": "z",
+      "episodes": 1
+    },
+    {
+      "true_symbol": "\\n",
+      "predicted_symbol": "V",
+      "episodes": 1
+    },
+    {
+      "true_symbol": "\\n",
+      "predicted_symbol": "z",
+      "episodes": 1
+    },
+    {
+      "true_symbol": "\\n",
+      "predicted_symbol": "U+0006",
+      "episodes": 1
+    },
+    {
+      "true_symbol": "?",
+      "predicted_symbol": "U+0004",
+      "episodes": 1
+    },
+    {
+      "true_symbol": ";",
+      "predicted_symbol": "-",
+      "episodes": 1
+    }
+  ],
+  "per_episode": [
+    {
+      "episode_id": "train__001",
+      "unknown_symbols": 21,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 708,
+            "total": 722,
+            "accuracy": 0.9806094182825484,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 21,
+            "accuracy": 0.6666666666666666
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 714,
+            "total": 722,
+            "accuracy": 0.9889196675900277,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 21,
+            "accuracy": 0.7142857142857143
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 709,
+            "total": 722,
+            "accuracy": 0.981994459833795,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 21,
+            "accuracy": 0.7142857142857143
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 714,
+            "total": 722,
+            "accuracy": 0.9889196675900277,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 21,
+            "accuracy": 0.7142857142857143
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 715,
+            "total": 722,
+            "accuracy": 0.9903047091412742,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 21,
+            "accuracy": 0.7619047619047619
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "A",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__002",
+      "unknown_symbols": 12,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 760,
+            "total": 768,
+            "accuracy": 0.9895833333333334,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 9,
+            "total": 12,
+            "accuracy": 0.75
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 766,
+            "total": 768,
+            "accuracy": 0.9973958333333334,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 10,
+            "total": 12,
+            "accuracy": 0.8333333333333334
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 761,
+            "total": 768,
+            "accuracy": 0.9908854166666666,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 10,
+            "total": 12,
+            "accuracy": 0.8333333333333334
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 767,
+            "total": 768,
+            "accuracy": 0.9986979166666666,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 11,
+            "total": 12,
+            "accuracy": 0.9166666666666666
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 768,
+            "total": 768,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 12,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        ":": 1,
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ":",
+          "predicted_symbol": "'",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "A",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__003",
+      "unknown_symbols": 17,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 771,
+            "total": 779,
+            "accuracy": 0.9897304236200257,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 17,
+            "accuracy": 0.8235294117647058
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 777,
+            "total": 779,
+            "accuracy": 0.9974326059050064,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 17,
+            "accuracy": 0.8823529411764706
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 772,
+            "total": 779,
+            "accuracy": 0.9910141206675225,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 17,
+            "accuracy": 0.8823529411764706
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 778,
+            "total": 779,
+            "accuracy": 0.9987163029525032,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 17,
+            "accuracy": 0.9411764705882353
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 779,
+            "total": 779,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 17,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        "'": 1,
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "'",
+          "predicted_symbol": "-",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "U+0000",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__004",
+      "unknown_symbols": 21,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 754,
+            "total": 766,
+            "accuracy": 0.9843342036553525,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 21,
+            "accuracy": 0.7142857142857143
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 761,
+            "total": 766,
+            "accuracy": 0.9934725848563969,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 21,
+            "accuracy": 0.7619047619047619
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 755,
+            "total": 766,
+            "accuracy": 0.9856396866840731,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 21,
+            "accuracy": 0.7619047619047619
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 762,
+            "total": 766,
+            "accuracy": 0.9947780678851175,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 21,
+            "accuracy": 0.8095238095238095
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 763,
+            "total": 766,
+            "accuracy": 0.9960835509138382,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 21,
+            "accuracy": 0.8571428571428571
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "'": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "'",
+          "predicted_symbol": "z",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "'",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__005",
+      "unknown_symbols": 18,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 771,
+            "total": 778,
+            "accuracy": 0.9910025706940874,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 18,
+            "accuracy": 0.8888888888888888
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 777,
+            "total": 778,
+            "accuracy": 0.9987146529562982,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 18,
+            "accuracy": 0.9444444444444444
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 772,
+            "total": 778,
+            "accuracy": 0.9922879177377892,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 18,
+            "accuracy": 0.9444444444444444
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 777,
+            "total": 778,
+            "accuracy": 0.9987146529562982,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 18,
+            "accuracy": 0.9444444444444444
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 778,
+            "total": 778,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 18,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        "\\n": 1,
+        ".": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "U+0000",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__006",
+      "unknown_symbols": 17,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 685,
+            "total": 693,
+            "accuracy": 0.9884559884559885,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 17,
+            "accuracy": 0.8235294117647058
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 691,
+            "total": 693,
+            "accuracy": 0.9971139971139971,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 17,
+            "accuracy": 0.8823529411764706
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 686,
+            "total": 693,
+            "accuracy": 0.98989898989899,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 17,
+            "accuracy": 0.8823529411764706
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 692,
+            "total": 693,
+            "accuracy": 0.9985569985569985,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 17,
+            "accuracy": 0.9411764705882353
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 693,
+            "total": 693,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 17,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        ":": 1,
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ":",
+          "predicted_symbol": "-",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "D",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__007",
+      "unknown_symbols": 15,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 678,
+            "total": 686,
+            "accuracy": 0.9883381924198251,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 15,
+            "accuracy": 0.8666666666666667
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 685,
+            "total": 686,
+            "accuracy": 0.9985422740524781,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 15,
+            "accuracy": 0.9333333333333333
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 679,
+            "total": 686,
+            "accuracy": 0.9897959183673469,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 15,
+            "accuracy": 0.9333333333333333
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 685,
+            "total": 686,
+            "accuracy": 0.9985422740524781,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 15,
+            "accuracy": 0.9333333333333333
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 686,
+            "total": 686,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 15,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        "\\n": 1,
+        ".": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "j",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__008",
+      "unknown_symbols": 14,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 692,
+            "total": 701,
+            "accuracy": 0.9871611982881597,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 10,
+            "total": 14,
+            "accuracy": 0.7142857142857143
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 698,
+            "total": 701,
+            "accuracy": 0.9957203994293866,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 11,
+            "total": 14,
+            "accuracy": 0.7857142857142857
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 693,
+            "total": 701,
+            "accuracy": 0.9885877318116976,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 11,
+            "total": 14,
+            "accuracy": 0.7857142857142857
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 699,
+            "total": 701,
+            "accuracy": 0.9971469329529244,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 14,
+            "accuracy": 0.8571428571428571
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 700,
+            "total": 701,
+            "accuracy": 0.9985734664764622,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 14,
+            "accuracy": 0.9285714285714286
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1,
+        "-": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "j",
+          "count": 1
+        },
+        {
+          "true_symbol": "-",
+          "predicted_symbol": "U+0000",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__009",
+      "unknown_symbols": 18,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 718,
+            "total": 729,
+            "accuracy": 0.9849108367626886,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 18,
+            "accuracy": 0.6666666666666666
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 723,
+            "total": 729,
+            "accuracy": 0.9917695473251029,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 18,
+            "accuracy": 0.7222222222222222
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 719,
+            "total": 729,
+            "accuracy": 0.9862825788751715,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 18,
+            "accuracy": 0.7222222222222222
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 723,
+            "total": 729,
+            "accuracy": 0.9917695473251029,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 18,
+            "accuracy": 0.7222222222222222
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 724,
+            "total": 729,
+            "accuracy": 0.9931412894375857,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 18,
+            "accuracy": 0.7777777777777778
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": "U+0001",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "V",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__010",
+      "unknown_symbols": 19,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 734,
+            "total": 743,
+            "accuracy": 0.9878869448183042,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 19,
+            "accuracy": 0.7894736842105263
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 740,
+            "total": 743,
+            "accuracy": 0.9959623149394348,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 19,
+            "accuracy": 0.8421052631578947
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 735,
+            "total": 743,
+            "accuracy": 0.9892328398384926,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 19,
+            "accuracy": 0.8421052631578947
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 740,
+            "total": 743,
+            "accuracy": 0.9959623149394348,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 19,
+            "accuracy": 0.8421052631578947
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 741,
+            "total": 743,
+            "accuracy": 0.9973082099596231,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 19,
+            "accuracy": 0.8947368421052632
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "z",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__011",
+      "unknown_symbols": 19,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 715,
+            "total": 732,
+            "accuracy": 0.976775956284153,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 19,
+            "accuracy": 0.6842105263157895
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 722,
+            "total": 732,
+            "accuracy": 0.9863387978142076,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 19,
+            "accuracy": 0.7368421052631579
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 716,
+            "total": 732,
+            "accuracy": 0.9781420765027322,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 19,
+            "accuracy": 0.7368421052631579
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 731,
+            "total": 732,
+            "accuracy": 0.9986338797814208,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 19,
+            "accuracy": 0.9473684210526315
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 732,
+            "total": 732,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 19,
+            "total": 19,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        "\\n": 1,
+        "?": 1,
+        ".": 1,
+        ":": 1,
+        ",": 1,
+        ";": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "U+0006",
+          "count": 1
+        },
+        {
+          "true_symbol": "?",
+          "predicted_symbol": "U+0004",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ",",
+          "count": 1
+        },
+        {
+          "true_symbol": ":",
+          "predicted_symbol": "-",
+          "count": 1
+        },
+        {
+          "true_symbol": ",",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": ";",
+          "predicted_symbol": "'",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__012",
+      "unknown_symbols": 14,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 768,
+            "total": 778,
+            "accuracy": 0.987146529562982,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 9,
+            "total": 14,
+            "accuracy": 0.6428571428571429
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 774,
+            "total": 778,
+            "accuracy": 0.9948586118251928,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 10,
+            "total": 14,
+            "accuracy": 0.7142857142857143
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 769,
+            "total": 778,
+            "accuracy": 0.9884318766066839,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 10,
+            "total": 14,
+            "accuracy": 0.7142857142857143
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 776,
+            "total": 778,
+            "accuracy": 0.9974293059125964,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 14,
+            "accuracy": 0.8571428571428571
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 777,
+            "total": 778,
+            "accuracy": 0.9987146529562982,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 14,
+            "accuracy": 0.9285714285714286
+          }
+        }
+      },
+      "punctuation_errors": {
+        ":": 1,
+        "\\n": 1,
+        ".": 1,
+        ";": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ":",
+          "predicted_symbol": "'",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "I",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": ";",
+          "predicted_symbol": "-",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__013",
+      "unknown_symbols": 17,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 744,
+            "total": 766,
+            "accuracy": 0.9712793733681462,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 11,
+            "total": 17,
+            "accuracy": 0.6470588235294118
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 750,
+            "total": 766,
+            "accuracy": 0.97911227154047,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 17,
+            "accuracy": 0.7058823529411765
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 745,
+            "total": 766,
+            "accuracy": 0.9725848563968669,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 17,
+            "accuracy": 0.7058823529411765
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 760,
+            "total": 766,
+            "accuracy": 0.9921671018276762,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 17,
+            "accuracy": 0.7647058823529411
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 761,
+            "total": 766,
+            "accuracy": 0.9934725848563969,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 17,
+            "accuracy": 0.8235294117647058
+          }
+        }
+      },
+      "punctuation_errors": {
+        "\\n": 1,
+        ".": 1,
+        ",": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "E",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ",",
+          "count": 1
+        },
+        {
+          "true_symbol": ",",
+          "predicted_symbol": "'",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__014",
+      "unknown_symbols": 16,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 660,
+            "total": 668,
+            "accuracy": 0.9880239520958084,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 16,
+            "accuracy": 0.8125
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 666,
+            "total": 668,
+            "accuracy": 0.9970059880239521,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 16,
+            "accuracy": 0.875
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 661,
+            "total": 668,
+            "accuracy": 0.9895209580838323,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 16,
+            "accuracy": 0.875
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 666,
+            "total": 668,
+            "accuracy": 0.9970059880239521,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 16,
+            "accuracy": 0.875
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 667,
+            "total": 668,
+            "accuracy": 0.9985029940119761,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 16,
+            "accuracy": 0.9375
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": "U+0001",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "U+0000",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__015",
+      "unknown_symbols": 20,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 671,
+            "total": 682,
+            "accuracy": 0.9838709677419355,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 20,
+            "accuracy": 0.7
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 677,
+            "total": 682,
+            "accuracy": 0.9926686217008798,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 20,
+            "accuracy": 0.75
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 672,
+            "total": 682,
+            "accuracy": 0.9853372434017595,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 20,
+            "accuracy": 0.75
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 679,
+            "total": 682,
+            "accuracy": 0.9956011730205279,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 20,
+            "accuracy": 0.85
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 680,
+            "total": 682,
+            "accuracy": 0.9970674486803519,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 20,
+            "accuracy": 0.9
+          }
+        }
+      },
+      "punctuation_errors": {
+        ";": 1,
+        ":": 1,
+        "\\n": 1,
+        ".": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ";",
+          "predicted_symbol": "G",
+          "count": 1
+        },
+        {
+          "true_symbol": ":",
+          "predicted_symbol": "k",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "I",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": "U+0001",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__016",
+      "unknown_symbols": 21,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 765,
+            "total": 776,
+            "accuracy": 0.9858247422680413,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 21,
+            "accuracy": 0.7619047619047619
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 772,
+            "total": 776,
+            "accuracy": 0.9948453608247423,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 21,
+            "accuracy": 0.8095238095238095
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 766,
+            "total": 776,
+            "accuracy": 0.9871134020618557,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 21,
+            "accuracy": 0.8095238095238095
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 773,
+            "total": 776,
+            "accuracy": 0.9961340206185567,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 21,
+            "accuracy": 0.8571428571428571
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 774,
+            "total": 776,
+            "accuracy": 0.9974226804123711,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 19,
+            "total": 21,
+            "accuracy": 0.9047619047619048
+          }
+        }
+      },
+      "punctuation_errors": {
+        "\\n": 1,
+        ".": 1,
+        ":": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "A",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": "-",
+          "count": 1
+        },
+        {
+          "true_symbol": ":",
+          "predicted_symbol": "'",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__017",
+      "unknown_symbols": 15,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 731,
+            "total": 739,
+            "accuracy": 0.9891745602165088,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 15,
+            "accuracy": 0.8
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 737,
+            "total": 739,
+            "accuracy": 0.9972936400541272,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 15,
+            "accuracy": 0.8666666666666667
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 732,
+            "total": 739,
+            "accuracy": 0.9905277401894452,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 15,
+            "accuracy": 0.8666666666666667
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 737,
+            "total": 739,
+            "accuracy": 0.9972936400541272,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 15,
+            "accuracy": 0.8666666666666667
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 738,
+            "total": 739,
+            "accuracy": 0.9986468200270636,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 15,
+            "accuracy": 0.9333333333333333
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "I",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__018",
+      "unknown_symbols": 19,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 746,
+            "total": 756,
+            "accuracy": 0.9867724867724867,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 19,
+            "accuracy": 0.7894736842105263
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 753,
+            "total": 756,
+            "accuracy": 0.996031746031746,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 19,
+            "accuracy": 0.8421052631578947
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 747,
+            "total": 756,
+            "accuracy": 0.9880952380952381,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 19,
+            "accuracy": 0.8421052631578947
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 754,
+            "total": 756,
+            "accuracy": 0.9973544973544973,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 19,
+            "accuracy": 0.8947368421052632
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 755,
+            "total": 756,
+            "accuracy": 0.9986772486772487,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 19,
+            "accuracy": 0.9473684210526315
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1,
+        ";": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "I",
+          "count": 1
+        },
+        {
+          "true_symbol": ";",
+          "predicted_symbol": "'",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__019",
+      "unknown_symbols": 17,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 654,
+            "total": 662,
+            "accuracy": 0.9879154078549849,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 17,
+            "accuracy": 0.8235294117647058
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 660,
+            "total": 662,
+            "accuracy": 0.9969788519637462,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 17,
+            "accuracy": 0.8823529411764706
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 655,
+            "total": 662,
+            "accuracy": 0.9894259818731118,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 17,
+            "accuracy": 0.8823529411764706
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 660,
+            "total": 662,
+            "accuracy": 0.9969788519637462,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 17,
+            "accuracy": 0.8823529411764706
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 661,
+            "total": 662,
+            "accuracy": 0.9984894259818731,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 17,
+            "accuracy": 0.9411764705882353
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "M",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__020",
+      "unknown_symbols": 15,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 697,
+            "total": 703,
+            "accuracy": 0.9914651493598862,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 15,
+            "accuracy": 0.8
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 701,
+            "total": 703,
+            "accuracy": 0.9971550497866287,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 15,
+            "accuracy": 0.8666666666666667
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 698,
+            "total": 703,
+            "accuracy": 0.9928876244665719,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 15,
+            "accuracy": 0.8666666666666667
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 701,
+            "total": 703,
+            "accuracy": 0.9971550497866287,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 15,
+            "accuracy": 0.8666666666666667
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 702,
+            "total": 703,
+            "accuracy": 0.9985775248933144,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 15,
+            "accuracy": 0.9333333333333333
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": "U+0000",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "A",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__021",
+      "unknown_symbols": 18,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 673,
+            "total": 680,
+            "accuracy": 0.9897058823529412,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 18,
+            "accuracy": 0.8888888888888888
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 679,
+            "total": 680,
+            "accuracy": 0.9985294117647059,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 18,
+            "accuracy": 0.9444444444444444
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 674,
+            "total": 680,
+            "accuracy": 0.9911764705882353,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 18,
+            "accuracy": 0.9444444444444444
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 679,
+            "total": 680,
+            "accuracy": 0.9985294117647059,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 18,
+            "accuracy": 0.9444444444444444
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 680,
+            "total": 680,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 18,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        "\\n": 1,
+        ".": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "S",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__022",
+      "unknown_symbols": 23,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 674,
+            "total": 688,
+            "accuracy": 0.9796511627906976,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 23,
+            "accuracy": 0.6956521739130435
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 682,
+            "total": 688,
+            "accuracy": 0.9912790697674418,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 23,
+            "accuracy": 0.7391304347826086
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 675,
+            "total": 688,
+            "accuracy": 0.9811046511627907,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 23,
+            "accuracy": 0.7391304347826086
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 682,
+            "total": 688,
+            "accuracy": 0.9912790697674418,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 23,
+            "accuracy": 0.7391304347826086
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 683,
+            "total": 688,
+            "accuracy": 0.9927325581395349,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 23,
+            "accuracy": 0.782608695652174
+          }
+        }
+      },
+      "punctuation_errors": {
+        "\\n": 1,
+        ".": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "'",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__023",
+      "unknown_symbols": 19,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 758,
+            "total": 765,
+            "accuracy": 0.9908496732026144,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 19,
+            "accuracy": 0.8421052631578947
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 763,
+            "total": 765,
+            "accuracy": 0.9973856209150327,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 19,
+            "accuracy": 0.8947368421052632
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 759,
+            "total": 765,
+            "accuracy": 0.9921568627450981,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 19,
+            "accuracy": 0.8947368421052632
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 763,
+            "total": 765,
+            "accuracy": 0.9973856209150327,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 19,
+            "accuracy": 0.8947368421052632
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 764,
+            "total": 765,
+            "accuracy": 0.9986928104575163,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 19,
+            "accuracy": 0.9473684210526315
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "I",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__024",
+      "unknown_symbols": 19,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 714,
+            "total": 724,
+            "accuracy": 0.9861878453038674,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 19,
+            "accuracy": 0.8421052631578947
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 722,
+            "total": 724,
+            "accuracy": 0.9972375690607734,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 19,
+            "accuracy": 0.8947368421052632
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 715,
+            "total": 724,
+            "accuracy": 0.9875690607734806,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 19,
+            "accuracy": 0.8947368421052632
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 723,
+            "total": 724,
+            "accuracy": 0.9986187845303868,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 19,
+            "accuracy": 0.9473684210526315
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 724,
+            "total": 724,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 19,
+            "total": 19,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        ":": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": ":",
+          "predicted_symbol": "'",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "-",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__025",
+      "unknown_symbols": 18,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 735,
+            "total": 742,
+            "accuracy": 0.9905660377358491,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 18,
+            "accuracy": 0.8888888888888888
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 741,
+            "total": 742,
+            "accuracy": 0.9986522911051213,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 18,
+            "accuracy": 0.9444444444444444
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 736,
+            "total": 742,
+            "accuracy": 0.9919137466307277,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 18,
+            "accuracy": 0.9444444444444444
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 741,
+            "total": 742,
+            "accuracy": 0.9986522911051213,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 18,
+            "accuracy": 0.9444444444444444
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 742,
+            "total": 742,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 18,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        "\\n": 1,
+        ".": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "'",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__026",
+      "unknown_symbols": 19,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 682,
+            "total": 694,
+            "accuracy": 0.9827089337175793,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 19,
+            "accuracy": 0.6842105263157895
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 689,
+            "total": 694,
+            "accuracy": 0.9927953890489913,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 19,
+            "accuracy": 0.7368421052631579
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 683,
+            "total": 694,
+            "accuracy": 0.984149855907781,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 19,
+            "accuracy": 0.7368421052631579
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 693,
+            "total": 694,
+            "accuracy": 0.9985590778097982,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 19,
+            "accuracy": 0.9473684210526315
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 694,
+            "total": 694,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 19,
+            "total": 19,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        "'": 1,
+        "!": 1,
+        "\\n": 1,
+        ".": 1,
+        ":": 1,
+        "?": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "'",
+          "predicted_symbol": "-",
+          "count": 1
+        },
+        {
+          "true_symbol": "!",
+          "predicted_symbol": "'",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "U+0003",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": ":",
+          "predicted_symbol": "U+0004",
+          "count": 1
+        },
+        {
+          "true_symbol": "?",
+          "predicted_symbol": "U+0000",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__027",
+      "unknown_symbols": 13,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 657,
+            "total": 666,
+            "accuracy": 0.9864864864864865,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 10,
+            "total": 13,
+            "accuracy": 0.7692307692307693
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 663,
+            "total": 666,
+            "accuracy": 0.9954954954954955,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 11,
+            "total": 13,
+            "accuracy": 0.8461538461538461
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 658,
+            "total": 666,
+            "accuracy": 0.987987987987988,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 11,
+            "total": 13,
+            "accuracy": 0.8461538461538461
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 663,
+            "total": 666,
+            "accuracy": 0.9954954954954955,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 11,
+            "total": 13,
+            "accuracy": 0.8461538461538461
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 664,
+            "total": 666,
+            "accuracy": 0.996996996996997,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 13,
+            "accuracy": 0.9230769230769231
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": "-",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "q",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__028",
+      "unknown_symbols": 19,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 731,
+            "total": 743,
+            "accuracy": 0.9838492597577388,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 19,
+            "accuracy": 0.6842105263157895
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 737,
+            "total": 743,
+            "accuracy": 0.9919246298788694,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 19,
+            "accuracy": 0.7368421052631579
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 732,
+            "total": 743,
+            "accuracy": 0.9851951547779273,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 19,
+            "accuracy": 0.7368421052631579
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 740,
+            "total": 743,
+            "accuracy": 0.9959623149394348,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 19,
+            "accuracy": 0.8421052631578947
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 741,
+            "total": 743,
+            "accuracy": 0.9973082099596231,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 19,
+            "accuracy": 0.8947368421052632
+          }
+        }
+      },
+      "punctuation_errors": {
+        "'": 1,
+        ":": 1,
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "'",
+          "predicted_symbol": "-",
+          "count": 1
+        },
+        {
+          "true_symbol": ":",
+          "predicted_symbol": "'",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "I",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__029",
+      "unknown_symbols": 15,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 644,
+            "total": 654,
+            "accuracy": 0.9847094801223242,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 15,
+            "accuracy": 0.8
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 652,
+            "total": 654,
+            "accuracy": 0.9969418960244648,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 15,
+            "accuracy": 0.8666666666666667
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 645,
+            "total": 654,
+            "accuracy": 0.9862385321100917,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 15,
+            "accuracy": 0.8666666666666667
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 652,
+            "total": 654,
+            "accuracy": 0.9969418960244648,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 15,
+            "accuracy": 0.8666666666666667
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 653,
+            "total": 654,
+            "accuracy": 0.9984709480122325,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 15,
+            "accuracy": 0.9333333333333333
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "A",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__030",
+      "unknown_symbols": 16,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 663,
+            "total": 671,
+            "accuracy": 0.9880774962742176,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 16,
+            "accuracy": 0.8125
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 669,
+            "total": 671,
+            "accuracy": 0.9970193740685543,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 16,
+            "accuracy": 0.875
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 664,
+            "total": 671,
+            "accuracy": 0.9895678092399404,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 16,
+            "accuracy": 0.875
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 669,
+            "total": 671,
+            "accuracy": 0.9970193740685543,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 16,
+            "accuracy": 0.875
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 670,
+            "total": 671,
+            "accuracy": 0.9985096870342772,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 16,
+            "accuracy": 0.9375
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "A",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__031",
+      "unknown_symbols": 19,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 744,
+            "total": 757,
+            "accuracy": 0.9828269484808454,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 19,
+            "accuracy": 0.631578947368421
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 750,
+            "total": 757,
+            "accuracy": 0.9907529722589168,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 19,
+            "accuracy": 0.6842105263157895
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 745,
+            "total": 757,
+            "accuracy": 0.9841479524438573,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 19,
+            "accuracy": 0.6842105263157895
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 750,
+            "total": 757,
+            "accuracy": 0.9907529722589168,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 19,
+            "accuracy": 0.6842105263157895
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 751,
+            "total": 757,
+            "accuracy": 0.9920739762219286,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 19,
+            "accuracy": 0.7368421052631579
+          }
+        }
+      },
+      "punctuation_errors": {
+        "\\n": 1,
+        ".": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "-",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__032",
+      "unknown_symbols": 16,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 689,
+            "total": 696,
+            "accuracy": 0.9899425287356322,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 16,
+            "accuracy": 0.875
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 695,
+            "total": 696,
+            "accuracy": 0.9985632183908046,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 16,
+            "accuracy": 0.9375
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 690,
+            "total": 696,
+            "accuracy": 0.9913793103448276,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 16,
+            "accuracy": 0.9375
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 695,
+            "total": 696,
+            "accuracy": 0.9985632183908046,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 16,
+            "accuracy": 0.9375
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 696,
+            "total": 696,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 16,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        "\\n": 1,
+        ".": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "j",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": "U+0000",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__033",
+      "unknown_symbols": 14,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 782,
+            "total": 791,
+            "accuracy": 0.988621997471555,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 10,
+            "total": 14,
+            "accuracy": 0.7142857142857143
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 788,
+            "total": 791,
+            "accuracy": 0.9962073324905183,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 11,
+            "total": 14,
+            "accuracy": 0.7857142857142857
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 783,
+            "total": 791,
+            "accuracy": 0.9898862199747156,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 11,
+            "total": 14,
+            "accuracy": 0.7857142857142857
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 789,
+            "total": 791,
+            "accuracy": 0.9974715549936789,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 14,
+            "accuracy": 0.8571428571428571
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 790,
+            "total": 791,
+            "accuracy": 0.9987357774968394,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 14,
+            "accuracy": 0.9285714285714286
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        ":": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": ":",
+          "predicted_symbol": "'",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "U+0000",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__034",
+      "unknown_symbols": 16,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 647,
+            "total": 665,
+            "accuracy": 0.9729323308270676,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 11,
+            "total": 16,
+            "accuracy": 0.6875
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 655,
+            "total": 665,
+            "accuracy": 0.9849624060150376,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 16,
+            "accuracy": 0.75
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 648,
+            "total": 665,
+            "accuracy": 0.9744360902255639,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 16,
+            "accuracy": 0.75
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 655,
+            "total": 665,
+            "accuracy": 0.9849624060150376,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 16,
+            "accuracy": 0.75
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 656,
+            "total": 665,
+            "accuracy": 0.9864661654135338,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 16,
+            "accuracy": 0.8125
+          }
+        }
+      },
+      "punctuation_errors": {
+        "\\n": 1,
+        ".": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "I",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__035",
+      "unknown_symbols": 17,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 765,
+            "total": 772,
+            "accuracy": 0.9909326424870466,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 17,
+            "accuracy": 0.8823529411764706
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 771,
+            "total": 772,
+            "accuracy": 0.9987046632124352,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 17,
+            "accuracy": 0.9411764705882353
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 766,
+            "total": 772,
+            "accuracy": 0.9922279792746114,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 17,
+            "accuracy": 0.9411764705882353
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 771,
+            "total": 772,
+            "accuracy": 0.9987046632124352,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 17,
+            "accuracy": 0.9411764705882353
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 772,
+            "total": 772,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 17,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "A",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__036",
+      "unknown_symbols": 19,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 716,
+            "total": 723,
+            "accuracy": 0.9903181189488244,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 19,
+            "accuracy": 0.8947368421052632
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 722,
+            "total": 723,
+            "accuracy": 0.9986168741355463,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 19,
+            "accuracy": 0.9473684210526315
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 717,
+            "total": 723,
+            "accuracy": 0.991701244813278,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 19,
+            "accuracy": 0.9473684210526315
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 722,
+            "total": 723,
+            "accuracy": 0.9986168741355463,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 19,
+            "accuracy": 0.9473684210526315
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 723,
+            "total": 723,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 19,
+            "total": 19,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "I",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__037",
+      "unknown_symbols": 16,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 663,
+            "total": 676,
+            "accuracy": 0.9807692307692307,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 11,
+            "total": 16,
+            "accuracy": 0.6875
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 670,
+            "total": 676,
+            "accuracy": 0.9911242603550295,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 16,
+            "accuracy": 0.75
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 664,
+            "total": 676,
+            "accuracy": 0.9822485207100592,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 16,
+            "accuracy": 0.75
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 671,
+            "total": 676,
+            "accuracy": 0.992603550295858,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 16,
+            "accuracy": 0.8125
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 672,
+            "total": 676,
+            "accuracy": 0.9940828402366864,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 16,
+            "accuracy": 0.875
+          }
+        }
+      },
+      "punctuation_errors": {
+        "'": 1,
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "'",
+          "predicted_symbol": "U+0004",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "U+0000",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__038",
+      "unknown_symbols": 13,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 671,
+            "total": 680,
+            "accuracy": 0.986764705882353,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 9,
+            "total": 13,
+            "accuracy": 0.6923076923076923
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 677,
+            "total": 680,
+            "accuracy": 0.9955882352941177,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 10,
+            "total": 13,
+            "accuracy": 0.7692307692307693
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 672,
+            "total": 680,
+            "accuracy": 0.9882352941176471,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 10,
+            "total": 13,
+            "accuracy": 0.7692307692307693
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 677,
+            "total": 680,
+            "accuracy": 0.9955882352941177,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 10,
+            "total": 13,
+            "accuracy": 0.7692307692307693
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 678,
+            "total": 680,
+            "accuracy": 0.9970588235294118,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 11,
+            "total": 13,
+            "accuracy": 0.8461538461538461
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": "U+0000",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "E",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__039",
+      "unknown_symbols": 18,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 623,
+            "total": 633,
+            "accuracy": 0.9842022116903634,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 18,
+            "accuracy": 0.8333333333333334
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 631,
+            "total": 633,
+            "accuracy": 0.9968404423380727,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 18,
+            "accuracy": 0.8888888888888888
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 624,
+            "total": 633,
+            "accuracy": 0.985781990521327,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 18,
+            "accuracy": 0.8888888888888888
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 631,
+            "total": 633,
+            "accuracy": 0.9968404423380727,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 18,
+            "accuracy": 0.8888888888888888
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 632,
+            "total": 633,
+            "accuracy": 0.9984202211690363,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 18,
+            "accuracy": 0.9444444444444444
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "A",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__040",
+      "unknown_symbols": 15,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 702,
+            "total": 710,
+            "accuracy": 0.9887323943661972,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 15,
+            "accuracy": 0.8
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 708,
+            "total": 710,
+            "accuracy": 0.9971830985915493,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 15,
+            "accuracy": 0.8666666666666667
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 703,
+            "total": 710,
+            "accuracy": 0.9901408450704225,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 15,
+            "accuracy": 0.8666666666666667
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 708,
+            "total": 710,
+            "accuracy": 0.9971830985915493,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 15,
+            "accuracy": 0.8666666666666667
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 709,
+            "total": 710,
+            "accuracy": 0.9985915492957746,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 15,
+            "accuracy": 0.9333333333333333
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": "-",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "U+0000",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__041",
+      "unknown_symbols": 14,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 709,
+            "total": 724,
+            "accuracy": 0.9792817679558011,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 10,
+            "total": 14,
+            "accuracy": 0.7142857142857143
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 716,
+            "total": 724,
+            "accuracy": 0.988950276243094,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 11,
+            "total": 14,
+            "accuracy": 0.7857142857142857
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 710,
+            "total": 724,
+            "accuracy": 0.9806629834254144,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 11,
+            "total": 14,
+            "accuracy": 0.7857142857142857
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 716,
+            "total": 724,
+            "accuracy": 0.988950276243094,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 11,
+            "total": 14,
+            "accuracy": 0.7857142857142857
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 717,
+            "total": 724,
+            "accuracy": 0.9903314917127072,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 14,
+            "accuracy": 0.8571428571428571
+          }
+        }
+      },
+      "punctuation_errors": {
+        "\\n": 1,
+        ".": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "R",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__042",
+      "unknown_symbols": 17,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 738,
+            "total": 747,
+            "accuracy": 0.9879518072289156,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 17,
+            "accuracy": 0.7647058823529411
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 744,
+            "total": 747,
+            "accuracy": 0.9959839357429718,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 17,
+            "accuracy": 0.8235294117647058
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 739,
+            "total": 747,
+            "accuracy": 0.9892904953145917,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 17,
+            "accuracy": 0.8235294117647058
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 746,
+            "total": 747,
+            "accuracy": 0.998661311914324,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 17,
+            "accuracy": 0.9411764705882353
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 747,
+            "total": 747,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 17,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        "\\n": 1,
+        "'": 1,
+        ":": 1,
+        ".": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "A",
+          "count": 1
+        },
+        {
+          "true_symbol": "'",
+          "predicted_symbol": "-",
+          "count": 1
+        },
+        {
+          "true_symbol": ":",
+          "predicted_symbol": "'",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__043",
+      "unknown_symbols": 17,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 779,
+            "total": 787,
+            "accuracy": 0.9898348157560356,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 17,
+            "accuracy": 0.8235294117647058
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 785,
+            "total": 787,
+            "accuracy": 0.9974587039390089,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 17,
+            "accuracy": 0.8823529411764706
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 780,
+            "total": 787,
+            "accuracy": 0.9911054637865311,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 17,
+            "accuracy": 0.8823529411764706
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 786,
+            "total": 787,
+            "accuracy": 0.9987293519695044,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 17,
+            "accuracy": 0.9411764705882353
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 787,
+            "total": 787,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 17,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        ":": 1,
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ":",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": "U+0001",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "U+0000",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__044",
+      "unknown_symbols": 17,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 710,
+            "total": 719,
+            "accuracy": 0.9874826147426982,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 17,
+            "accuracy": 0.8235294117647058
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 716,
+            "total": 719,
+            "accuracy": 0.9958275382475661,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 17,
+            "accuracy": 0.8823529411764706
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 711,
+            "total": 719,
+            "accuracy": 0.9888734353268428,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 17,
+            "accuracy": 0.8823529411764706
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 716,
+            "total": 719,
+            "accuracy": 0.9958275382475661,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 17,
+            "accuracy": 0.8823529411764706
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 717,
+            "total": 719,
+            "accuracy": 0.9972183588317107,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 17,
+            "accuracy": 0.9411764705882353
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "I",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__045",
+      "unknown_symbols": 19,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 683,
+            "total": 690,
+            "accuracy": 0.9898550724637681,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 19,
+            "accuracy": 0.8421052631578947
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 688,
+            "total": 690,
+            "accuracy": 0.9971014492753624,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 19,
+            "accuracy": 0.8947368421052632
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 684,
+            "total": 690,
+            "accuracy": 0.991304347826087,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 19,
+            "accuracy": 0.8947368421052632
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 689,
+            "total": 690,
+            "accuracy": 0.9985507246376811,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 19,
+            "accuracy": 0.9473684210526315
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 690,
+            "total": 690,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 19,
+            "total": 19,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        ":": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": ":",
+          "predicted_symbol": "'",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "I",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__046",
+      "unknown_symbols": 18,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 758,
+            "total": 767,
+            "accuracy": 0.9882659713168188,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 18,
+            "accuracy": 0.8333333333333334
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 765,
+            "total": 767,
+            "accuracy": 0.9973924380704041,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 18,
+            "accuracy": 0.8888888888888888
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 759,
+            "total": 767,
+            "accuracy": 0.9895697522816167,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 18,
+            "accuracy": 0.8888888888888888
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 765,
+            "total": 767,
+            "accuracy": 0.9973924380704041,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 18,
+            "accuracy": 0.8888888888888888
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 766,
+            "total": 767,
+            "accuracy": 0.9986962190352021,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 18,
+            "accuracy": 0.9444444444444444
+          }
+        }
+      },
+      "punctuation_errors": {
+        "\\n": 1,
+        ".": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "'",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__047",
+      "unknown_symbols": 20,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 670,
+            "total": 679,
+            "accuracy": 0.9867452135493373,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 20,
+            "accuracy": 0.75
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 675,
+            "total": 679,
+            "accuracy": 0.9941089837997055,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 20,
+            "accuracy": 0.8
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 671,
+            "total": 679,
+            "accuracy": 0.9882179675994109,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 20,
+            "accuracy": 0.8
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 677,
+            "total": 679,
+            "accuracy": 0.9970544918998527,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 20,
+            "accuracy": 0.9
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 678,
+            "total": 679,
+            "accuracy": 0.9985272459499264,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 19,
+            "total": 20,
+            "accuracy": 0.95
+          }
+        }
+      },
+      "punctuation_errors": {
+        ":": 1,
+        "?": 1,
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ":",
+          "predicted_symbol": "-",
+          "count": 1
+        },
+        {
+          "true_symbol": "?",
+          "predicted_symbol": "'",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "A",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__048",
+      "unknown_symbols": 19,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 747,
+            "total": 755,
+            "accuracy": 0.9894039735099338,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 19,
+            "accuracy": 0.7894736842105263
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 752,
+            "total": 755,
+            "accuracy": 0.9960264900662251,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 19,
+            "accuracy": 0.8421052631578947
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 748,
+            "total": 755,
+            "accuracy": 0.990728476821192,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 19,
+            "accuracy": 0.8421052631578947
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 753,
+            "total": 755,
+            "accuracy": 0.9973509933774835,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 19,
+            "accuracy": 0.8947368421052632
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 754,
+            "total": 755,
+            "accuracy": 0.9986754966887417,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 19,
+            "accuracy": 0.9473684210526315
+          }
+        }
+      },
+      "punctuation_errors": {
+        "\\n": 1,
+        ".": 1,
+        "_": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "U+0004",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "_",
+          "predicted_symbol": "-",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__049",
+      "unknown_symbols": 21,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 749,
+            "total": 757,
+            "accuracy": 0.9894319682959049,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 21,
+            "accuracy": 0.8571428571428571
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 755,
+            "total": 757,
+            "accuracy": 0.9973579920739762,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 19,
+            "total": 21,
+            "accuracy": 0.9047619047619048
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 750,
+            "total": 757,
+            "accuracy": 0.9907529722589168,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 19,
+            "total": 21,
+            "accuracy": 0.9047619047619048
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 756,
+            "total": 757,
+            "accuracy": 0.9986789960369881,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 20,
+            "total": 21,
+            "accuracy": 0.9523809523809523
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 757,
+            "total": 757,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 21,
+            "total": 21,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        "\\n": 1,
+        ";": 1,
+        ".": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "D",
+          "count": 1
+        },
+        {
+          "true_symbol": ";",
+          "predicted_symbol": "'",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__050",
+      "unknown_symbols": 19,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 780,
+            "total": 788,
+            "accuracy": 0.9898477157360406,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 19,
+            "accuracy": 0.8421052631578947
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 786,
+            "total": 788,
+            "accuracy": 0.9974619289340102,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 19,
+            "accuracy": 0.8947368421052632
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 781,
+            "total": 788,
+            "accuracy": 0.9911167512690355,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 19,
+            "accuracy": 0.8947368421052632
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 787,
+            "total": 788,
+            "accuracy": 0.998730964467005,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 19,
+            "accuracy": 0.9473684210526315
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 788,
+            "total": 788,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 19,
+            "total": 19,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        ";": 1,
+        "\\n": 1,
+        ".": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ";",
+          "predicted_symbol": "'",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "I",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__051",
+      "unknown_symbols": 18,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 649,
+            "total": 656,
+            "accuracy": 0.989329268292683,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 18,
+            "accuracy": 0.8333333333333334
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 654,
+            "total": 656,
+            "accuracy": 0.9969512195121951,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 18,
+            "accuracy": 0.8888888888888888
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 650,
+            "total": 656,
+            "accuracy": 0.9908536585365854,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 18,
+            "accuracy": 0.8888888888888888
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 655,
+            "total": 656,
+            "accuracy": 0.9984756097560976,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 18,
+            "accuracy": 0.9444444444444444
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 656,
+            "total": 656,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 18,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        "\\n": 1,
+        ".": 1,
+        ":": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "-",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": "'",
+          "count": 1
+        },
+        {
+          "true_symbol": ":",
+          "predicted_symbol": ";",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__052",
+      "unknown_symbols": 15,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 771,
+            "total": 780,
+            "accuracy": 0.9884615384615385,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 15,
+            "accuracy": 0.8
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 778,
+            "total": 780,
+            "accuracy": 0.9974358974358974,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 15,
+            "accuracy": 0.8666666666666667
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 772,
+            "total": 780,
+            "accuracy": 0.9897435897435898,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 15,
+            "accuracy": 0.8666666666666667
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 778,
+            "total": 780,
+            "accuracy": 0.9974358974358974,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 15,
+            "accuracy": 0.8666666666666667
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 779,
+            "total": 780,
+            "accuracy": 0.9987179487179487,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 15,
+            "accuracy": 0.9333333333333333
+          }
+        }
+      },
+      "punctuation_errors": {
+        "\\n": 1,
+        ".": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "U+0000",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": "U+0001",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__053",
+      "unknown_symbols": 19,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 704,
+            "total": 713,
+            "accuracy": 0.9873772791023843,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 19,
+            "accuracy": 0.7894736842105263
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 708,
+            "total": 713,
+            "accuracy": 0.9929873772791024,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 19,
+            "accuracy": 0.8421052631578947
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 705,
+            "total": 713,
+            "accuracy": 0.9887798036465638,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 19,
+            "accuracy": 0.8421052631578947
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 712,
+            "total": 713,
+            "accuracy": 0.9985974754558204,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 18,
+            "total": 19,
+            "accuracy": 0.9473684210526315
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 713,
+            "total": 713,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 19,
+            "total": 19,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        "?": 1,
+        "\\n": 1,
+        ":": 1,
+        ".": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "?",
+          "predicted_symbol": "'",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "A",
+          "count": 1
+        },
+        {
+          "true_symbol": ":",
+          "predicted_symbol": "U+0004",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__054",
+      "unknown_symbols": 13,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 722,
+            "total": 729,
+            "accuracy": 0.99039780521262,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 11,
+            "total": 13,
+            "accuracy": 0.8461538461538461
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 728,
+            "total": 729,
+            "accuracy": 0.9986282578875172,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 13,
+            "accuracy": 0.9230769230769231
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 723,
+            "total": 729,
+            "accuracy": 0.9917695473251029,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 13,
+            "accuracy": 0.9230769230769231
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 728,
+            "total": 729,
+            "accuracy": 0.9986282578875172,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 13,
+            "accuracy": 0.9230769230769231
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 729,
+            "total": 729,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 13,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        "\\n": 1,
+        ".": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "U+0000",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": "U+0001",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__055",
+      "unknown_symbols": 15,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 757,
+            "total": 766,
+            "accuracy": 0.9882506527415144,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 12,
+            "total": 15,
+            "accuracy": 0.8
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 764,
+            "total": 766,
+            "accuracy": 0.9973890339425587,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 15,
+            "accuracy": 0.8666666666666667
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 758,
+            "total": 766,
+            "accuracy": 0.9895561357702349,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 15,
+            "accuracy": 0.8666666666666667
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 764,
+            "total": 766,
+            "accuracy": 0.9973890339425587,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 15,
+            "accuracy": 0.8666666666666667
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 765,
+            "total": 766,
+            "accuracy": 0.9986945169712794,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 15,
+            "accuracy": 0.9333333333333333
+          }
+        }
+      },
+      "punctuation_errors": {
+        "\\n": 1,
+        ".": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "'",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__056",
+      "unknown_symbols": 16,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 680,
+            "total": 687,
+            "accuracy": 0.9898107714701602,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 16,
+            "accuracy": 0.8125
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 685,
+            "total": 687,
+            "accuracy": 0.9970887918486172,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 16,
+            "accuracy": 0.875
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 681,
+            "total": 687,
+            "accuracy": 0.9912663755458515,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 16,
+            "accuracy": 0.875
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 686,
+            "total": 687,
+            "accuracy": 0.9985443959243085,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 16,
+            "accuracy": 0.9375
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 687,
+            "total": 687,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 16,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1,
+        "-": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": "-",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "q",
+          "count": 1
+        },
+        {
+          "true_symbol": "-",
+          "predicted_symbol": "U+0000",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__057",
+      "unknown_symbols": 17,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 760,
+            "total": 767,
+            "accuracy": 0.9908735332464146,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 17,
+            "accuracy": 0.8235294117647058
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 765,
+            "total": 767,
+            "accuracy": 0.9973924380704041,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 17,
+            "accuracy": 0.8823529411764706
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 761,
+            "total": 767,
+            "accuracy": 0.9921773142112125,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 17,
+            "accuracy": 0.8823529411764706
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 766,
+            "total": 767,
+            "accuracy": 0.9986962190352021,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 17,
+            "accuracy": 0.9411764705882353
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 767,
+            "total": 767,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 17,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        "\\n": 1,
+        ".": 1,
+        "'": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "'",
+          "count": 1
+        },
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "'",
+          "predicted_symbol": "-",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__058",
+      "unknown_symbols": 24,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 690,
+            "total": 704,
+            "accuracy": 0.9801136363636364,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 24,
+            "accuracy": 0.625
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 696,
+            "total": 704,
+            "accuracy": 0.9886363636363636,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 24,
+            "accuracy": 0.6666666666666666
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 691,
+            "total": 704,
+            "accuracy": 0.9815340909090909,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 24,
+            "accuracy": 0.6666666666666666
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 696,
+            "total": 704,
+            "accuracy": 0.9886363636363636,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 24,
+            "accuracy": 0.6666666666666666
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 697,
+            "total": 704,
+            "accuracy": 0.9900568181818182,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 24,
+            "accuracy": 0.7083333333333334
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "A",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__059",
+      "unknown_symbols": 17,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 745,
+            "total": 758,
+            "accuracy": 0.9828496042216359,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 17,
+            "accuracy": 0.8235294117647058
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 752,
+            "total": 758,
+            "accuracy": 0.9920844327176781,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 17,
+            "accuracy": 0.8823529411764706
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 746,
+            "total": 758,
+            "accuracy": 0.9841688654353562,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 17,
+            "accuracy": 0.8823529411764706
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 757,
+            "total": 758,
+            "accuracy": 0.9986807387862797,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 17,
+            "accuracy": 0.9411764705882353
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 758,
+            "total": 758,
+            "accuracy": 1.0,
+            "exact": true
+          },
+          "mapping": {
+            "correct": 17,
+            "total": 17,
+            "accuracy": 1.0
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "\\n": 1,
+        ",": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ",",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "S",
+          "count": 1
+        },
+        {
+          "true_symbol": ",",
+          "predicted_symbol": ";",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "episode_id": "train__060",
+      "unknown_symbols": 19,
+      "scenarios": {
+        "baseline": {
+          "characters": {
+            "correct": 776,
+            "total": 788,
+            "accuracy": 0.9847715736040609,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 13,
+            "total": 19,
+            "accuracy": 0.6842105263157895
+          }
+        },
+        "period_only": {
+          "characters": {
+            "correct": 783,
+            "total": 788,
+            "accuracy": 0.9936548223350253,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 19,
+            "accuracy": 0.7368421052631579
+          }
+        },
+        "newline_only": {
+          "characters": {
+            "correct": 777,
+            "total": 788,
+            "accuracy": 0.9860406091370558,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 14,
+            "total": 19,
+            "accuracy": 0.7368421052631579
+          }
+        },
+        "punctuation_all": {
+          "characters": {
+            "correct": 784,
+            "total": 788,
+            "accuracy": 0.9949238578680203,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 15,
+            "total": 19,
+            "accuracy": 0.7894736842105263
+          }
+        },
+        "punctuation_and_newline": {
+          "characters": {
+            "correct": 785,
+            "total": 788,
+            "accuracy": 0.9961928934010152,
+            "exact": false
+          },
+          "mapping": {
+            "correct": 16,
+            "total": 19,
+            "accuracy": 0.8421052631578947
+          }
+        }
+      },
+      "punctuation_errors": {
+        ".": 1,
+        "'": 1,
+        "\\n": 1
+      },
+      "wrong_assignments": [
+        {
+          "true_symbol": ".",
+          "predicted_symbol": ";",
+          "count": 1
+        },
+        {
+          "true_symbol": "'",
+          "predicted_symbol": "U+0002",
+          "count": 1
+        },
+        {
+          "true_symbol": "\\n",
+          "predicted_symbol": "I",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

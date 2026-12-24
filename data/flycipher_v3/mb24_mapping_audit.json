@@ -1,0 +1,4683 @@
+{
+  "note": "Query labels used only after predictions for evaluation.",
+  "aggregate": {
+    "episodes": 60,
+    "characters": 43518,
+    "char_correct": 42520,
+    "symbols": 2043,
+    "known_symbols": 1002,
+    "known_correct": 1002,
+    "unseen_symbols": 1041,
+    "unseen_correct": 631,
+    "known_chars": 36289,
+    "known_char_correct": 36289,
+    "unseen_chars": 7229,
+    "unseen_char_correct": 6231,
+    "mapping_exact": 0,
+    "exact": 0,
+    "bijective": 60,
+    "inconsistent": 0
+  },
+  "episodes": [
+    {
+      "episode_id": "train__001",
+      "characters": 722,
+      "symbols": 38,
+      "known_mapping_correct": 17,
+      "known_mapping_total": 17,
+      "unseen_mapping_correct": 12,
+      "unseen_mapping_total": 21,
+      "known_character_correct": 611,
+      "known_characters": 611,
+      "unseen_character_correct": 86,
+      "unseen_characters": 111,
+      "character_correct": 697,
+      "overall_character_accuracy": 0.9653739612188366,
+      "direct_lookup_accuracy": 0.8462603878116344,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'('",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 9,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x06'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'O'",
+          "predicted": "'M'",
+          "actual": "'-'",
+          "occurrences": 3,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "' '",
+          "predicted": "'S'",
+          "actual": "'A'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x1b'",
+          "predicted": "'B'",
+          "actual": "'C'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'K'",
+          "predicted": "'E'",
+          "actual": "'N'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'k'",
+          "predicted": "'A'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'y'",
+          "predicted": "'N'",
+          "actual": "'H'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x08'",
+          "predicted": "'W'",
+          "actual": "'D'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__002",
+      "characters": 768,
+      "symbols": 32,
+      "known_mapping_correct": 20,
+      "known_mapping_total": 20,
+      "unseen_mapping_correct": 6,
+      "unseen_mapping_total": 12,
+      "known_character_correct": 644,
+      "known_characters": 644,
+      "unseen_character_correct": 105,
+      "unseen_characters": 124,
+      "character_correct": 749,
+      "overall_character_accuracy": 0.9752604166666666,
+      "direct_lookup_accuracy": 0.8385416666666666,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'2'",
+          "predicted": "'S'",
+          "actual": "','",
+          "occurrences": 8,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'.'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'M'",
+          "predicted": "'M'",
+          "actual": "'z'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'a'",
+          "predicted": "'E'",
+          "actual": "'C'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'w'",
+          "predicted": "'A'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x04'",
+          "predicted": "'W'",
+          "actual": "':'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__003",
+      "characters": 779,
+      "symbols": 34,
+      "known_mapping_correct": 17,
+      "known_mapping_total": 17,
+      "unseen_mapping_correct": 9,
+      "unseen_mapping_total": 17,
+      "known_character_correct": 682,
+      "known_characters": 682,
+      "unseen_character_correct": 73,
+      "unseen_characters": 97,
+      "character_correct": 755,
+      "overall_character_accuracy": 0.9691912708600771,
+      "direct_lookup_accuracy": 0.8754813863928113,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "\"'\"",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 12,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'q'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x1f'",
+          "predicted": "'I'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'`'",
+          "predicted": "'E'",
+          "actual": "'U'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'>'",
+          "predicted": "'M'",
+          "actual": "'j'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'8'",
+          "predicted": "'q'",
+          "actual": "'x'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'k'",
+          "predicted": "'P'",
+          "actual": "\"'\"",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'S'",
+          "predicted": "'S'",
+          "actual": "'R'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__004",
+      "characters": 766,
+      "symbols": 39,
+      "known_mapping_correct": 18,
+      "known_mapping_total": 18,
+      "unseen_mapping_correct": 14,
+      "unseen_mapping_total": 21,
+      "known_character_correct": 658,
+      "known_characters": 658,
+      "unseen_character_correct": 95,
+      "unseen_characters": 108,
+      "character_correct": 753,
+      "overall_character_accuracy": 0.9830287206266318,
+      "direct_lookup_accuracy": 0.8590078328981723,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'C'",
+          "predicted": "\"'\"",
+          "actual": "'.'",
+          "occurrences": 7,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'s'",
+          "predicted": "'E'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'N'",
+          "predicted": "'F'",
+          "actual": "\"'\"",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'@'",
+          "predicted": "'-'",
+          "actual": "'z'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\\\'",
+          "predicted": "'P'",
+          "actual": "'j'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'!'",
+          "predicted": "'N'",
+          "actual": "'Y'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\r'",
+          "predicted": "'B'",
+          "actual": "'O'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__005",
+      "characters": 778,
+      "symbols": 34,
+      "known_mapping_correct": 16,
+      "known_mapping_total": 16,
+      "unseen_mapping_correct": 10,
+      "unseen_mapping_total": 18,
+      "known_character_correct": 679,
+      "known_characters": 679,
+      "unseen_character_correct": 74,
+      "unseen_characters": 99,
+      "character_correct": 753,
+      "overall_character_accuracy": 0.967866323907455,
+      "direct_lookup_accuracy": 0.8727506426735219,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'u'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 11,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'{'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'$'",
+          "predicted": "'q'",
+          "actual": "'x'",
+          "occurrences": 3,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x17'",
+          "predicted": "'I'",
+          "actual": "'-'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x1e'",
+          "predicted": "'E'",
+          "actual": "'N'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'-'",
+          "predicted": "'A'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x01'",
+          "predicted": "'T'",
+          "actual": "'z'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'l'",
+          "predicted": "'S'",
+          "actual": "'T'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__006",
+      "characters": 693,
+      "symbols": 34,
+      "known_mapping_correct": 17,
+      "known_mapping_total": 17,
+      "unseen_mapping_correct": 11,
+      "unseen_mapping_total": 17,
+      "known_character_correct": 602,
+      "known_characters": 602,
+      "unseen_character_correct": 71,
+      "unseen_characters": 91,
+      "character_correct": 673,
+      "overall_character_accuracy": 0.9711399711399712,
+      "direct_lookup_accuracy": 0.8686868686868687,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'D'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 8,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'j'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'b'",
+          "predicted": "'P'",
+          "actual": "\"'\"",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'4'",
+          "predicted": "'W'",
+          "actual": "'x'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x00'",
+          "predicted": "'E'",
+          "actual": "':'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'N'",
+          "predicted": "'M'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__007",
+      "characters": 686,
+      "symbols": 32,
+      "known_mapping_correct": 17,
+      "known_mapping_total": 17,
+      "unseen_mapping_correct": 10,
+      "unseen_mapping_total": 15,
+      "known_character_correct": 580,
+      "known_characters": 580,
+      "unseen_character_correct": 95,
+      "unseen_characters": 106,
+      "character_correct": 675,
+      "overall_character_accuracy": 0.9839650145772595,
+      "direct_lookup_accuracy": 0.8454810495626822,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'+'",
+          "predicted": "\"'\"",
+          "actual": "'.'",
+          "occurrences": 7,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\"'",
+          "predicted": "'T'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'6'",
+          "predicted": "'P'",
+          "actual": "'B'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'R'",
+          "predicted": "'S'",
+          "actual": "'L'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\r'",
+          "predicted": "'E'",
+          "actual": "\"'\"",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__008",
+      "characters": 701,
+      "symbols": 33,
+      "known_mapping_correct": 19,
+      "known_mapping_total": 19,
+      "unseen_mapping_correct": 8,
+      "unseen_mapping_total": 14,
+      "known_character_correct": 631,
+      "known_characters": 631,
+      "unseen_character_correct": 59,
+      "unseen_characters": 70,
+      "character_correct": 690,
+      "overall_character_accuracy": 0.9843081312410842,
+      "direct_lookup_accuracy": 0.9001426533523538,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'\\n'",
+          "predicted": "\"'\"",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'}'",
+          "predicted": "'A'",
+          "actual": "'-'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "';'",
+          "predicted": "'W'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'G'",
+          "predicted": "'M'",
+          "actual": "'B'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'T'",
+          "predicted": "'F'",
+          "actual": "'z'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'m'",
+          "predicted": "'I'",
+          "actual": "'A'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__009",
+      "characters": 729,
+      "symbols": 37,
+      "known_mapping_correct": 19,
+      "known_mapping_total": 19,
+      "unseen_mapping_correct": 10,
+      "unseen_mapping_total": 18,
+      "known_character_correct": 639,
+      "known_characters": 639,
+      "unseen_character_correct": 76,
+      "unseen_characters": 90,
+      "character_correct": 715,
+      "overall_character_accuracy": 0.9807956104252401,
+      "direct_lookup_accuracy": 0.8765432098765432,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'\\x0c'",
+          "predicted": "'-'",
+          "actual": "'.'",
+          "occurrences": 5,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'g'",
+          "predicted": "'E'",
+          "actual": "'1'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'d'",
+          "predicted": "\"'\"",
+          "actual": "'C'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'U'",
+          "predicted": "'B'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'a'",
+          "predicted": "'W'",
+          "actual": "'9'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'b'",
+          "predicted": "'q'",
+          "actual": "'-'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'H'",
+          "predicted": "'M'",
+          "actual": "'S'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'q'",
+          "predicted": "'S'",
+          "actual": "'4'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__010",
+      "characters": 743,
+      "symbols": 35,
+      "known_mapping_correct": 16,
+      "known_mapping_total": 16,
+      "unseen_mapping_correct": 11,
+      "unseen_mapping_total": 19,
+      "known_character_correct": 614,
+      "known_characters": 614,
+      "unseen_character_correct": 108,
+      "unseen_characters": 129,
+      "character_correct": 722,
+      "overall_character_accuracy": 0.971736204576043,
+      "direct_lookup_accuracy": 0.8263795423956931,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'+'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 7,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'.'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'<'",
+          "predicted": "'F'",
+          "actual": "'-'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'r'",
+          "predicted": "'E'",
+          "actual": "'x'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x14'",
+          "predicted": "'S'",
+          "actual": "'U'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "' '",
+          "predicted": "'W'",
+          "actual": "'E'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'('",
+          "predicted": "'P'",
+          "actual": "'j'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'{'",
+          "predicted": "'M'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__011",
+      "characters": 732,
+      "symbols": 37,
+      "known_mapping_correct": 18,
+      "known_mapping_total": 18,
+      "unseen_mapping_correct": 12,
+      "unseen_mapping_total": 19,
+      "known_character_correct": 624,
+      "known_characters": 624,
+      "unseen_character_correct": 92,
+      "unseen_characters": 108,
+      "character_correct": 716,
+      "overall_character_accuracy": 0.9781420765027322,
+      "direct_lookup_accuracy": 0.8524590163934426,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'\\n'",
+          "predicted": "'-'",
+          "actual": "'.'",
+          "occurrences": 7,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'j'",
+          "predicted": "'F'",
+          "actual": "'z'",
+          "occurrences": 4,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x00'",
+          "predicted": "'B'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'X'",
+          "predicted": "'M'",
+          "actual": "'D'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'4'",
+          "predicted": "\"'\"",
+          "actual": "':'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x08'",
+          "predicted": "'W'",
+          "actual": "'?'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'_'",
+          "predicted": "'E'",
+          "actual": "';'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__012",
+      "characters": 778,
+      "symbols": 31,
+      "known_mapping_correct": 17,
+      "known_mapping_total": 17,
+      "unseen_mapping_correct": 8,
+      "unseen_mapping_total": 14,
+      "known_character_correct": 703,
+      "known_characters": 703,
+      "unseen_character_correct": 55,
+      "unseen_characters": 75,
+      "character_correct": 758,
+      "overall_character_accuracy": 0.974293059125964,
+      "direct_lookup_accuracy": 0.903598971722365,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'e'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 10,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'v'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'p'",
+          "predicted": "'E'",
+          "actual": "'z'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x1c'",
+          "predicted": "'F'",
+          "actual": "';'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'D'",
+          "predicted": "'W'",
+          "actual": "':'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\r'",
+          "predicted": "'I'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__013",
+      "characters": 766,
+      "symbols": 33,
+      "known_mapping_correct": 16,
+      "known_mapping_total": 16,
+      "unseen_mapping_correct": 11,
+      "unseen_mapping_total": 17,
+      "known_character_correct": 663,
+      "known_characters": 663,
+      "unseen_character_correct": 91,
+      "unseen_characters": 103,
+      "character_correct": 754,
+      "overall_character_accuracy": 0.9843342036553525,
+      "direct_lookup_accuracy": 0.8655352480417755,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'('",
+          "predicted": "\"'\"",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'w'",
+          "predicted": "'q'",
+          "actual": "'x'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x05'",
+          "predicted": "'E'",
+          "actual": "'K'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'Q'",
+          "predicted": "'k'",
+          "actual": "'z'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'~'",
+          "predicted": "'S'",
+          "actual": "'j'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'!'",
+          "predicted": "'A'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__014",
+      "characters": 668,
+      "symbols": 33,
+      "known_mapping_correct": 17,
+      "known_mapping_total": 17,
+      "unseen_mapping_correct": 9,
+      "unseen_mapping_total": 16,
+      "known_character_correct": 565,
+      "known_characters": 565,
+      "unseen_character_correct": 85,
+      "unseen_characters": 103,
+      "character_correct": 650,
+      "overall_character_accuracy": 0.9730538922155688,
+      "direct_lookup_accuracy": 0.8458083832335329,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'\\x12'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 7,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'|'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'x'",
+          "predicted": "'S'",
+          "actual": "'x'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'e'",
+          "predicted": "'T'",
+          "actual": "'Y'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x1c'",
+          "predicted": "'M'",
+          "actual": "'H'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x13'",
+          "predicted": "'E'",
+          "actual": "'A'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'_'",
+          "predicted": "'A'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__015",
+      "characters": 682,
+      "symbols": 34,
+      "known_mapping_correct": 14,
+      "known_mapping_total": 14,
+      "unseen_mapping_correct": 13,
+      "unseen_mapping_total": 20,
+      "known_character_correct": 517,
+      "known_characters": 517,
+      "unseen_character_correct": 153,
+      "unseen_characters": 165,
+      "character_correct": 670,
+      "overall_character_accuracy": 0.9824046920821115,
+      "direct_lookup_accuracy": 0.7580645161290323,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'J'",
+          "predicted": "'-'",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x19'",
+          "predicted": "'W'",
+          "actual": "'N'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'E'",
+          "predicted": "'P'",
+          "actual": "'R'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\\\'",
+          "predicted": "'F'",
+          "actual": "'k'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x13'",
+          "predicted": "'k'",
+          "actual": "':'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x0c'",
+          "predicted": "'q'",
+          "actual": "';'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x16'",
+          "predicted": "'I'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__016",
+      "characters": 776,
+      "symbols": 37,
+      "known_mapping_correct": 16,
+      "known_mapping_total": 16,
+      "unseen_mapping_correct": 13,
+      "unseen_mapping_total": 21,
+      "known_character_correct": 646,
+      "known_characters": 646,
+      "unseen_character_correct": 116,
+      "unseen_characters": 130,
+      "character_correct": 762,
+      "overall_character_accuracy": 0.9819587628865979,
+      "direct_lookup_accuracy": 0.8324742268041238,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'8'",
+          "predicted": "'-'",
+          "actual": "'.'",
+          "occurrences": 7,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'P'",
+          "predicted": "'S'",
+          "actual": "':'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'~'",
+          "predicted": "'M'",
+          "actual": "'C'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x07'",
+          "predicted": "'W'",
+          "actual": "'j'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'J'",
+          "predicted": "'E'",
+          "actual": "'z'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "')'",
+          "predicted": "'A'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x11'",
+          "predicted": "'B'",
+          "actual": "'D'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'O'",
+          "predicted": "\"'\"",
+          "actual": "'S'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__017",
+      "characters": 739,
+      "symbols": 33,
+      "known_mapping_correct": 18,
+      "known_mapping_total": 18,
+      "unseen_mapping_correct": 8,
+      "unseen_mapping_total": 15,
+      "known_character_correct": 625,
+      "known_characters": 625,
+      "unseen_character_correct": 90,
+      "unseen_characters": 114,
+      "character_correct": 715,
+      "overall_character_accuracy": 0.9675236806495264,
+      "direct_lookup_accuracy": 0.8457374830852503,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'b'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 11,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'d'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'='",
+          "predicted": "'T'",
+          "actual": "'x'",
+          "occurrences": 3,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'s'",
+          "predicted": "'I'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x15'",
+          "predicted": "'S'",
+          "actual": "'z'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "' '",
+          "predicted": "'M'",
+          "actual": "'R'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'8'",
+          "predicted": "'W'",
+          "actual": "'B'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__018",
+      "characters": 756,
+      "symbols": 39,
+      "known_mapping_correct": 20,
+      "known_mapping_total": 20,
+      "unseen_mapping_correct": 13,
+      "unseen_mapping_total": 19,
+      "known_character_correct": 616,
+      "known_characters": 616,
+      "unseen_character_correct": 128,
+      "unseen_characters": 140,
+      "character_correct": 744,
+      "overall_character_accuracy": 0.9841269841269841,
+      "direct_lookup_accuracy": 0.8148148148148148,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'\\x02'",
+          "predicted": "'-'",
+          "actual": "'.'",
+          "occurrences": 7,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x06'",
+          "predicted": "'q'",
+          "actual": "'-'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'z'",
+          "predicted": "\"'\"",
+          "actual": "';'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\t'",
+          "predicted": "'W'",
+          "actual": "'D'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x0e'",
+          "predicted": "'P'",
+          "actual": "'C'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'S'",
+          "predicted": "'I'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__019",
+      "characters": 662,
+      "symbols": 31,
+      "known_mapping_correct": 14,
+      "known_mapping_total": 14,
+      "unseen_mapping_correct": 11,
+      "unseen_mapping_total": 17,
+      "known_character_correct": 506,
+      "known_characters": 506,
+      "unseen_character_correct": 144,
+      "unseen_characters": 156,
+      "character_correct": 650,
+      "overall_character_accuracy": 0.9818731117824774,
+      "direct_lookup_accuracy": 0.7643504531722054,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'\\x04'",
+          "predicted": "\"'\"",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'0'",
+          "predicted": "'E'",
+          "actual": "'x'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "')'",
+          "predicted": "'F'",
+          "actual": "'C'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x1a'",
+          "predicted": "'A'",
+          "actual": "'O'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'6'",
+          "predicted": "'M'",
+          "actual": "'N'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "':'",
+          "predicted": "'W'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__020",
+      "characters": 703,
+      "symbols": 30,
+      "known_mapping_correct": 15,
+      "known_mapping_total": 15,
+      "unseen_mapping_correct": 12,
+      "unseen_mapping_total": 15,
+      "known_character_correct": 587,
+      "known_characters": 587,
+      "unseen_character_correct": 110,
+      "unseen_characters": 116,
+      "character_correct": 697,
+      "overall_character_accuracy": 0.9914651493598862,
+      "direct_lookup_accuracy": 0.8349928876244666,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'k'",
+          "predicted": "'q'",
+          "actual": "'.'",
+          "occurrences": 4,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'c'",
+          "predicted": "'M'",
+          "actual": "'z'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'-'",
+          "predicted": "'W'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__021",
+      "characters": 680,
+      "symbols": 32,
+      "known_mapping_correct": 14,
+      "known_mapping_total": 14,
+      "unseen_mapping_correct": 12,
+      "unseen_mapping_total": 18,
+      "known_character_correct": 532,
+      "known_characters": 532,
+      "unseen_character_correct": 137,
+      "unseen_characters": 148,
+      "character_correct": 669,
+      "overall_character_accuracy": 0.9838235294117647,
+      "direct_lookup_accuracy": 0.7823529411764706,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'\\x16'",
+          "predicted": "\"'\"",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x1a'",
+          "predicted": "'T'",
+          "actual": "'V'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'q'",
+          "predicted": "'S'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x18'",
+          "predicted": "'E'",
+          "actual": "'U'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'h'",
+          "predicted": "'W'",
+          "actual": "'x'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'R'",
+          "predicted": "'M'",
+          "actual": "'B'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__022",
+      "characters": 688,
+      "symbols": 38,
+      "known_mapping_correct": 15,
+      "known_mapping_total": 15,
+      "unseen_mapping_correct": 15,
+      "unseen_mapping_total": 23,
+      "known_character_correct": 503,
+      "known_characters": 503,
+      "unseen_character_correct": 170,
+      "unseen_characters": 185,
+      "character_correct": 673,
+      "overall_character_accuracy": 0.9781976744186046,
+      "direct_lookup_accuracy": 0.7311046511627907,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'f'",
+          "predicted": "'-'",
+          "actual": "'.'",
+          "occurrences": 8,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x00'",
+          "predicted": "'W'",
+          "actual": "'3'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x0f'",
+          "predicted": "\"'\"",
+          "actual": "'2'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x15'",
+          "predicted": "'N'",
+          "actual": "'4'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'|'",
+          "predicted": "'M'",
+          "actual": "'8'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'L'",
+          "predicted": "'A'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'='",
+          "predicted": "'E'",
+          "actual": "'1'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'_'",
+          "predicted": "'x'",
+          "actual": "'j'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__023",
+      "characters": 765,
+      "symbols": 33,
+      "known_mapping_correct": 14,
+      "known_mapping_total": 14,
+      "unseen_mapping_correct": 12,
+      "unseen_mapping_total": 19,
+      "known_character_correct": 589,
+      "known_characters": 589,
+      "unseen_character_correct": 159,
+      "unseen_characters": 176,
+      "character_correct": 748,
+      "overall_character_accuracy": 0.9777777777777777,
+      "direct_lookup_accuracy": 0.7699346405228759,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'e'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 7,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'f'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 5,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\"'",
+          "predicted": "'S'",
+          "actual": "'j'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x17'",
+          "predicted": "'E'",
+          "actual": "'R'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x18'",
+          "predicted": "'W'",
+          "actual": "'x'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'h'",
+          "predicted": "'I'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'L'",
+          "predicted": "'T'",
+          "actual": "'z'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__024",
+      "characters": 724,
+      "symbols": 36,
+      "known_mapping_correct": 17,
+      "known_mapping_total": 17,
+      "unseen_mapping_correct": 13,
+      "unseen_mapping_total": 19,
+      "known_character_correct": 599,
+      "known_characters": 599,
+      "unseen_character_correct": 112,
+      "unseen_characters": 125,
+      "character_correct": 711,
+      "overall_character_accuracy": 0.9820441988950276,
+      "direct_lookup_accuracy": 0.8273480662983426,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'\\x0c'",
+          "predicted": "\"'\"",
+          "actual": "'.'",
+          "occurrences": 8,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'9'",
+          "predicted": "'S'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x15'",
+          "predicted": "'B'",
+          "actual": "'j'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'7'",
+          "predicted": "'E'",
+          "actual": "'x'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'('",
+          "predicted": "'A'",
+          "actual": "':'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'y'",
+          "predicted": "'F'",
+          "actual": "'O'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__025",
+      "characters": 742,
+      "symbols": 34,
+      "known_mapping_correct": 16,
+      "known_mapping_total": 16,
+      "unseen_mapping_correct": 12,
+      "unseen_mapping_total": 18,
+      "known_character_correct": 571,
+      "known_characters": 571,
+      "unseen_character_correct": 160,
+      "unseen_characters": 171,
+      "character_correct": 731,
+      "overall_character_accuracy": 0.9851752021563343,
+      "direct_lookup_accuracy": 0.7695417789757413,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'}'",
+          "predicted": "\"'\"",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'Q'",
+          "predicted": "'A'",
+          "actual": "'x'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x15'",
+          "predicted": "'F'",
+          "actual": "'j'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "' '",
+          "predicted": "'W'",
+          "actual": "'C'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'{'",
+          "predicted": "'E'",
+          "actual": "'O'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'4'",
+          "predicted": "'S'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__026",
+      "characters": 694,
+      "symbols": 35,
+      "known_mapping_correct": 16,
+      "known_mapping_total": 16,
+      "unseen_mapping_correct": 11,
+      "unseen_mapping_total": 19,
+      "known_character_correct": 546,
+      "known_characters": 546,
+      "unseen_character_correct": 133,
+      "unseen_characters": 148,
+      "character_correct": 679,
+      "overall_character_accuracy": 0.978386167146974,
+      "direct_lookup_accuracy": 0.7867435158501441,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'g'",
+          "predicted": "\"'\"",
+          "actual": "'.'",
+          "occurrences": 7,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'='",
+          "predicted": "'W'",
+          "actual": "'x'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'}'",
+          "predicted": "'S'",
+          "actual": "'?'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'Z'",
+          "predicted": "'E'",
+          "actual": "'O'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x0f'",
+          "predicted": "'P'",
+          "actual": "'!'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'>'",
+          "predicted": "'M'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x0b'",
+          "predicted": "'B'",
+          "actual": "\"'\"",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'v'",
+          "predicted": "'F'",
+          "actual": "':'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__027",
+      "characters": 666,
+      "symbols": 31,
+      "known_mapping_correct": 18,
+      "known_mapping_total": 18,
+      "unseen_mapping_correct": 9,
+      "unseen_mapping_total": 13,
+      "known_character_correct": 589,
+      "known_characters": 589,
+      "unseen_character_correct": 68,
+      "unseen_characters": 77,
+      "character_correct": 657,
+      "overall_character_accuracy": 0.9864864864864865,
+      "direct_lookup_accuracy": 0.8843843843843844,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'L'",
+          "predicted": "'E'",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'H'",
+          "predicted": "'M'",
+          "actual": "'B'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'|'",
+          "predicted": "'I'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'k'",
+          "predicted": "'A'",
+          "actual": "'j'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__028",
+      "characters": 743,
+      "symbols": 35,
+      "known_mapping_correct": 16,
+      "known_mapping_total": 16,
+      "unseen_mapping_correct": 11,
+      "unseen_mapping_total": 19,
+      "known_character_correct": 624,
+      "known_characters": 624,
+      "unseen_character_correct": 99,
+      "unseen_characters": 119,
+      "character_correct": 723,
+      "overall_character_accuracy": 0.9730820995962315,
+      "direct_lookup_accuracy": 0.8398384925975774,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "';'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 7,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'W'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'5'",
+          "predicted": "'P'",
+          "actual": "\"'\"",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x1f'",
+          "predicted": "'F'",
+          "actual": "'G'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'x'",
+          "predicted": "'W'",
+          "actual": "'z'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'R'",
+          "predicted": "'E'",
+          "actual": "':'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'i'",
+          "predicted": "'S'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'O'",
+          "predicted": "'M'",
+          "actual": "'R'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__029",
+      "characters": 654,
+      "symbols": 33,
+      "known_mapping_correct": 18,
+      "known_mapping_total": 18,
+      "unseen_mapping_correct": 9,
+      "unseen_mapping_total": 15,
+      "known_character_correct": 537,
+      "known_characters": 537,
+      "unseen_character_correct": 96,
+      "unseen_characters": 117,
+      "character_correct": 633,
+      "overall_character_accuracy": 0.9678899082568807,
+      "direct_lookup_accuracy": 0.8211009174311926,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'C'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 9,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\t'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 8,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'t'",
+          "predicted": "'A'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x11'",
+          "predicted": "'W'",
+          "actual": "'O'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'X'",
+          "predicted": "'q'",
+          "actual": "'S'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'!'",
+          "predicted": "'T'",
+          "actual": "'x'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__030",
+      "characters": 671,
+      "symbols": 34,
+      "known_mapping_correct": 18,
+      "known_mapping_total": 18,
+      "unseen_mapping_correct": 8,
+      "unseen_mapping_total": 16,
+      "known_character_correct": 597,
+      "known_characters": 597,
+      "unseen_character_correct": 51,
+      "unseen_characters": 74,
+      "character_correct": 648,
+      "overall_character_accuracy": 0.9657228017883756,
+      "direct_lookup_accuracy": 0.8897168405365127,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'\\x07'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 10,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'h'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'['",
+          "predicted": "'P'",
+          "actual": "'x'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'}'",
+          "predicted": "'E'",
+          "actual": "'j'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'%'",
+          "predicted": "'I'",
+          "actual": "'A'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'+'",
+          "predicted": "'W'",
+          "actual": "\"'\"",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'r'",
+          "predicted": "'A'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x08'",
+          "predicted": "'M'",
+          "actual": "'B'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__031",
+      "characters": 757,
+      "symbols": 35,
+      "known_mapping_correct": 16,
+      "known_mapping_total": 16,
+      "unseen_mapping_correct": 11,
+      "unseen_mapping_total": 19,
+      "known_character_correct": 662,
+      "known_characters": 662,
+      "unseen_character_correct": 80,
+      "unseen_characters": 95,
+      "character_correct": 742,
+      "overall_character_accuracy": 0.9801849405548216,
+      "direct_lookup_accuracy": 0.8745046235138706,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'X'",
+          "predicted": "\"'\"",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'P'",
+          "predicted": "'q'",
+          "actual": "'x'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'V'",
+          "predicted": "'E'",
+          "actual": "'9'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "\"'\"",
+          "predicted": "'P'",
+          "actual": "'C'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x7f'",
+          "predicted": "'M'",
+          "actual": "'5'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'%'",
+          "predicted": "'W'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'6'",
+          "predicted": "'S'",
+          "actual": "'N'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'p'",
+          "predicted": "'F'",
+          "actual": "'1'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__032",
+      "characters": 696,
+      "symbols": 31,
+      "known_mapping_correct": 15,
+      "known_mapping_total": 15,
+      "unseen_mapping_correct": 10,
+      "unseen_mapping_total": 16,
+      "known_character_correct": 584,
+      "known_characters": 584,
+      "unseen_character_correct": 94,
+      "unseen_characters": 112,
+      "character_correct": 678,
+      "overall_character_accuracy": 0.9741379310344828,
+      "direct_lookup_accuracy": 0.8390804597701149,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "')'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 7,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "']'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'Z'",
+          "predicted": "'I'",
+          "actual": "'x'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'W'",
+          "predicted": "'M'",
+          "actual": "'O'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'d'",
+          "predicted": "'A'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\n'",
+          "predicted": "'E'",
+          "actual": "'R'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__033",
+      "characters": 791,
+      "symbols": 32,
+      "known_mapping_correct": 18,
+      "known_mapping_total": 18,
+      "unseen_mapping_correct": 7,
+      "unseen_mapping_total": 14,
+      "known_character_correct": 705,
+      "known_characters": 705,
+      "unseen_character_correct": 67,
+      "unseen_characters": 86,
+      "character_correct": 772,
+      "overall_character_accuracy": 0.9759797724399494,
+      "direct_lookup_accuracy": 0.8912768647281921,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'i'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 8,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'!'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'E'",
+          "predicted": "'W'",
+          "actual": "'G'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'2'",
+          "predicted": "'I'",
+          "actual": "':'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'|'",
+          "predicted": "'A'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'8'",
+          "predicted": "'T'",
+          "actual": "'S'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'?'",
+          "predicted": "'M'",
+          "actual": "'j'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__034",
+      "characters": 665,
+      "symbols": 34,
+      "known_mapping_correct": 18,
+      "known_mapping_total": 18,
+      "unseen_mapping_correct": 6,
+      "unseen_mapping_total": 16,
+      "known_character_correct": 544,
+      "known_characters": 544,
+      "unseen_character_correct": 88,
+      "unseen_characters": 121,
+      "character_correct": 632,
+      "overall_character_accuracy": 0.9503759398496241,
+      "direct_lookup_accuracy": 0.8180451127819549,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'9'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 8,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'L'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 8,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'*'",
+          "predicted": "'A'",
+          "actual": "'I'",
+          "occurrences": 7,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'^'",
+          "predicted": "'W'",
+          "actual": "'x'",
+          "occurrences": 3,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'#'",
+          "predicted": "'M'",
+          "actual": "'j'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'G'",
+          "predicted": "'E'",
+          "actual": "'U'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'7'",
+          "predicted": "'F'",
+          "actual": "'W'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'i'",
+          "predicted": "'q'",
+          "actual": "'J'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'k'",
+          "predicted": "'I'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'_'",
+          "predicted": "'P'",
+          "actual": "'Y'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__035",
+      "characters": 772,
+      "symbols": 35,
+      "known_mapping_correct": 18,
+      "known_mapping_total": 18,
+      "unseen_mapping_correct": 10,
+      "unseen_mapping_total": 17,
+      "known_character_correct": 709,
+      "known_characters": 709,
+      "unseen_character_correct": 50,
+      "unseen_characters": 63,
+      "character_correct": 759,
+      "overall_character_accuracy": 0.9831606217616581,
+      "direct_lookup_accuracy": 0.9183937823834197,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'\\x12'",
+          "predicted": "'-'",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x10'",
+          "predicted": "'S'",
+          "actual": "'z'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'G'",
+          "predicted": "'W'",
+          "actual": "'H'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'L'",
+          "predicted": "'M'",
+          "actual": "'S'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'6'",
+          "predicted": "'A'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x0e'",
+          "predicted": "'F'",
+          "actual": "'U'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'o'",
+          "predicted": "'T'",
+          "actual": "'-'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__036",
+      "characters": 723,
+      "symbols": 32,
+      "known_mapping_correct": 13,
+      "known_mapping_total": 13,
+      "unseen_mapping_correct": 15,
+      "unseen_mapping_total": 19,
+      "known_character_correct": 560,
+      "known_characters": 560,
+      "unseen_character_correct": 144,
+      "unseen_characters": 163,
+      "character_correct": 704,
+      "overall_character_accuracy": 0.9737206085753803,
+      "direct_lookup_accuracy": 0.7745504840940526,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'\\x0f'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 10,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'G'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'='",
+          "predicted": "'E'",
+          "actual": "'x'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'K'",
+          "predicted": "'I'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__037",
+      "characters": 676,
+      "symbols": 34,
+      "known_mapping_correct": 18,
+      "known_mapping_total": 18,
+      "unseen_mapping_correct": 11,
+      "unseen_mapping_total": 16,
+      "known_character_correct": 573,
+      "known_characters": 573,
+      "unseen_character_correct": 92,
+      "unseen_characters": 103,
+      "character_correct": 665,
+      "overall_character_accuracy": 0.9837278106508875,
+      "direct_lookup_accuracy": 0.8476331360946746,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'I'",
+          "predicted": "\"'\"",
+          "actual": "'.'",
+          "occurrences": 7,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'x'",
+          "predicted": "'W'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'#'",
+          "predicted": "'P'",
+          "actual": "\"'\"",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'8'",
+          "predicted": "'E'",
+          "actual": "'j'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'v'",
+          "predicted": "'F'",
+          "actual": "'H'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__038",
+      "characters": 680,
+      "symbols": 31,
+      "known_mapping_correct": 18,
+      "known_mapping_total": 18,
+      "unseen_mapping_correct": 7,
+      "unseen_mapping_total": 13,
+      "known_character_correct": 541,
+      "known_characters": 541,
+      "unseen_character_correct": 128,
+      "unseen_characters": 139,
+      "character_correct": 669,
+      "overall_character_accuracy": 0.9838235294117647,
+      "direct_lookup_accuracy": 0.7955882352941176,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'\\x01'",
+          "predicted": "'S'",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'x'",
+          "predicted": "'M'",
+          "actual": "'H'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'G'",
+          "predicted": "'E'",
+          "actual": "'q'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x1e'",
+          "predicted": "'W'",
+          "actual": "'N'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'f'",
+          "predicted": "'A'",
+          "actual": "'S'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'4'",
+          "predicted": "'I'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__039",
+      "characters": 633,
+      "symbols": 34,
+      "known_mapping_correct": 16,
+      "known_mapping_total": 16,
+      "unseen_mapping_correct": 11,
+      "unseen_mapping_total": 18,
+      "known_character_correct": 532,
+      "known_characters": 532,
+      "unseen_character_correct": 79,
+      "unseen_characters": 101,
+      "character_correct": 611,
+      "overall_character_accuracy": 0.9652448657187994,
+      "direct_lookup_accuracy": 0.8404423380726699,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'['",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 9,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'p'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 8,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'A'",
+          "predicted": "'q'",
+          "actual": "'C'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x7f'",
+          "predicted": "'M'",
+          "actual": "'x'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x1e'",
+          "predicted": "'E'",
+          "actual": "'O'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "']'",
+          "predicted": "'A'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x01'",
+          "predicted": "'F'",
+          "actual": "'R'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__040",
+      "characters": 710,
+      "symbols": 32,
+      "known_mapping_correct": 17,
+      "known_mapping_total": 17,
+      "unseen_mapping_correct": 9,
+      "unseen_mapping_total": 15,
+      "known_character_correct": 600,
+      "known_characters": 600,
+      "unseen_character_correct": 98,
+      "unseen_characters": 110,
+      "character_correct": 698,
+      "overall_character_accuracy": 0.9830985915492958,
+      "direct_lookup_accuracy": 0.8450704225352113,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'g'",
+          "predicted": "'S'",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x7f'",
+          "predicted": "'P'",
+          "actual": "'z'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'k'",
+          "predicted": "'E'",
+          "actual": "'C'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x10'",
+          "predicted": "'A'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x13'",
+          "predicted": "'I'",
+          "actual": "'O'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'l'",
+          "predicted": "'M'",
+          "actual": "'H'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__041",
+      "characters": 724,
+      "symbols": 32,
+      "known_mapping_correct": 18,
+      "known_mapping_total": 18,
+      "unseen_mapping_correct": 7,
+      "unseen_mapping_total": 14,
+      "known_character_correct": 640,
+      "known_characters": 640,
+      "unseen_character_correct": 70,
+      "unseen_characters": 84,
+      "character_correct": 710,
+      "overall_character_accuracy": 0.9806629834254144,
+      "direct_lookup_accuracy": 0.8839779005524862,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'m'",
+          "predicted": "\"'\"",
+          "actual": "'.'",
+          "occurrences": 7,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'f'",
+          "predicted": "'T'",
+          "actual": "'R'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x1f'",
+          "predicted": "'M'",
+          "actual": "'B'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "';'",
+          "predicted": "'q'",
+          "actual": "'j'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x1a'",
+          "predicted": "'I'",
+          "actual": "'K'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'B'",
+          "predicted": "'W'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'v'",
+          "predicted": "'E'",
+          "actual": "'S'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__042",
+      "characters": 747,
+      "symbols": 33,
+      "known_mapping_correct": 16,
+      "known_mapping_total": 16,
+      "unseen_mapping_correct": 9,
+      "unseen_mapping_total": 17,
+      "known_character_correct": 551,
+      "known_characters": 551,
+      "unseen_character_correct": 175,
+      "unseen_characters": 196,
+      "character_correct": 726,
+      "overall_character_accuracy": 0.9718875502008032,
+      "direct_lookup_accuracy": 0.7376171352074966,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'7'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 9,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x7f'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'`'",
+          "predicted": "'A'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'#'",
+          "predicted": "'q'",
+          "actual": "\"'\"",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'j'",
+          "predicted": "'E'",
+          "actual": "'V'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'%'",
+          "predicted": "'M'",
+          "actual": "':'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'k'",
+          "predicted": "'W'",
+          "actual": "'x'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'m'",
+          "predicted": "'S'",
+          "actual": "'O'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__043",
+      "characters": 787,
+      "symbols": 33,
+      "known_mapping_correct": 16,
+      "known_mapping_total": 16,
+      "unseen_mapping_correct": 10,
+      "unseen_mapping_total": 17,
+      "known_character_correct": 609,
+      "known_characters": 609,
+      "unseen_character_correct": 157,
+      "unseen_characters": 178,
+      "character_correct": 766,
+      "overall_character_accuracy": 0.9733163913595934,
+      "direct_lookup_accuracy": 0.7738246505717916,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'\\x1d'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 9,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'H'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'K'",
+          "predicted": "'k'",
+          "actual": "'x'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'@'",
+          "predicted": "'S'",
+          "actual": "':'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'X'",
+          "predicted": "'W'",
+          "actual": "'j'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'l'",
+          "predicted": "'I'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'3'",
+          "predicted": "'P'",
+          "actual": "'C'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__044",
+      "characters": 719,
+      "symbols": 32,
+      "known_mapping_correct": 15,
+      "known_mapping_total": 15,
+      "unseen_mapping_correct": 11,
+      "unseen_mapping_total": 17,
+      "known_character_correct": 615,
+      "known_characters": 615,
+      "unseen_character_correct": 84,
+      "unseen_characters": 104,
+      "character_correct": 699,
+      "overall_character_accuracy": 0.972183588317107,
+      "direct_lookup_accuracy": 0.8553546592489569,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'J'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 10,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x0b'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'%'",
+          "predicted": "'F'",
+          "actual": "'x'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'h'",
+          "predicted": "'W'",
+          "actual": "'C'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'='",
+          "predicted": "'T'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'4'",
+          "predicted": "'S'",
+          "actual": "'z'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__045",
+      "characters": 690,
+      "symbols": 35,
+      "known_mapping_correct": 16,
+      "known_mapping_total": 16,
+      "unseen_mapping_correct": 10,
+      "unseen_mapping_total": 19,
+      "known_character_correct": 509,
+      "known_characters": 509,
+      "unseen_character_correct": 162,
+      "unseen_characters": 181,
+      "character_correct": 671,
+      "overall_character_accuracy": 0.972463768115942,
+      "direct_lookup_accuracy": 0.7376811594202899,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'\\x05'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 5,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'o'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 5,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'I'",
+          "predicted": "'q'",
+          "actual": "'x'",
+          "occurrences": 3,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'2'",
+          "predicted": "'P'",
+          "actual": "'-'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'^'",
+          "predicted": "'F'",
+          "actual": "'H'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'T'",
+          "predicted": "'E'",
+          "actual": "'D'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'z'",
+          "predicted": "'M'",
+          "actual": "'j'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x1d'",
+          "predicted": "'W'",
+          "actual": "':'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'0'",
+          "predicted": "'I'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__046",
+      "characters": 767,
+      "symbols": 34,
+      "known_mapping_correct": 16,
+      "known_mapping_total": 16,
+      "unseen_mapping_correct": 12,
+      "unseen_mapping_total": 18,
+      "known_character_correct": 626,
+      "known_characters": 626,
+      "unseen_character_correct": 126,
+      "unseen_characters": 141,
+      "character_correct": 752,
+      "overall_character_accuracy": 0.9804432855280313,
+      "direct_lookup_accuracy": 0.8161668839634941,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'5'",
+          "predicted": "\"'\"",
+          "actual": "'.'",
+          "occurrences": 7,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x18'",
+          "predicted": "'P'",
+          "actual": "'x'",
+          "occurrences": 4,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x05'",
+          "predicted": "'M'",
+          "actual": "'N'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x14'",
+          "predicted": "'E'",
+          "actual": "'O'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'R'",
+          "predicted": "'F'",
+          "actual": "'E'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'*'",
+          "predicted": "'W'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__047",
+      "characters": 679,
+      "symbols": 36,
+      "known_mapping_correct": 16,
+      "known_mapping_total": 16,
+      "unseen_mapping_correct": 10,
+      "unseen_mapping_total": 20,
+      "known_character_correct": 580,
+      "known_characters": 580,
+      "unseen_character_correct": 76,
+      "unseen_characters": 99,
+      "character_correct": 656,
+      "overall_character_accuracy": 0.9661266568483063,
+      "direct_lookup_accuracy": 0.8541973490427098,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'\\x1c'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 10,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'3'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 5,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'/'",
+          "predicted": "'q'",
+          "actual": "'z'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x06'",
+          "predicted": "'M'",
+          "actual": "'C'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x15'",
+          "predicted": "'A'",
+          "actual": "':'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x17'",
+          "predicted": "'F'",
+          "actual": "'R'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'X'",
+          "predicted": "'P'",
+          "actual": "'O'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'1'",
+          "predicted": "'E'",
+          "actual": "'?'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'Y'",
+          "predicted": "'I'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\r'",
+          "predicted": "'B'",
+          "actual": "'J'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__048",
+      "characters": 755,
+      "symbols": 35,
+      "known_mapping_correct": 16,
+      "known_mapping_total": 16,
+      "unseen_mapping_correct": 12,
+      "unseen_mapping_total": 19,
+      "known_character_correct": 653,
+      "known_characters": 653,
+      "unseen_character_correct": 90,
+      "unseen_characters": 102,
+      "character_correct": 743,
+      "overall_character_accuracy": 0.9841059602649007,
+      "direct_lookup_accuracy": 0.8649006622516556,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'b'",
+          "predicted": "\"'\"",
+          "actual": "'.'",
+          "occurrences": 5,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\t'",
+          "predicted": "'q'",
+          "actual": "'x'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x05'",
+          "predicted": "'E'",
+          "actual": "'2'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x7f'",
+          "predicted": "'P'",
+          "actual": "'_'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'['",
+          "predicted": "'S'",
+          "actual": "'z'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'-'",
+          "predicted": "'M'",
+          "actual": "'j'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'*'",
+          "predicted": "'F'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__049",
+      "characters": 757,
+      "symbols": 38,
+      "known_mapping_correct": 17,
+      "known_mapping_total": 17,
+      "unseen_mapping_correct": 15,
+      "unseen_mapping_total": 21,
+      "known_character_correct": 602,
+      "known_characters": 602,
+      "unseen_character_correct": 144,
+      "unseen_characters": 155,
+      "character_correct": 746,
+      "overall_character_accuracy": 0.9854689564068693,
+      "direct_lookup_accuracy": 0.7952443857331571,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'h'",
+          "predicted": "'-'",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "')'",
+          "predicted": "'B'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x02'",
+          "predicted": "'F'",
+          "actual": "'-'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\t'",
+          "predicted": "'M'",
+          "actual": "'H'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'k'",
+          "predicted": "'N'",
+          "actual": "'O'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'0'",
+          "predicted": "\"'\"",
+          "actual": "';'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__050",
+      "characters": 788,
+      "symbols": 35,
+      "known_mapping_correct": 16,
+      "known_mapping_total": 16,
+      "unseen_mapping_correct": 9,
+      "unseen_mapping_total": 19,
+      "known_character_correct": 647,
+      "known_characters": 647,
+      "unseen_character_correct": 119,
+      "unseen_characters": 141,
+      "character_correct": 766,
+      "overall_character_accuracy": 0.9720812182741116,
+      "direct_lookup_accuracy": 0.8210659898477157,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "\"'\"",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'B'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'v'",
+          "predicted": "'S'",
+          "actual": "'x'",
+          "occurrences": 3,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'E'",
+          "predicted": "'T'",
+          "actual": "'D'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x1e'",
+          "predicted": "'I'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x04'",
+          "predicted": "'B'",
+          "actual": "'R'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'n'",
+          "predicted": "'P'",
+          "actual": "'K'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'D'",
+          "predicted": "'E'",
+          "actual": "'z'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x08'",
+          "predicted": "'F'",
+          "actual": "';'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\r'",
+          "predicted": "'W'",
+          "actual": "'T'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__051",
+      "characters": 656,
+      "symbols": 32,
+      "known_mapping_correct": 14,
+      "known_mapping_total": 14,
+      "unseen_mapping_correct": 11,
+      "unseen_mapping_total": 18,
+      "known_character_correct": 529,
+      "known_characters": 529,
+      "unseen_character_correct": 115,
+      "unseen_characters": 127,
+      "character_correct": 644,
+      "overall_character_accuracy": 0.9817073170731707,
+      "direct_lookup_accuracy": 0.8064024390243902,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'W'",
+          "predicted": "\"'\"",
+          "actual": "'.'",
+          "occurrences": 5,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'M'",
+          "predicted": "'M'",
+          "actual": "'H'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'j'",
+          "predicted": "'E'",
+          "actual": "'x'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "' '",
+          "predicted": "'S'",
+          "actual": "'O'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'X'",
+          "predicted": "'P'",
+          "actual": "'j'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'<'",
+          "predicted": "'A'",
+          "actual": "':'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'*'",
+          "predicted": "'W'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__052",
+      "characters": 780,
+      "symbols": 33,
+      "known_mapping_correct": 18,
+      "known_mapping_total": 18,
+      "unseen_mapping_correct": 10,
+      "unseen_mapping_total": 15,
+      "known_character_correct": 685,
+      "known_characters": 685,
+      "unseen_character_correct": 74,
+      "unseen_characters": 95,
+      "character_correct": 759,
+      "overall_character_accuracy": 0.9730769230769231,
+      "direct_lookup_accuracy": 0.8782051282051282,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'V'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 11,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'Q'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 7,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'H'",
+          "predicted": "'W'",
+          "actual": "'q'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'j'",
+          "predicted": "'q'",
+          "actual": "'K'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x08'",
+          "predicted": "'T'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__053",
+      "characters": 713,
+      "symbols": 35,
+      "known_mapping_correct": 16,
+      "known_mapping_total": 16,
+      "unseen_mapping_correct": 10,
+      "unseen_mapping_total": 19,
+      "known_character_correct": 550,
+      "known_characters": 550,
+      "unseen_character_correct": 142,
+      "unseen_characters": 163,
+      "character_correct": 692,
+      "overall_character_accuracy": 0.97054698457223,
+      "direct_lookup_accuracy": 0.7713884992987378,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'{'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 5,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'u'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 4,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'f'",
+          "predicted": "'T'",
+          "actual": "'-'",
+          "occurrences": 3,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "\"'\"",
+          "predicted": "'M'",
+          "actual": "'S'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x14'",
+          "predicted": "'E'",
+          "actual": "'?'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'p'",
+          "predicted": "'S'",
+          "actual": "':'",
+          "occurrences": 2,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'b'",
+          "predicted": "'F'",
+          "actual": "'C'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x17'",
+          "predicted": "'W'",
+          "actual": "'z'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "' '",
+          "predicted": "'A'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__054",
+      "characters": 729,
+      "symbols": 32,
+      "known_mapping_correct": 19,
+      "known_mapping_total": 19,
+      "unseen_mapping_correct": 7,
+      "unseen_mapping_total": 13,
+      "known_character_correct": 636,
+      "known_characters": 636,
+      "unseen_character_correct": 70,
+      "unseen_characters": 93,
+      "character_correct": 706,
+      "overall_character_accuracy": 0.9684499314128944,
+      "direct_lookup_accuracy": 0.8724279835390947,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'0'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 13,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'J'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'!'",
+          "predicted": "'W'",
+          "actual": "'C'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'<'",
+          "predicted": "'I'",
+          "actual": "'N'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x01'",
+          "predicted": "'A'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'&'",
+          "predicted": "'M'",
+          "actual": "'L'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__055",
+      "characters": 766,
+      "symbols": 33,
+      "known_mapping_correct": 18,
+      "known_mapping_total": 18,
+      "unseen_mapping_correct": 10,
+      "unseen_mapping_total": 15,
+      "known_character_correct": 596,
+      "known_characters": 596,
+      "unseen_character_correct": 159,
+      "unseen_characters": 170,
+      "character_correct": 755,
+      "overall_character_accuracy": 0.9856396866840731,
+      "direct_lookup_accuracy": 0.7780678851174935,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'\\x1d'",
+          "predicted": "\"'\"",
+          "actual": "'.'",
+          "occurrences": 7,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x19'",
+          "predicted": "'M'",
+          "actual": "'C'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x15'",
+          "predicted": "'E'",
+          "actual": "'z'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "','",
+          "predicted": "'S'",
+          "actual": "'P'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'M'",
+          "predicted": "'A'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__056",
+      "characters": 687,
+      "symbols": 34,
+      "known_mapping_correct": 18,
+      "known_mapping_total": 18,
+      "unseen_mapping_correct": 9,
+      "unseen_mapping_total": 16,
+      "known_character_correct": 612,
+      "known_characters": 612,
+      "unseen_character_correct": 62,
+      "unseen_characters": 75,
+      "character_correct": 674,
+      "overall_character_accuracy": 0.9810771470160117,
+      "direct_lookup_accuracy": 0.8908296943231441,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'`'",
+          "predicted": "'S'",
+          "actual": "'.'",
+          "occurrences": 5,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'0'",
+          "predicted": "'q'",
+          "actual": "'x'",
+          "occurrences": 3,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'R'",
+          "predicted": "'E'",
+          "actual": "'C'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x0b'",
+          "predicted": "'W'",
+          "actual": "'z'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x10'",
+          "predicted": "'I'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'1'",
+          "predicted": "'F'",
+          "actual": "'j'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'_'",
+          "predicted": "'P'",
+          "actual": "'-'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__057",
+      "characters": 767,
+      "symbols": 32,
+      "known_mapping_correct": 15,
+      "known_mapping_total": 15,
+      "unseen_mapping_correct": 12,
+      "unseen_mapping_total": 17,
+      "known_character_correct": 630,
+      "known_characters": 630,
+      "unseen_character_correct": 125,
+      "unseen_characters": 137,
+      "character_correct": 755,
+      "overall_character_accuracy": 0.984354628422425,
+      "direct_lookup_accuracy": 0.8213820078226858,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'q'",
+          "predicted": "\"'\"",
+          "actual": "'.'",
+          "occurrences": 5,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'('",
+          "predicted": "'W'",
+          "actual": "'x'",
+          "occurrences": 4,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'P'",
+          "predicted": "'S'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'w'",
+          "predicted": "'E'",
+          "actual": "'P'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'V'",
+          "predicted": "'q'",
+          "actual": "\"'\"",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__058",
+      "characters": 704,
+      "symbols": 41,
+      "known_mapping_correct": 17,
+      "known_mapping_total": 17,
+      "unseen_mapping_correct": 14,
+      "unseen_mapping_total": 24,
+      "known_character_correct": 549,
+      "known_characters": 549,
+      "unseen_character_correct": 140,
+      "unseen_characters": 155,
+      "character_correct": 689,
+      "overall_character_accuracy": 0.9786931818181818,
+      "direct_lookup_accuracy": 0.7798295454545454,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'\\x06'",
+          "predicted": "';'",
+          "actual": "'.'",
+          "occurrences": 6,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'}'",
+          "predicted": "'N'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x19'",
+          "predicted": "'U'",
+          "actual": "'1'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'Z'",
+          "predicted": "'P'",
+          "actual": "'4'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "\"'\"",
+          "predicted": "\"'\"",
+          "actual": "'5'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'C'",
+          "predicted": "'I'",
+          "actual": "'0'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'+'",
+          "predicted": "'M'",
+          "actual": "'P'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'p'",
+          "predicted": "'S'",
+          "actual": "'L'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\t'",
+          "predicted": "'j'",
+          "actual": "'J'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'m'",
+          "predicted": "'F'",
+          "actual": "'G'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__059",
+      "characters": 758,
+      "symbols": 35,
+      "known_mapping_correct": 18,
+      "known_mapping_total": 18,
+      "unseen_mapping_correct": 12,
+      "unseen_mapping_total": 17,
+      "known_character_correct": 665,
+      "known_characters": 665,
+      "unseen_character_correct": 78,
+      "unseen_characters": 93,
+      "character_correct": 743,
+      "overall_character_accuracy": 0.9802110817941952,
+      "direct_lookup_accuracy": 0.8773087071240105,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'\\x03'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 7,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'/'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 5,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x06'",
+          "predicted": "'F'",
+          "actual": "'B'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'p'",
+          "predicted": "'T'",
+          "actual": "'j'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'m'",
+          "predicted": "'S'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    },
+    {
+      "episode_id": "train__060",
+      "characters": 788,
+      "symbols": 36,
+      "known_mapping_correct": 17,
+      "known_mapping_total": 17,
+      "unseen_mapping_correct": 11,
+      "unseen_mapping_total": 19,
+      "known_character_correct": 716,
+      "known_characters": 716,
+      "unseen_character_correct": 52,
+      "unseen_characters": 72,
+      "character_correct": 768,
+      "overall_character_accuracy": 0.9746192893401016,
+      "direct_lookup_accuracy": 0.9086294416243654,
+      "mapping_exact": false,
+      "exact_plaintext": false,
+      "bijective": true,
+      "duplicate_outputs": {},
+      "inconsistent_symbols": {},
+      "wrong_symbols": [
+        {
+          "cipher": "'2'",
+          "predicted": "\"'\"",
+          "actual": "','",
+          "occurrences": 7,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x0b'",
+          "predicted": "','",
+          "actual": "'.'",
+          "occurrences": 7,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x06'",
+          "predicted": "'M'",
+          "actual": "'Y'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'w'",
+          "predicted": "'E'",
+          "actual": "'z'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\"'",
+          "predicted": "'I'",
+          "actual": "'\\n'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'n'",
+          "predicted": "'B'",
+          "actual": "'O'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\x08'",
+          "predicted": "'W'",
+          "actual": "'L'",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        },
+        {
+          "cipher": "'\\r'",
+          "predicted": "'P'",
+          "actual": "\"'\"",
+          "occurrences": 1,
+          "unseen": true,
+          "prediction_consistency": 1.0
+        }
+      ]
+    }
+  ]
+}

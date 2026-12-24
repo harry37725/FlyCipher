@@ -1,0 +1,64 @@
+{
+  "split": "validation",
+  "fractions": [
+    1,
+    2,
+    5
+  ],
+  "restarts": 5,
+  "iterations": 5000,
+  "seed": 20261220,
+  "summaries": {
+    "1": {
+      "Associative only": {
+        "accuracy": 32.871515751278245,
+        "exact": 0,
+        "episodes": 10
+      },
+      "Language model only": {
+        "accuracy": 100.0,
+        "exact": 10,
+        "episodes": 10
+      },
+      "Hybrid": {
+        "accuracy": 100.0,
+        "exact": 10,
+        "episodes": 10
+      }
+    },
+    "2": {
+      "Associative only": {
+        "accuracy": 57.787772780276526,
+        "exact": 0,
+        "episodes": 10
+      },
+      "Language model only": {
+        "accuracy": 100.0,
+        "exact": 10,
+        "episodes": 10
+      },
+      "Hybrid": {
+        "accuracy": 100.0,
+        "exact": 10,
+        "episodes": 10
+      }
+    },
+    "5": {
+      "Associative only": {
+        "accuracy": 79.39154348573393,
+        "exact": 0,
+        "episodes": 10
+      },
+      "Language model only": {
+        "accuracy": 100.0,
+        "exact": 10,
+        "episodes": 10
+      },
+      "Hybrid": {
+        "accuracy": 100.0,
+        "exact": 10,
+        "episodes": 10
+      }
+    }
+  }
+}

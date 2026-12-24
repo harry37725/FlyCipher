@@ -1,0 +1,103 @@
+{
+  "model": "MB-5.0 trainable FlyWire mushroom body",
+  "split": "validation",
+  "target_support_used": 0,
+  "target_labels_loaded_after_predictions": true,
+  "episodes_scored": 10,
+  "characters": 7346,
+  "character_accuracy": 0.09964606588619657,
+  "exact_episodes": 0,
+  "exact_rate": 0.0,
+  "episodes": [
+    {
+      "episode_id": "validation__001",
+      "characters": 732,
+      "correct": 103,
+      "accuracy": 0.1407103825136612,
+      "exact": false,
+      "prediction": " n d aaarnet n    t   te   r  ii int  e    tin  a onn n  n  ie h  te   ieet te  l    i    aa  n    n   t   te  tne  tnta e d ae  e  oaa heihtie   d a et nha  i e   aa ti   e ae a n neh ae a t  ae  n  e rn aa r   ere  tha the d ae te a l   n ie a iede a    ihhrere a   n  n ie  t  t   ate in eihe  t a i  n ie na  r l l     ea sh tle  en i inr    en  n a    a ii aiieer te s     n    hh  n oii e aie   iha aa i   ini  o  a    t ea er tiis a     li e   ere   r ie he e   ain tne  tnta aan ln  i   ntea aen  rne    ee a n er   hh e iee   an  te   l ea    r ea   a  it  h ee t n n teihes  n ln o  d  ee te rnt  t  a er o  an iieet te  e     n  aie ae ne rl    neta l e ere a er tle tn   n  d ae  hinen  t  thain  tln e   e i     ie  ia ",
+      "truth": "ch key through a function that produces a number, which then selects a position in an array. When the function distributes keys evenly, lookups take roughly constant time no matter how many items are stored. Occasionally two keys land in the same slot, a collision, and the structure must resolve it, perhaps by chaining a small list or probing for the next empty position. If the table becomes too crowded, performance degrades, so implementations resize themselves and redistribute their contents. For this reason, hash tables power dictionaries, caches, and countless other tools. Their weakness is ordering, since the position of an item says nothing about its size, so listing the keys alphabetically requires a separate step.\n"
+    },
+    {
+      "episode_id": "validation__002",
+      "characters": 669,
+      "correct": 0,
+      "accuracy": 0.0,
+      "exact": false,
+      "prediction": "ia he   tti e  ane   in  tea r t aes itt a  tai n ta   a  tainte heaie  a  tate teees tee ieierearda reatee i eis ad rtea ti e aa heanne  e i aiaen arda ee ae reeee aa ne te te aeres tt   a e s a hea rai  e ainat e t a   teres tt   at teteseia  s a hea rai ne aahe  ta e ta  tadeee ahed  a rti t a  taiee ni a  taens ai te t ardti e  ir a e aea  he a   a  ttioet es ai  tai t ehe ra ni e  eeia ie  ran teat t tehaee eiee hai ee re ah ta t  t a iai taine s  a ean  a t haie  teraine e a   a  tae h o arda hea   ciar a  ta rtn aiss t a rade ae aesedti  h ahr treh a reaa nn a   e  an  a hea  taineaa  reaaie  a  tae iees a   ai ta   t s teaest a e ha raihe e  ta  ta is a",
+      "truth": "s already warm. Grandmother moved between the stove and the counter with the unhurried precision of long practice, flour dusting her forearms, a pot of milk beginning to murmur. Nobody had asked her to start so early, and nobody had ever persuaded her to stop. By the time the first light touched the window, the room smelled of cardamom and butter, and the children came stumbling downstairs as though pulled by invisible strings. She hummed as she worked, an old tune with no words, and the rhythm of her hands on the dough seemed to fit it perfectly. Someone, long ago, had taught her the song along with the recipe, and she had never been able to separate the two.\n"
+    },
+    {
+      "episode_id": "validation__003",
+      "characters": 726,
+      "correct": 10,
+      "accuracy": 0.013774104683195593,
+      "exact": false,
+      "prediction": "ee hn trton ooaeraeoh de oaees  eisoaesae toonen thes  eree e oeeae ende ene eoe ooo oiee  es oaeooin ooeehnes hooao d eohseaare tooonetooeeee es ee hee hs  h rthneaeheand ao hneottoteoo hise ee t hnee  e ooeeeehsn is iee ee to hio rr honis e e neee in hn noe   eard r aeoo hnd here o see eee eh  ee se  ee  heeohnreaorenredaaoeeooaettaa d a arooned anee he eaeanotheeoheohetoho heehnes  aoonee ooose hs  hetohnnde e  a en eee ohe eohies  n ere e  t eaeoo eaooo eaa is ed nre  eh  eees neneoa eaor ie e oe tet oo ri  en  ie e e  n hee  eohnnd oooo  nd  tin e aa ea hnooo hnsaehea eon e ooees   eenoooeha n dte t eottoteoo he hnndehnee  ioeonee tohn rthnet  t ea ee soooonen d hnd heae  r aa eeehen net aandehnid eo heard hnoie",
+      "truth": "t Indo-Gangetic plain, built from silt carried down from the Himalayas by great rivers. The soil is deep and fertile, rainfall arrives with the summer monsoon, and canals extend irrigation far beyond the riverbanks, so the region supports some of the densest rural populations on Earth. To the north, the mountains act as a climatic wall, blocking cold Central Asian air in winter and forcing moist monsoon winds to release their rain. Geography here quite literally shapes the rhythm of daily life. Farther west, the dry Thar Desert reminds visitors how sharply conditions can change over short distances, where irrigation ends and the sand begins, and where communities depend on carefully managed wells and seasonal ponds.\n"
+    },
+    {
+      "episode_id": "validation__004",
+      "characters": 752,
+      "correct": 111,
+      "accuracy": 0.14760638297872342,
+      "exact": false,
+      "prediction": "oheioe  teno t  ei oe eo  not  ei n tind tai et ie ir enoitts  t no a n  inn tn srn rt ea  t no a na ie te t irtt s hoo te cei n eareni   tiieo ein r i  aaiea hee ean  ten  iein r sn th ert  e a ta rie e ter e ee ea tn roee a nae ae tt  e or tea tenoe tir    ea  t  teoeae t hs ternnrtse s ienee  teereatta e a ee  r en ranatea tnee e eis ts  ten eeoe r enn  eee  aa e arontie ire la t n hee r roee re to e toreioee ein  hore en   ee er enoe  iotinh  hnn tn eis e  as  t aienrn a nr a n tennenr  th   tn  sinrr ioea  r e s   i e ea e ront  ei o   te orhee tei a  ter ea  h ee n tea e ie aroe te  eatea tenoe  ioto sn  tenrri e  iieo ein re  n   a r an tooininrse sen  h  etts  tea teoire on  s e  o ee   he iein ten eioo r en e    ce tein e tsneoh  eee",
+      "truth": "ustified true belief. If you believe something, it is true, and you have good reasons, then you know it. In 1963, Edmund Gettier described situations in which all three conditions are met, yet we hesitate to call the result knowledge, because the truth is reached by luck. A man looks at a stopped clock that happens to show the right time and concludes correctly what hour it is. The examples suggest that justification must connect to truth in some more reliable way. Philosophers have proposed many repairs, such as demanding that our belief be causally linked to the fact or that it would track the truth in nearby possible situations. None has won universal agreement, and the quest for a perfect definition continues to generate lively argument.\n"
+    },
+    {
+      "episode_id": "validation__005",
+      "characters": 675,
+      "correct": 126,
+      "accuracy": 0.18666666666666668,
+      "exact": false,
+      "prediction": "a earea  aee  oee i e  teoor   eaa e  eaa t  ee ae aae ih lee  e i eea t  ee ero  a e e at  ea   eea a t earea taar  ie a  a  a eaa a   teoor  eaa e   a   ee  t  ah ea o  a a   ae aae o eaa ota oe oea  ae i   to eee a a   ata i  taar  a t ies t aer a aih le a  a e a a ee aoe a a   r a tei  ioeiea e a  ie a eaa oo ea ohr o  eae i oet ee o or th ao aee oi aeia  oe a ttaaoo a   at a aee  ea t a t  oreehoi  eet  ea a  t ae i aaoth te ees ornt  tea  eaa e ior ta  eo a  eroor e a  a   teoor   ee   a i  e a  e i eea t  ee ee  tea ae  ee  ae a i ae ah eet ari   eiai e oe o aaoo  eooao eehe  te ot  e aeeae  es ead atoai ea   eat  ea  e      enti  otea at t   oteieaa t ot  ahn",
+      "truth": "n onion, two cloves of garlic, and a handful of tomatoes. Warm a spoonful of oil in a wide pan, cook the onion until soft, then add the garlic and a pinch of cumin. Stir in the tomatoes and let everything simmer for ten minutes, until the sauce thickens. Fold in a tin of drained chickpeas, season with salt and lemon juice, and serve over rice. Leftovers taste even better the next day, once the flavours have had time to settle. If you like heat, add a sliced green chilli with the garlic, or finish with a spoonful of yoghurt to cool things down. The dish costs very little, feeds four people comfortably, and needs only one pan, which makes cleaning up pleasantly quick.\n"
+    },
+    {
+      "episode_id": "validation__006",
+      "characters": 732,
+      "correct": 63,
+      "accuracy": 0.0860655737704918,
+      "exact": false,
+      "prediction": "aae sa ess ar aoaseeaaaerear  raaeaie e  ar seeaseat  e oaree ooaaeet oeosia seaee   aoaaes ara e  aian saraeaara saraee rannie a  aaeet ne t s oieet  aae ai r eansiseaa earese ar oae ahiaeeaae ss e s re a oaea s reaisiae toas arasehs  aae oaea a ar ae ae cae a t an earaensses a harseaeea aaee aaoesa aasearaeaoan aeie  e aaehs  oaaee t  oieaoar s oaaaeea  ae sittesaea aeeae oar s eaeet hans sarae aaas saraehariehaaaerel ea aarest sisises honeeanoaneo raaee  s ena aeaaire nae oa aaraeiaa ses aieaaeaeanaae ala  l  aaei  a aaearaese aato aeet se oaess aeseit haree aeaes  oases hone a  ie  aeet e aaas es aaee ss eheaae  rei ho eare a ae oe aaea  searaeaa raees a  anse areat oas s saeae   ae ss e ar a iaaet eiieharie ar    aain",
+      "truth": "ss that astonishes modern engineers. A trench was dug, then filled with layers of crushed stone, gravel, and sand, and finally topped with tightly fitted paving slabs set on a gentle camber so that rain could drain away. Milestones marked the distance to the capital, and way stations offered fresh horses and shelter. Armies marched quickly along these routes, but so did merchants, officials, and ideas, and many modern European highways still follow lines first laid down two thousand years ago. Rome also constructed bridges and aqueducts with the same ambition. Some arches still carry traffic today, proof that a design built on careful geometry and sound materials can outlast the empire that conceived it by many centuries.\n"
+    },
+    {
+      "episode_id": "validation__007",
+      "characters": 820,
+      "correct": 174,
+      "accuracy": 0.2121951219512195,
+      "exact": false,
+      "prediction": "t a ioad aota  eithe t iht ae an  hha tt  the t r aeth o ia  htaaod  t se i ntheaee t  aat ad aoe ne oiot  te  sah  to ae i t  ioo aohe t t r  hea o i t t r  ioaath  he o iatthe  iat ieito aeea  rhaa theeie t r sahea ahae a   oio t   ho taae ioot  a tahaaat t r atath  ea th a ee theae ae  toao  th  tiae es t taaaos t r e ie tthe it aheaae i  taohe t   ahhaoe i aa  e ae th e  itheroaad htaoth aot   ea ao ia oe  rhaa aht oaea a noe   hh a an iheaae oars s ae  t  aoe re tn  t iet iht htaan   het  tiha   aoe sa ao t a t r he ot e  oae  hha tt r o  hh aaar aota ea h a  aa e thoa h  e treaae  rhaa aoe  raatthe ia na a  ta ae e  tatad heato h   aah rthath  t r at aoheh t t r aoe   ae to  iaaae iea r  eie te  a  t  thhae iotiae an  taha r eoa e ae  he tahee  arae  ahh e  aoe ioad e aa t  atie sah  aaoaeita ia raeiaai",
+      "truth": "est city that became a cradle of European art and learning. Wealthy banking families, notably the Medici, paid for paintings, sculptures, and buildings, and scholars rediscovered classical texts from Greece and Rome. Artists such as Brunelleschi, Donatello, and later Leonardo experimented with perspective, anatomy, and engineering, treating nature as something to be observed carefully rather than simply copied from tradition. This burst of creativity, known as the Renaissance, gradually spread across the continent and reshaped how Europeans understood themselves. Not everyone benefitted from this flowering. Most people in Italy remained poor farmers and labourers, and the splendid commissions depended on a narrow circle of patrons whose own rivalries often turned the city into a stage for political conflict.\n"
+    },
+    {
+      "episode_id": "validation__008",
+      "characters": 772,
+      "correct": 12,
+      "accuracy": 0.015544041450777202,
+      "exact": false,
+      "prediction": "rinr rre eor loetoaoo tl rehe raroto rn oa rretetheroern rer aa eetoer ta eeereiot oe n aa a on ees tinr rre ootleeoraesee eto era ree eoraeoien toer terea eorea rahte sese e  ne loie oeinoraon on rntles rie roa eer retheroeoeoaaetrita rd nes nor een eer r theroesetot a eoritee ra rhterrre  nern anoa itoie e ol n teot reatneot reeeoie ee e ietoe a nr aes ss n teraeeoo rere a e tneeittaon  a ethe n oe e  nes n oein inet s r tierrt neetoar sethe r oieteretreit orla hore or eoaiores tatreia rreitettati re  tloa on nneret  eeinortes sn eetat tonr tn hts erre neteoeat aeot rr oliol ntate eoitee n aon t areeees r eieto tnn at re loe e rerein llr he ittao ee s etreeeoee ntet aete t rt oteorerao to at teret reaeoie ioa aeieto toaoe eoie seatie oionn rtrereie oeoee naeh ",
+      "truth": " triangles refuse to deform. Unlike a rectangle, which can collapse sideways into a parallelogram, a triangle keeps its shape as long as its three sides stay intact. Each member of the structure carries either tension, which pulls it longer, or compression, which squeezes it shorter. Engineers calculate these forces joint by joint, then choose materials accordingly, using slender steel cables where members are stretched and thicker sections where they might buckle. The result is a lightweight skeleton able to carry heavy trucks across wide rivers. Designers must also account for wind, temperature swings, and the vibration of passing traffic. Steel expands in summer heat, so bridges include sliding joints that let the deck lengthen without cracking the supports.\n"
+    },
+    {
+      "episode_id": "validation__009",
+      "characters": 695,
+      "correct": 26,
+      "accuracy": 0.03741007194244604,
+      "exact": false,
+      "prediction": "o  oaaoo e taaeniso oe n oaaoaiat oahs oettsas onn oahaseoad o a taate oe te oi nnieeh oasa   taas sos oan o read t heat oahs  oen ot n tea  ntononaaan on  i  iroo oi te a haoo naaoaaoaseae io ohn  onn  on aaonea ion  e sa on  taead oaa te to seeo  oa t re asa oah oa ann ootos ao taa o natheat oan d ioe th oi o   ao ta anso seeht o oionaa ts  sea ottoah  t heah aee  ao  oes ioihoao taa os trens o oiahnet s onseas aanas sioon  ro es aaa  oahoaoad on sant s sot e nt oah oasa   taas sonn t aoe   oottoe   ioe te a haoto oahoaooent oa oo tt a  oihoaoi toe th ot t n thes tare asa oe n  t ototonnio  a e  toah onn aoahas oad iot n ion  tonnroaaos one a  s otan arons ouon o no oa oh n oat ah tia",
+      "truth": " draft so quickly. I read it twice this morning and think the structure works well. The introduction is clear, though the third paragraph feels a little crowded, so you might split it in two. I have also left a few comments about the figures on page four, since the totals do not quite match the table. Could we meet briefly on Thursday afternoon to go through them? Let me know what suits you, and I will send an invitation. Also, I noticed that the conclusion repeats the introduction almost word for word. You might use that space to describe what you would research next, since readers usually remember the last thing they read. Overall, it is a strong start, and I am glad to help further.\n"
+    },
+    {
+      "episode_id": "validation__010",
+      "characters": 773,
+      "correct": 107,
+      "accuracy": 0.1384217335058215,
+      "exact": false,
+      "prediction": "oe rion orrteeateeett  eteote ont i ote ri atrainettptentiotointeete  aoeri  t ote  e i  te oso nh i te he eho neent   ierteeiedt  tner rion od a e ti t ee rini  rth  ntent eont inn ote aoet   ad ari etet rnotirts  aie te oreeant e  oht  ee atirtree nthei  ataooi   nee rini  rr are  eeeeeireeeedtttonteeteree oateea tioeree oaht tirtid auataore  oedtreee th t  noe ee onte  e t oettoeeate atroee at   ne oet  aoei  tointeet  eteoa eerte aoerteonte d to  ao ntoteiee inr eea nteteent  tetie aore  t iortietee eeei  treeoate ri rnteennoont i oht tentiote d  aunt ee s ote oso n teeteee totooettet tireeeeti  ri att aoe  ner rion orete e  aree et rnotiotia orte neie  ot  heree otoreeeorr eeateed rrtei  i  dt  tao ieor nte neie  oteee  ortet oerteee o aeei t   pte eeppionhh",
+      "truth": "ransistors, and each one behaves like a tiny switch that is either conducting or blocking current. In complementary logic, pairs of transistors work in opposition, so that very little power flows while a gate is holding a steady value. Energy is spent mainly during transitions, when capacitances must be charged and discharged. This is why designers speak so often about clock frequency and supply voltage: lowering either one reduces power, but also slows the circuit, and the art of chip design lies in balancing speed against battery life. That is also why leakage current has become such a nuisance in tiny modern transistors: even when a gate is idle, a trickle of charge escapes, and across billions of devices the trickle becomes a measurable drain on the battery.\n"
+    }
+  ]
+}

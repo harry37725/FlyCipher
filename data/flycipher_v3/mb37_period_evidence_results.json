@@ -1,0 +1,4588 @@
+{
+  "model": "FlyCipher MB-3.7 Period Evidence Diagnostic",
+  "source_model": "MB-3.4",
+  "source_split": "test",
+  "source_results": "data/flycipher_v3/mb34_test_results.json",
+  "query_labels_used_after_predictions": true,
+  "oracle_constrained_assignment_is_diagnostic_only": true,
+  "workers": 10,
+  "episodes": 10,
+  "summary": {
+    "episodes_with_period": 10,
+    "arms": {
+      "arm_A": {
+        "episodes_analysed": 10,
+        "period_candidate_top1": 0,
+        "period_candidate_top3": 4,
+        "period_candidate_top5": 9,
+        "mean_period_candidate_rank": 7.9,
+        "mean_forced_assignment_objective_difference": -0.009242923093428779,
+        "forced_assignment_objective_differences": [
+          -0.022817081422389585,
+          -0.010014527359304637,
+          -0.0063844772895018664,
+          -0.008774979675663985,
+          -0.009607502484186625,
+          -0.007519761381777457,
+          -0.006649297943880583,
+          -0.006977468245966456,
+          -0.007801670827045193,
+          -0.0058824643045714
+        ]
+      },
+      "arm_B": {
+        "episodes_analysed": 10,
+        "period_candidate_top1": 0,
+        "period_candidate_top3": 4,
+        "period_candidate_top5": 9,
+        "mean_period_candidate_rank": 7.9,
+        "mean_forced_assignment_objective_difference": -0.00900163723903118,
+        "forced_assignment_objective_differences": [
+          -0.022512480943791324,
+          -0.008905746647593027,
+          -0.0062644103727071965,
+          -0.008658724407021978,
+          -0.009482660178655955,
+          -0.007403197743722778,
+          -0.0065311675902606225,
+          -0.006801206420623984,
+          -0.00768322206276828,
+          -0.005773556023166648
+        ]
+      }
+    }
+  },
+  "episode_results": [
+    {
+      "episode_id": "test__001",
+      "available": true,
+      "period_ciphertext_ordinal": 78,
+      "period_ciphertext": "'N'",
+      "period_occurrences": 6,
+      "period_positions": [
+        58,
+        181,
+        358,
+        439,
+        547,
+        678
+      ],
+      "occurrence_contexts": [
+        {
+          "position": 58,
+          "ciphertext_context": "z;Z{\u0019qP8NZ\u000bnn]brZ",
+          "plaintext_context": "ng fruit. Apples "
+        },
+        {
+          "position": 181,
+          "ciphertext_context": "Pz;Zebb\u0019NZ\fhbzZ\u001c\t",
+          "plaintext_context": "ing deer. When To"
+        },
+        {
+          "position": 358,
+          "ciphertext_context": "\t\u0019Z]qz\u0003hNZxbZnP\u0003V",
+          "plaintext_context": "or lunch. He pick"
+        },
+        {
+          "position": 439,
+          "ciphertext_context": "Z\n\rP8Pz;NZ\u001chbZ\nPz",
+          "plaintext_context": " waiting. The win"
+        },
+        {
+          "position": 547,
+          "ciphertext_context": "hbZb\r3brNZ\u001c\t}\rrZr",
+          "plaintext_context": "he eaves. Tomas s"
+        },
+        {
+          "position": 678,
+          "ciphertext_context": "Zh\r\u00193br8Ny",
+          "plaintext_context": " harvest.\n"
+        }
+      ],
+      "arm_A": {
+        "arm": "A",
+        "available": true,
+        "period_ciphertext_ordinal": 78,
+        "period_ciphertext": "'N'",
+        "true_plaintext": "'.'",
+        "true_candidate_score_delta": 0.114855386394205,
+        "true_candidate_rank": 4,
+        "candidate_count": 115,
+        "top_candidates_for_period_symbol": [
+          {
+            "plaintext_ordinal": 44,
+            "plaintext": "','",
+            "score_delta": 0.13777922116875718
+          },
+          {
+            "plaintext_ordinal": 59,
+            "plaintext": "';'",
+            "score_delta": 0.12326591967668499
+          },
+          {
+            "plaintext_ordinal": 45,
+            "plaintext": "'-'",
+            "score_delta": 0.12037045006293834
+          },
+          {
+            "plaintext_ordinal": 0,
+            "plaintext": "'\\x00'",
+            "score_delta": 0.114855386394205
+          },
+          {
+            "plaintext_ordinal": 1,
+            "plaintext": "'\\x01'",
+            "score_delta": 0.114855386394205
+          },
+          {
+            "plaintext_ordinal": 2,
+            "plaintext": "'\\x02'",
+            "score_delta": 0.114855386394205
+          },
+          {
+            "plaintext_ordinal": 3,
+            "plaintext": "'\\x03'",
+            "score_delta": 0.114855386394205
+          },
+          {
+            "plaintext_ordinal": 4,
+            "plaintext": "'\\x04'",
+            "score_delta": 0.114855386394205
+          },
+          {
+            "plaintext_ordinal": 5,
+            "plaintext": "'\\x05'",
+            "score_delta": 0.114855386394205
+          },
+          {
+            "plaintext_ordinal": 6,
+            "plaintext": "'\\x06'",
+            "score_delta": 0.114855386394205
+          }
+        ],
+        "top_cipher_symbols_for_period_column": [
+          {
+            "ciphertext_ordinal": 78,
+            "ciphertext": "'N'",
+            "score_delta": 0.114855386394205,
+            "is_true_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 81,
+            "ciphertext": "'Q'",
+            "score_delta": 0.019334495769435023,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 121,
+            "ciphertext": "'y'",
+            "score_delta": 0.0130934984056017,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 26,
+            "ciphertext": "'\\x1a'",
+            "score_delta": 0.009607911488190624,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 120,
+            "ciphertext": "'x'",
+            "score_delta": -0.01086388440266628,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 11,
+            "ciphertext": "'\\x0b'",
+            "score_delta": -0.02354599856923567,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 12,
+            "ciphertext": "'\\x0c'",
+            "score_delta": -0.023574789593328482,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 86,
+            "ciphertext": "'V'",
+            "score_delta": -0.04304411558548438,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 47,
+            "ciphertext": "'/'",
+            "score_delta": -0.04433749206093296,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 110,
+            "ciphertext": "'n'",
+            "score_delta": -0.09333639047823095,
+            "is_true_period_symbol": false
+          }
+        ],
+        "selected_final_plaintext_ordinal": 44,
+        "selected_final_plaintext": "','",
+        "selected_raw_assignment_plaintext_ordinal": 44,
+        "selected_raw_assignment_plaintext": "','",
+        "unconstrained_assignment_objective": 0.5142469636811207,
+        "forced_assignment_objective": 0.4914298822587311,
+        "forced_objective_minus_unconstrained": -0.022817081422389585,
+        "unconstrained_assignment_mapping": {
+          "10": 119,
+          "11": 65,
+          "12": 87,
+          "26": 120,
+          "47": 0,
+          "51": 118,
+          "56": 116,
+          "59": 103,
+          "78": 44,
+          "80": 105,
+          "81": 39,
+          "86": 107,
+          "93": 108,
+          "110": 112,
+          "113": 117,
+          "114": 115,
+          "120": 66,
+          "121": 45,
+          "125": 109
+        },
+        "forced_assignment_mapping": {
+          "10": 119,
+          "11": 65,
+          "12": 87,
+          "26": 120,
+          "47": 0,
+          "51": 118,
+          "56": 116,
+          "59": 103,
+          "80": 105,
+          "81": 39,
+          "86": 107,
+          "93": 108,
+          "110": 112,
+          "113": 117,
+          "114": 115,
+          "120": 66,
+          "121": 44,
+          "125": 109,
+          "78": 46
+        },
+        "mapping_changes_required_by_force": [
+          {
+            "ciphertext_ordinal": 78,
+            "ciphertext": "'N'",
+            "unconstrained_plaintext_ordinal": 44,
+            "unconstrained_plaintext": "','",
+            "forced_plaintext_ordinal": 46,
+            "forced_plaintext": "'.'",
+            "is_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 121,
+            "ciphertext": "'y'",
+            "unconstrained_plaintext_ordinal": 45,
+            "unconstrained_plaintext": "'-'",
+            "forced_plaintext_ordinal": 44,
+            "forced_plaintext": "','",
+            "is_period_symbol": false
+          }
+        ],
+        "number_of_mapping_changes_required": 2,
+        "final_score_components": {
+          "word": -8.126759437959578,
+          "character": -3.643360219421788,
+          "class_role": -0.7079061683548793,
+          "formatting": -0.6723961017505165,
+          "punctuation_context": -3.2347809118469124,
+          "mb33_boundary": -0.0031370300509595043,
+          "mb33_boundary_weight": 0.0,
+          "mb33_boundary_contribution": -0.0,
+          "mb33_composite": -4.45046714873216
+        },
+        "stored_assignment_score": -4.45046714873216,
+        "stored_assignment_score_delta": 0.14750869017323343
+      },
+      "arm_B": {
+        "arm": "B",
+        "available": true,
+        "period_ciphertext_ordinal": 78,
+        "period_ciphertext": "'N'",
+        "true_plaintext": "'.'",
+        "true_candidate_score_delta": 0.11500575925520184,
+        "true_candidate_rank": 4,
+        "candidate_count": 115,
+        "top_candidates_for_period_symbol": [
+          {
+            "plaintext_ordinal": 44,
+            "plaintext": "','",
+            "score_delta": 0.13751824019899317
+          },
+          {
+            "plaintext_ordinal": 59,
+            "plaintext": "';'",
+            "score_delta": 0.12328704403313306
+          },
+          {
+            "plaintext_ordinal": 45,
+            "plaintext": "'-'",
+            "score_delta": 0.1195740947401509
+          },
+          {
+            "plaintext_ordinal": 10,
+            "plaintext": "'\\n'",
+            "score_delta": 0.11500575925520184
+          },
+          {
+            "plaintext_ordinal": 33,
+            "plaintext": "'!'",
+            "score_delta": 0.11500575925520184
+          },
+          {
+            "plaintext_ordinal": 34,
+            "plaintext": "'\"'",
+            "score_delta": 0.11500575925520184
+          },
+          {
+            "plaintext_ordinal": 35,
+            "plaintext": "'#'",
+            "score_delta": 0.11500575925520184
+          },
+          {
+            "plaintext_ordinal": 36,
+            "plaintext": "'$'",
+            "score_delta": 0.11500575925520184
+          },
+          {
+            "plaintext_ordinal": 37,
+            "plaintext": "'%'",
+            "score_delta": 0.11500575925520184
+          },
+          {
+            "plaintext_ordinal": 38,
+            "plaintext": "'&'",
+            "score_delta": 0.11500575925520184
+          }
+        ],
+        "top_cipher_symbols_for_period_column": [
+          {
+            "ciphertext_ordinal": 78,
+            "ciphertext": "'N'",
+            "score_delta": 0.11500575925520184,
+            "is_true_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 81,
+            "ciphertext": "'Q'",
+            "score_delta": 0.01940303757015993,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 121,
+            "ciphertext": "'y'",
+            "score_delta": 0.013193180506823943,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 26,
+            "ciphertext": "'\\x1a'",
+            "score_delta": 0.009676453288915532,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 120,
+            "ciphertext": "'x'",
+            "score_delta": -0.010764202301444037,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 11,
+            "ciphertext": "'\\x0b'",
+            "score_delta": -0.02344631646801343,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 12,
+            "ciphertext": "'\\x0c'",
+            "score_delta": -0.02347510749210624,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 86,
+            "ciphertext": "'V'",
+            "score_delta": -0.04290703198403456,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 47,
+            "ciphertext": "'/'",
+            "score_delta": -0.04433749206093296,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 110,
+            "ciphertext": "'n'",
+            "score_delta": -0.09206540226311155,
+            "is_true_period_symbol": false
+          }
+        ],
+        "selected_final_plaintext_ordinal": 44,
+        "selected_final_plaintext": "','",
+        "selected_raw_assignment_plaintext_ordinal": 44,
+        "selected_raw_assignment_plaintext": "','",
+        "unconstrained_assignment_objective": 0.5140132460812845,
+        "forced_assignment_objective": 0.4915007651374932,
+        "forced_objective_minus_unconstrained": -0.022512480943791324,
+        "unconstrained_assignment_mapping": {
+          "10": 119,
+          "11": 65,
+          "12": 87,
+          "26": 120,
+          "47": 10,
+          "51": 118,
+          "56": 116,
+          "59": 103,
+          "78": 44,
+          "80": 105,
+          "81": 39,
+          "86": 107,
+          "93": 108,
+          "110": 112,
+          "113": 117,
+          "114": 115,
+          "120": 66,
+          "121": 33,
+          "125": 109
+        },
+        "forced_assignment_mapping": {
+          "10": 119,
+          "11": 65,
+          "12": 87,
+          "26": 120,
+          "47": 10,
+          "51": 118,
+          "56": 116,
+          "59": 103,
+          "80": 105,
+          "81": 39,
+          "86": 107,
+          "93": 108,
+          "110": 112,
+          "113": 117,
+          "114": 115,
+          "120": 66,
+          "121": 33,
+          "125": 109,
+          "78": 46
+        },
+        "mapping_changes_required_by_force": [
+          {
+            "ciphertext_ordinal": 78,
+            "ciphertext": "'N'",
+            "unconstrained_plaintext_ordinal": 44,
+            "unconstrained_plaintext": "','",
+            "forced_plaintext_ordinal": 46,
+            "forced_plaintext": "'.'",
+            "is_period_symbol": true
+          }
+        ],
+        "number_of_mapping_changes_required": 1,
+        "final_score_components": {
+          "word": -8.126759437959578,
+          "character": -3.643360219421788,
+          "class_role": -0.7086892824216515,
+          "formatting": -0.6723961017505165,
+          "punctuation_context": -3.2347809118469124,
+          "mb33_boundary": 0.0010709892646266147,
+          "mb33_boundary_weight": 0.08,
+          "mb33_boundary_contribution": 8.567914117012918e-05,
+          "mb33_composite": -4.450522430123009
+        },
+        "stored_assignment_score": -4.450522430123009,
+        "stored_assignment_score_delta": 0.1473061128738946
+      },
+      "A_vs_B": {
+        "both_available": true,
+        "A_rank": 4,
+        "B_rank": 4,
+        "A_score": 0.114855386394205,
+        "B_score": 0.11500575925520184,
+        "A_forced_penalty": -0.022817081422389585,
+        "B_forced_penalty": -0.022512480943791324
+      }
+    },
+    {
+      "episode_id": "test__002",
+      "available": true,
+      "period_ciphertext_ordinal": 98,
+      "period_ciphertext": "'b'",
+      "period_occurrences": 6,
+      "period_positions": [
+        111,
+        186,
+        316,
+        446,
+        566,
+        700
+      ],
+      "occurrence_contexts": [
+        {
+          "position": 111,
+          "ciphertext_context": "k\u0007\u0011|rdp'b\u001cx\nN\u001c\nd~",
+          "plaintext_context": "platform. The hos"
+        },
+        {
+          "position": 186,
+          "ciphertext_context": "\u0014\u00161\u0007eDNDb\u001c\u0004\u001c~e}}N",
+          "plaintext_context": "included. I sugge"
+        },
+        {
+          "position": 316,
+          "ciphertext_context": "[p\u0014}\n|Npb\u001cK\u0007N\u0011~N\u001c",
+          "plaintext_context": "brighter. Please "
+        },
+        {
+          "position": 446,
+          "ciphertext_context": "|d}p\u0011k\n~b\u001c\u0004r\u001c|\nN\u001c",
+          "plaintext_context": "tographs. If the "
+        },
+        {
+          "position": 566,
+          "ciphertext_context": "N\u001c\nd~|N\u0007b\u001c\u0004\u001c\n\u0011.N\u001c",
+          "plaintext_context": "e hostel. I have "
+        },
+        {
+          "position": 700,
+          "ciphertext_context": "\u0016\u001c]eNeN~b\u007f",
+          "plaintext_context": "n queues.\n"
+        }
+      ],
+      "arm_A": {
+        "arm": "A",
+        "available": true,
+        "period_ciphertext_ordinal": 98,
+        "period_ciphertext": "'b'",
+        "true_plaintext": "'.'",
+        "true_candidate_score_delta": -0.010014527359304637,
+        "true_candidate_rank": 5,
+        "candidate_count": 112,
+        "top_candidates_for_period_symbol": [
+          {
+            "plaintext_ordinal": 44,
+            "plaintext": "','",
+            "score_delta": 0.012138672573072995
+          },
+          {
+            "plaintext_ordinal": 39,
+            "plaintext": "\"'\"",
+            "score_delta": 0.0
+          },
+          {
+            "plaintext_ordinal": 59,
+            "plaintext": "';'",
+            "score_delta": -0.0018681192676384129
+          },
+          {
+            "plaintext_ordinal": 45,
+            "plaintext": "'-'",
+            "score_delta": -0.00451626228182711
+          },
+          {
+            "plaintext_ordinal": 0,
+            "plaintext": "'\\x00'",
+            "score_delta": -0.010014527359304637
+          },
+          {
+            "plaintext_ordinal": 1,
+            "plaintext": "'\\x01'",
+            "score_delta": -0.010014527359304637
+          },
+          {
+            "plaintext_ordinal": 2,
+            "plaintext": "'\\x02'",
+            "score_delta": -0.010014527359304637
+          },
+          {
+            "plaintext_ordinal": 3,
+            "plaintext": "'\\x03'",
+            "score_delta": -0.010014527359304637
+          },
+          {
+            "plaintext_ordinal": 4,
+            "plaintext": "'\\x04'",
+            "score_delta": -0.010014527359304637
+          },
+          {
+            "plaintext_ordinal": 5,
+            "plaintext": "'\\x05'",
+            "score_delta": -0.010014527359304637
+          }
+        ],
+        "top_cipher_symbols_for_period_column": [
+          {
+            "ciphertext_ordinal": 2,
+            "ciphertext": "'\\x02'",
+            "score_delta": 0.03610181781829347,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 93,
+            "ciphertext": "']'",
+            "score_delta": 0.005186709934793754,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 127,
+            "ciphertext": "'\\x7f'",
+            "score_delta": -0.0003137862124624746,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 77,
+            "ciphertext": "'M'",
+            "score_delta": -0.004096625765940054,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 74,
+            "ciphertext": "'J'",
+            "score_delta": -0.004622799626236684,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 98,
+            "ciphertext": "'b'",
+            "score_delta": -0.010014527359304637,
+            "is_true_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 120,
+            "ciphertext": "'x'",
+            "score_delta": -0.010778212321842062,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 75,
+            "ciphertext": "'K'",
+            "score_delta": -0.012342467434343085,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 4,
+            "ciphertext": "'\\x04'",
+            "score_delta": -0.04404747669990883,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 9,
+            "ciphertext": "'\\t'",
+            "score_delta": -0.04680482393874286,
+            "is_true_period_symbol": false
+          }
+        ],
+        "selected_final_plaintext_ordinal": 39,
+        "selected_final_plaintext": "\"'\"",
+        "selected_raw_assignment_plaintext_ordinal": 39,
+        "selected_raw_assignment_plaintext": "\"'\"",
+        "unconstrained_assignment_objective": 0.11293492830177065,
+        "forced_assignment_objective": 0.10292040094246602,
+        "forced_objective_minus_unconstrained": -0.010014527359304637,
+        "unconstrained_assignment_mapping": {
+          "2": 45,
+          "4": 73,
+          "9": 44,
+          "39": 109,
+          "53": 107,
+          "54": 83,
+          "65": 121,
+          "67": 119,
+          "68": 100,
+          "74": 120,
+          "75": 80,
+          "77": 106,
+          "91": 98,
+          "93": 113,
+          "98": 39,
+          "107": 112,
+          "114": 102,
+          "120": 84,
+          "127": 122
+        },
+        "forced_assignment_mapping": {
+          "2": 45,
+          "4": 73,
+          "9": 44,
+          "39": 109,
+          "53": 107,
+          "54": 83,
+          "65": 121,
+          "67": 119,
+          "68": 100,
+          "74": 120,
+          "75": 80,
+          "77": 106,
+          "91": 98,
+          "93": 113,
+          "107": 112,
+          "114": 102,
+          "120": 84,
+          "127": 122,
+          "98": 46
+        },
+        "mapping_changes_required_by_force": [
+          {
+            "ciphertext_ordinal": 98,
+            "ciphertext": "'b'",
+            "unconstrained_plaintext_ordinal": 39,
+            "unconstrained_plaintext": "\"'\"",
+            "forced_plaintext_ordinal": 46,
+            "forced_plaintext": "'.'",
+            "is_period_symbol": true
+          }
+        ],
+        "number_of_mapping_changes_required": 1,
+        "final_score_components": {
+          "word": -7.142796080397762,
+          "character": -3.5846975871111253,
+          "class_role": -0.6567770090247164,
+          "formatting": -0.6366022804331651,
+          "punctuation_context": -3.465735902799727,
+          "mb33_boundary": -0.00839749685164592,
+          "mb33_boundary_weight": 0.0,
+          "mb33_boundary_contribution": -0.0,
+          "mb33_composite": -4.090843547673384
+        },
+        "stored_assignment_score": -4.090843547673384,
+        "stored_assignment_score_delta": 0.11204422639512135
+      },
+      "arm_B": {
+        "arm": "B",
+        "available": true,
+        "period_ciphertext_ordinal": 98,
+        "period_ciphertext": "'b'",
+        "true_plaintext": "'.'",
+        "true_candidate_score_delta": -0.008905746647593027,
+        "true_candidate_rank": 5,
+        "candidate_count": 112,
+        "top_candidates_for_period_symbol": [
+          {
+            "plaintext_ordinal": 44,
+            "plaintext": "','",
+            "score_delta": 0.012848990884617884
+          },
+          {
+            "plaintext_ordinal": 39,
+            "plaintext": "\"'\"",
+            "score_delta": 0.0
+          },
+          {
+            "plaintext_ordinal": 59,
+            "plaintext": "';'",
+            "score_delta": -0.0008845365375407255
+          },
+          {
+            "plaintext_ordinal": 45,
+            "plaintext": "'-'",
+            "score_delta": -0.004324540209678318
+          },
+          {
+            "plaintext_ordinal": 10,
+            "plaintext": "'\\n'",
+            "score_delta": -0.008905746647593027
+          },
+          {
+            "plaintext_ordinal": 33,
+            "plaintext": "'!'",
+            "score_delta": -0.008905746647593027
+          },
+          {
+            "plaintext_ordinal": 34,
+            "plaintext": "'\"'",
+            "score_delta": -0.008905746647593027
+          },
+          {
+            "plaintext_ordinal": 35,
+            "plaintext": "'#'",
+            "score_delta": -0.008905746647593027
+          },
+          {
+            "plaintext_ordinal": 36,
+            "plaintext": "'$'",
+            "score_delta": -0.008905746647593027
+          },
+          {
+            "plaintext_ordinal": 37,
+            "plaintext": "'%'",
+            "score_delta": -0.008905746647593027
+          }
+        ],
+        "top_cipher_symbols_for_period_column": [
+          {
+            "ciphertext_ordinal": 2,
+            "ciphertext": "'\\x02'",
+            "score_delta": 0.036234605352460925,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 93,
+            "ciphertext": "']'",
+            "score_delta": 0.005349661862605437,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 127,
+            "ciphertext": "'\\x7f'",
+            "score_delta": -0.0004088198004330579,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 77,
+            "ciphertext": "'M'",
+            "score_delta": -0.004000067605212543,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 74,
+            "ciphertext": "'J'",
+            "score_delta": -0.004556405859153401,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 98,
+            "ciphertext": "'b'",
+            "score_delta": -0.008905746647593027,
+            "is_true_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 120,
+            "ciphertext": "'x'",
+            "score_delta": -0.010681654161114551,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 75,
+            "ciphertext": "'K'",
+            "score_delta": -0.012245909273615574,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 4,
+            "ciphertext": "'\\x04'",
+            "score_delta": -0.043661244056997894,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 9,
+            "ciphertext": "'\\t'",
+            "score_delta": -0.04680482393874286,
+            "is_true_period_symbol": false
+          }
+        ],
+        "selected_final_plaintext_ordinal": 39,
+        "selected_final_plaintext": "\"'\"",
+        "selected_raw_assignment_plaintext_ordinal": 39,
+        "selected_raw_assignment_plaintext": "\"'\"",
+        "unconstrained_assignment_objective": 0.11306771583593811,
+        "forced_assignment_objective": 0.10416196918834508,
+        "forced_objective_minus_unconstrained": -0.008905746647593027,
+        "unconstrained_assignment_mapping": {
+          "2": 45,
+          "4": 73,
+          "9": 44,
+          "39": 109,
+          "53": 107,
+          "54": 83,
+          "65": 121,
+          "67": 119,
+          "68": 100,
+          "74": 120,
+          "75": 80,
+          "77": 106,
+          "91": 98,
+          "93": 113,
+          "98": 39,
+          "107": 112,
+          "114": 102,
+          "120": 84,
+          "127": 122
+        },
+        "forced_assignment_mapping": {
+          "2": 45,
+          "4": 73,
+          "9": 44,
+          "39": 109,
+          "53": 107,
+          "54": 83,
+          "65": 121,
+          "67": 119,
+          "68": 100,
+          "74": 120,
+          "75": 80,
+          "77": 106,
+          "91": 98,
+          "93": 113,
+          "107": 112,
+          "114": 102,
+          "120": 84,
+          "127": 122,
+          "98": 46
+        },
+        "mapping_changes_required_by_force": [
+          {
+            "ciphertext_ordinal": 98,
+            "ciphertext": "'b'",
+            "unconstrained_plaintext_ordinal": 39,
+            "unconstrained_plaintext": "\"'\"",
+            "forced_plaintext_ordinal": 46,
+            "forced_plaintext": "'.'",
+            "is_period_symbol": true
+          }
+        ],
+        "number_of_mapping_changes_required": 1,
+        "final_score_components": {
+          "word": -7.142796080397762,
+          "character": -3.5846975871111253,
+          "class_role": -0.6567770090247164,
+          "formatting": -0.6366022804331651,
+          "punctuation_context": -3.465735902799727,
+          "mb33_boundary": -0.00839749685164592,
+          "mb33_boundary_weight": 0.08,
+          "mb33_boundary_contribution": -0.0006717997481316735,
+          "mb33_composite": -4.091515347421516
+        },
+        "stored_assignment_score": -4.091515347421516,
+        "stored_assignment_score_delta": 0.1121770139292888
+      },
+      "A_vs_B": {
+        "both_available": true,
+        "A_rank": 5,
+        "B_rank": 5,
+        "A_score": -0.010014527359304637,
+        "B_score": -0.008905746647593027,
+        "A_forced_penalty": -0.010014527359304637,
+        "B_forced_penalty": -0.008905746647593027
+      }
+    },
+    {
+      "episode_id": "test__003",
+      "available": true,
+      "period_ciphertext_ordinal": 14,
+      "period_ciphertext": "'\\x0e'",
+      "period_occurrences": 5,
+      "period_positions": [
+        95,
+        193,
+        344,
+        509,
+        730
+      ],
+      "occurrence_contexts": [
+        {
+          "position": 95,
+          "ciphertext_context": "J#\u000bb(J-Q\u000e(Ph\u000b(t]\u000b",
+          "plaintext_context": "ther two. One ple"
+        },
+        {
+          "position": 193,
+          "ciphertext_context": "\u000bhJ(-ydH\u000e(Zh(jQJ#",
+          "plaintext_context": "ent ways. In both"
+        },
+        {
+          "position": 344,
+          "ciphertext_context": "#\u000b(Hm\u001f\u000bH\u000e(4Gbk\u000bdQ",
+          "plaintext_context": "he sides. Surveyo"
+        },
+        {
+          "position": 509,
+          "ciphertext_context": "h(tm\u0017\u000b]H\u000e([#\u000b(J#\u000b",
+          "plaintext_context": "n pixels. The the"
+        },
+        {
+          "position": 730,
+          "ciphertext_context": "bmS(bG]\u000b\u000eN",
+          "plaintext_context": "ric rule.\n"
+        }
+      ],
+      "arm_A": {
+        "arm": "A",
+        "available": true,
+        "period_ciphertext_ordinal": 14,
+        "period_ciphertext": "'\\x0e'",
+        "true_plaintext": "'.'",
+        "true_candidate_score_delta": -0.01702101385459187,
+        "true_candidate_rank": 4,
+        "candidate_count": 113,
+        "top_candidates_for_period_symbol": [
+          {
+            "plaintext_ordinal": 44,
+            "plaintext": "','",
+            "score_delta": 0.0
+          },
+          {
+            "plaintext_ordinal": 59,
+            "plaintext": "';'",
+            "score_delta": -0.010636536565090005
+          },
+          {
+            "plaintext_ordinal": 45,
+            "plaintext": "'-'",
+            "score_delta": -0.012752286502506927
+          },
+          {
+            "plaintext_ordinal": 0,
+            "plaintext": "'\\x00'",
+            "score_delta": -0.01702101385459187
+          },
+          {
+            "plaintext_ordinal": 1,
+            "plaintext": "'\\x01'",
+            "score_delta": -0.01702101385459187
+          },
+          {
+            "plaintext_ordinal": 2,
+            "plaintext": "'\\x02'",
+            "score_delta": -0.01702101385459187
+          },
+          {
+            "plaintext_ordinal": 3,
+            "plaintext": "'\\x03'",
+            "score_delta": -0.01702101385459187
+          },
+          {
+            "plaintext_ordinal": 4,
+            "plaintext": "'\\x04'",
+            "score_delta": -0.01702101385459187
+          },
+          {
+            "plaintext_ordinal": 5,
+            "plaintext": "'\\x05'",
+            "score_delta": -0.01702101385459187
+          },
+          {
+            "plaintext_ordinal": 6,
+            "plaintext": "'\\x06'",
+            "score_delta": -0.01702101385459187
+          }
+        ],
+        "top_cipher_symbols_for_period_column": [
+          {
+            "ciphertext_ordinal": 80,
+            "ciphertext": "'P'",
+            "score_delta": 0.00602522180482179,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 87,
+            "ciphertext": "'W'",
+            "score_delta": 0.002873088013295444,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 23,
+            "ciphertext": "'\\x17'",
+            "score_delta": 0.0003993558949320075,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 52,
+            "ciphertext": "'4'",
+            "score_delta": -0.0030438303679458656,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 43,
+            "ciphertext": "'+'",
+            "score_delta": -0.010180627772604645,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 78,
+            "ciphertext": "'N'",
+            "score_delta": -0.013113955831000723,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 14,
+            "ciphertext": "'\\x0e'",
+            "score_delta": -0.01702101385459187,
+            "is_true_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 90,
+            "ciphertext": "'Z'",
+            "score_delta": -0.017421516070657006,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 101,
+            "ciphertext": "'e'",
+            "score_delta": -0.035230785830690614,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 106,
+            "ciphertext": "'j'",
+            "score_delta": -0.11877601703254914,
+            "is_true_period_symbol": false
+          }
+        ],
+        "selected_final_plaintext_ordinal": 59,
+        "selected_final_plaintext": "';'",
+        "selected_raw_assignment_plaintext_ordinal": 59,
+        "selected_raw_assignment_plaintext": "';'",
+        "unconstrained_assignment_objective": 0.21663612150066225,
+        "forced_assignment_objective": 0.21025164421116038,
+        "forced_objective_minus_unconstrained": -0.0063844772895018664,
+        "unconstrained_assignment_mapping": {
+          "3": 102,
+          "14": 59,
+          "23": 120,
+          "31": 100,
+          "43": 44,
+          "45": 119,
+          "52": 83,
+          "71": 117,
+          "78": 65,
+          "80": 79,
+          "83": 99,
+          "87": 113,
+          "90": 73,
+          "93": 108,
+          "101": 107,
+          "106": 98,
+          "107": 118,
+          "116": 112
+        },
+        "forced_assignment_mapping": {
+          "3": 102,
+          "23": 120,
+          "31": 100,
+          "43": 44,
+          "45": 119,
+          "52": 83,
+          "71": 117,
+          "78": 65,
+          "80": 79,
+          "83": 99,
+          "87": 113,
+          "90": 73,
+          "93": 108,
+          "101": 107,
+          "106": 98,
+          "107": 118,
+          "116": 112,
+          "14": 46
+        },
+        "mapping_changes_required_by_force": [
+          {
+            "ciphertext_ordinal": 14,
+            "ciphertext": "'\\x0e'",
+            "unconstrained_plaintext_ordinal": 59,
+            "unconstrained_plaintext": "';'",
+            "forced_plaintext_ordinal": 46,
+            "forced_plaintext": "'.'",
+            "is_period_symbol": true
+          }
+        ],
+        "number_of_mapping_changes_required": 1,
+        "final_score_components": {
+          "word": -7.587113029559721,
+          "character": -3.490342028965228,
+          "class_role": -0.5648282333335866,
+          "formatting": -0.5500720575706711,
+          "punctuation_context": -3.465735902799727,
+          "mb33_boundary": 0.001955699797773306,
+          "mb33_boundary_weight": 0.0,
+          "mb33_boundary_contribution": 0.0,
+          "mb33_composite": -4.200904895637436
+        },
+        "stored_assignment_score": -4.200904895637436,
+        "stored_assignment_score_delta": 0.21663612150066225
+      },
+      "arm_B": {
+        "arm": "B",
+        "available": true,
+        "period_ciphertext_ordinal": 14,
+        "period_ciphertext": "'\\x0e'",
+        "true_plaintext": "'.'",
+        "true_candidate_score_delta": -0.016638881880661316,
+        "true_candidate_rank": 4,
+        "candidate_count": 113,
+        "top_candidates_for_period_symbol": [
+          {
+            "plaintext_ordinal": 44,
+            "plaintext": "','",
+            "score_delta": 0.0
+          },
+          {
+            "plaintext_ordinal": 59,
+            "plaintext": "';'",
+            "score_delta": -0.01037447150795412
+          },
+          {
+            "plaintext_ordinal": 45,
+            "plaintext": "'-'",
+            "score_delta": -0.013073733943848254
+          },
+          {
+            "plaintext_ordinal": 10,
+            "plaintext": "'\\n'",
+            "score_delta": -0.016638881880661316
+          },
+          {
+            "plaintext_ordinal": 33,
+            "plaintext": "'!'",
+            "score_delta": -0.016638881880661316
+          },
+          {
+            "plaintext_ordinal": 34,
+            "plaintext": "'\"'",
+            "score_delta": -0.016638881880661316
+          },
+          {
+            "plaintext_ordinal": 35,
+            "plaintext": "'#'",
+            "score_delta": -0.016638881880661316
+          },
+          {
+            "plaintext_ordinal": 36,
+            "plaintext": "'$'",
+            "score_delta": -0.016638881880661316
+          },
+          {
+            "plaintext_ordinal": 37,
+            "plaintext": "'%'",
+            "score_delta": -0.016638881880661316
+          },
+          {
+            "plaintext_ordinal": 38,
+            "plaintext": "'&'",
+            "score_delta": -0.016638881880661316
+          }
+        ],
+        "top_cipher_symbols_for_period_column": [
+          {
+            "ciphertext_ordinal": 80,
+            "ciphertext": "'P'",
+            "score_delta": 0.006117822663879835,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 87,
+            "ciphertext": "'W'",
+            "score_delta": 0.003191451568573811,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 23,
+            "ciphertext": "'\\x17'",
+            "score_delta": 0.0004630286059876809,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 52,
+            "ciphertext": "'4'",
+            "score_delta": -0.0029512295088878204,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 43,
+            "ciphertext": "'+'",
+            "score_delta": -0.008053950014074829,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 78,
+            "ciphertext": "'N'",
+            "score_delta": -0.012992426823939418,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 14,
+            "ciphertext": "'\\x0e'",
+            "score_delta": -0.016638881880661316,
+            "is_true_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 90,
+            "ciphertext": "'Z'",
+            "score_delta": -0.01732891521159896,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 101,
+            "ciphertext": "'e'",
+            "score_delta": -0.03516711311963494,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 106,
+            "ciphertext": "'j'",
+            "score_delta": -0.11843454174431756,
+            "is_true_period_symbol": false
+          }
+        ],
+        "selected_final_plaintext_ordinal": 59,
+        "selected_final_plaintext": "';'",
+        "selected_raw_assignment_plaintext_ordinal": 59,
+        "selected_raw_assignment_plaintext": "';'",
+        "unconstrained_assignment_objective": 0.21902486431632795,
+        "forced_assignment_objective": 0.21276045394362075,
+        "forced_objective_minus_unconstrained": -0.0062644103727071965,
+        "unconstrained_assignment_mapping": {
+          "3": 102,
+          "14": 59,
+          "23": 120,
+          "31": 100,
+          "43": 44,
+          "45": 119,
+          "52": 83,
+          "71": 117,
+          "78": 65,
+          "80": 79,
+          "83": 99,
+          "87": 113,
+          "90": 73,
+          "93": 108,
+          "101": 107,
+          "106": 98,
+          "107": 118,
+          "116": 112
+        },
+        "forced_assignment_mapping": {
+          "3": 102,
+          "23": 120,
+          "31": 100,
+          "43": 44,
+          "45": 119,
+          "52": 83,
+          "71": 117,
+          "78": 65,
+          "80": 79,
+          "83": 99,
+          "87": 113,
+          "90": 73,
+          "93": 108,
+          "101": 107,
+          "106": 98,
+          "107": 118,
+          "116": 112,
+          "14": 46
+        },
+        "mapping_changes_required_by_force": [
+          {
+            "ciphertext_ordinal": 14,
+            "ciphertext": "'\\x0e'",
+            "unconstrained_plaintext_ordinal": 59,
+            "unconstrained_plaintext": "';'",
+            "forced_plaintext_ordinal": 46,
+            "forced_plaintext": "'.'",
+            "is_period_symbol": true
+          }
+        ],
+        "number_of_mapping_changes_required": 1,
+        "final_score_components": {
+          "word": -7.587113029559721,
+          "character": -3.490342028965228,
+          "class_role": -0.5648282333335866,
+          "formatting": -0.5500720575706711,
+          "punctuation_context": -3.465735902799727,
+          "mb33_boundary": 0.001955699797773306,
+          "mb33_boundary_weight": 0.08,
+          "mb33_boundary_contribution": 0.0001564559838218645,
+          "mb33_composite": -4.200748439653614
+        },
+        "stored_assignment_score": -4.200748439653614,
+        "stored_assignment_score_delta": 0.21902486431632884
+      },
+      "A_vs_B": {
+        "both_available": true,
+        "A_rank": 4,
+        "B_rank": 4,
+        "A_score": -0.01702101385459187,
+        "B_score": -0.016638881880661316,
+        "A_forced_penalty": -0.0063844772895018664,
+        "B_forced_penalty": -0.0062644103727071965
+      }
+    },
+    {
+      "episode_id": "test__004",
+      "available": true,
+      "period_ciphertext_ordinal": 46,
+      "period_ciphertext": "'.'",
+      "period_occurrences": 7,
+      "period_positions": [
+        20,
+        179,
+        306,
+        396,
+        503,
+        647,
+        754
+      ],
+      "occurrence_contexts": [
+        {
+          "position": 20,
+          "ciphertext_context": "\u0019c\u001c4L\u0019c\u001c.4f6cLw\u0001\u0015",
+          "plaintext_context": "and land. Sunligh"
+        },
+        {
+          "position": 179,
+          "ciphertext_context": "84:L86\u001c\\.4>'Dc\u000e6\u0019",
+          "plaintext_context": "o clouds. Eventua"
+        },
+        {
+          "position": 306,
+          "ciphertext_context": "\u0019\u00076wGDn\\.4\u00004\\wc\u0001L",
+          "plaintext_context": "aquifers. A singl"
+        },
+        {
+          "position": 396,
+          "ciphertext_context": "8L\u0019n4w:D.4;\u0015w\\4'\u0019",
+          "plaintext_context": "olar ice. This va"
+        },
+        {
+          "position": 503,
+          "ciphertext_context": "\\\u00154U\u0019\u000eDn.4B6x\u0019c4\u0019",
+          "plaintext_context": "sh water. Human a"
+        },
+        {
+          "position": 647,
+          "ciphertext_context": "\\\u000e8nD4w\u000e.4\u0006c\u001cDn\\\u000e",
+          "plaintext_context": "store it. Underst"
+        },
+        {
+          "position": 754,
+          "ciphertext_context": "\u001cDGDc:D\\.F",
+          "plaintext_context": "defences.\n"
+        }
+      ],
+      "arm_A": {
+        "arm": "A",
+        "available": true,
+        "period_ciphertext_ordinal": 46,
+        "period_ciphertext": "'.'",
+        "true_plaintext": "'.'",
+        "true_candidate_score_delta": 0.009423730492978954,
+        "true_candidate_rank": 3,
+        "candidate_count": 111,
+        "top_candidates_for_period_symbol": [
+          {
+            "plaintext_ordinal": 59,
+            "plaintext": "';'",
+            "score_delta": 0.01819871016864294
+          },
+          {
+            "plaintext_ordinal": 45,
+            "plaintext": "'-'",
+            "score_delta": 0.014987081355703147
+          },
+          {
+            "plaintext_ordinal": 0,
+            "plaintext": "'\\x00'",
+            "score_delta": 0.009423730492978954
+          },
+          {
+            "plaintext_ordinal": 1,
+            "plaintext": "'\\x01'",
+            "score_delta": 0.009423730492978954
+          },
+          {
+            "plaintext_ordinal": 2,
+            "plaintext": "'\\x02'",
+            "score_delta": 0.009423730492978954
+          },
+          {
+            "plaintext_ordinal": 3,
+            "plaintext": "'\\x03'",
+            "score_delta": 0.009423730492978954
+          },
+          {
+            "plaintext_ordinal": 4,
+            "plaintext": "'\\x04'",
+            "score_delta": 0.009423730492978954
+          },
+          {
+            "plaintext_ordinal": 5,
+            "plaintext": "'\\x05'",
+            "score_delta": 0.009423730492978954
+          },
+          {
+            "plaintext_ordinal": 6,
+            "plaintext": "'\\x06'",
+            "score_delta": 0.009423730492978954
+          },
+          {
+            "plaintext_ordinal": 7,
+            "plaintext": "'\\x07'",
+            "score_delta": 0.009423730492978954
+          }
+        ],
+        "top_cipher_symbols_for_period_column": [
+          {
+            "ciphertext_ordinal": 70,
+            "ciphertext": "'F'",
+            "score_delta": 0.016849226628139036,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 46,
+            "ciphertext": "'.'",
+            "score_delta": 0.009423730492978954,
+            "is_true_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 66,
+            "ciphertext": "'B'",
+            "score_delta": 0.005230118080060464,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 30,
+            "ciphertext": "'\\x1e'",
+            "score_delta": -0.0002232109289748152,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 7,
+            "ciphertext": "'\\x07'",
+            "score_delta": -0.0024916610299534625,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 6,
+            "ciphertext": "'\\x06'",
+            "score_delta": -0.0025320559266388543,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 59,
+            "ciphertext": "';'",
+            "score_delta": -0.004774734430153416,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 0,
+            "ciphertext": "'\\x00'",
+            "score_delta": -0.017056018906082215,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 102,
+            "ciphertext": "'f'",
+            "score_delta": -0.022736734468808528,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 62,
+            "ciphertext": "'>'",
+            "score_delta": -0.030150575834069215,
+            "is_true_period_symbol": false
+          }
+        ],
+        "selected_final_plaintext_ordinal": 59,
+        "selected_final_plaintext": "';'",
+        "selected_raw_assignment_plaintext_ordinal": 59,
+        "selected_raw_assignment_plaintext": "';'",
+        "unconstrained_assignment_objective": 0.11228324494427788,
+        "forced_assignment_objective": 0.1035082652686139,
+        "forced_objective_minus_unconstrained": -0.008774979675663985,
+        "unconstrained_assignment_mapping": {
+          "0": 65,
+          "1": 103,
+          "2": 107,
+          "6": 85,
+          "7": 113,
+          "21": 104,
+          "28": 100,
+          "30": 120,
+          "37": 112,
+          "46": 59,
+          "54": 117,
+          "59": 84,
+          "62": 69,
+          "66": 72,
+          "70": 39,
+          "71": 102,
+          "102": 83,
+          "119": 105
+        },
+        "forced_assignment_mapping": {
+          "0": 65,
+          "1": 103,
+          "2": 107,
+          "6": 85,
+          "7": 113,
+          "21": 104,
+          "28": 100,
+          "30": 120,
+          "37": 112,
+          "54": 117,
+          "59": 84,
+          "62": 69,
+          "66": 72,
+          "70": 39,
+          "71": 102,
+          "102": 83,
+          "119": 105,
+          "46": 46
+        },
+        "mapping_changes_required_by_force": [
+          {
+            "ciphertext_ordinal": 46,
+            "ciphertext": "'.'",
+            "unconstrained_plaintext_ordinal": 59,
+            "unconstrained_plaintext": "';'",
+            "forced_plaintext_ordinal": 46,
+            "forced_plaintext": "'.'",
+            "is_period_symbol": true
+          }
+        ],
+        "number_of_mapping_changes_required": 1,
+        "final_score_components": {
+          "word": -8.369311410043611,
+          "character": -3.5676598334667218,
+          "class_role": -0.5830470227364423,
+          "formatting": -0.5666580587110673,
+          "punctuation_context": -3.465735902799727,
+          "mb33_boundary": 0.001158568945045593,
+          "mb33_boundary_weight": 0.0,
+          "mb33_boundary_contribution": 0.0,
+          "mb33_composite": -4.508751560055799
+        },
+        "stored_assignment_score": -4.508751560055799,
+        "stored_assignment_score_delta": 0.09616390305726519
+      },
+      "arm_B": {
+        "arm": "B",
+        "available": true,
+        "period_ciphertext_ordinal": 46,
+        "period_ciphertext": "'.'",
+        "true_plaintext": "'.'",
+        "true_candidate_score_delta": 0.010659229000315129,
+        "true_candidate_rank": 3,
+        "candidate_count": 111,
+        "top_candidates_for_period_symbol": [
+          {
+            "plaintext_ordinal": 59,
+            "plaintext": "';'",
+            "score_delta": 0.019317953407337107
+          },
+          {
+            "plaintext_ordinal": 45,
+            "plaintext": "'-'",
+            "score_delta": 0.015200714521811598
+          },
+          {
+            "plaintext_ordinal": 10,
+            "plaintext": "'\\n'",
+            "score_delta": 0.010659229000315129
+          },
+          {
+            "plaintext_ordinal": 33,
+            "plaintext": "'!'",
+            "score_delta": 0.010659229000315129
+          },
+          {
+            "plaintext_ordinal": 34,
+            "plaintext": "'\"'",
+            "score_delta": 0.010659229000315129
+          },
+          {
+            "plaintext_ordinal": 35,
+            "plaintext": "'#'",
+            "score_delta": 0.010659229000315129
+          },
+          {
+            "plaintext_ordinal": 36,
+            "plaintext": "'$'",
+            "score_delta": 0.010659229000315129
+          },
+          {
+            "plaintext_ordinal": 37,
+            "plaintext": "'%'",
+            "score_delta": 0.010659229000315129
+          },
+          {
+            "plaintext_ordinal": 38,
+            "plaintext": "'&'",
+            "score_delta": 0.010659229000315129
+          },
+          {
+            "plaintext_ordinal": 40,
+            "plaintext": "'('",
+            "score_delta": 0.010659229000315129
+          }
+        ],
+        "top_cipher_symbols_for_period_column": [
+          {
+            "ciphertext_ordinal": 70,
+            "ciphertext": "'F'",
+            "score_delta": 0.01676098115359448,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 46,
+            "ciphertext": "'.'",
+            "score_delta": 0.010659229000315129,
+            "is_true_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 66,
+            "ciphertext": "'B'",
+            "score_delta": 0.0053197792293078194,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 30,
+            "ciphertext": "'\\x1e'",
+            "score_delta": -0.000161559573825798,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 7,
+            "ciphertext": "'\\x07'",
+            "score_delta": -0.0024300096748044453,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 6,
+            "ciphertext": "'\\x06'",
+            "score_delta": -0.002442394777391499,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 59,
+            "ciphertext": "';'",
+            "score_delta": -0.00468507328090606,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 0,
+            "ciphertext": "'\\x00'",
+            "score_delta": -0.01696635775683486,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 102,
+            "ciphertext": "'f'",
+            "score_delta": -0.022647073319561173,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 62,
+            "ciphertext": "'>'",
+            "score_delta": -0.03006091468482186,
+            "is_true_period_symbol": false
+          }
+        ],
+        "selected_final_plaintext_ordinal": 59,
+        "selected_final_plaintext": "';'",
+        "selected_raw_assignment_plaintext_ordinal": 59,
+        "selected_raw_assignment_plaintext": "';'",
+        "unconstrained_assignment_objective": 0.11316926544948824,
+        "forced_assignment_objective": 0.10451054104246627,
+        "forced_objective_minus_unconstrained": -0.008658724407021978,
+        "unconstrained_assignment_mapping": {
+          "0": 65,
+          "1": 103,
+          "2": 107,
+          "6": 85,
+          "7": 113,
+          "21": 104,
+          "28": 100,
+          "30": 120,
+          "37": 112,
+          "46": 59,
+          "54": 117,
+          "59": 84,
+          "62": 69,
+          "66": 72,
+          "70": 10,
+          "71": 102,
+          "102": 83,
+          "119": 105
+        },
+        "forced_assignment_mapping": {
+          "0": 65,
+          "1": 103,
+          "2": 107,
+          "6": 85,
+          "7": 113,
+          "21": 104,
+          "28": 100,
+          "30": 120,
+          "37": 112,
+          "54": 117,
+          "59": 84,
+          "62": 69,
+          "66": 72,
+          "70": 10,
+          "71": 102,
+          "102": 83,
+          "119": 105,
+          "46": 46
+        },
+        "mapping_changes_required_by_force": [
+          {
+            "ciphertext_ordinal": 46,
+            "ciphertext": "'.'",
+            "unconstrained_plaintext_ordinal": 59,
+            "unconstrained_plaintext": "';'",
+            "forced_plaintext_ordinal": 46,
+            "forced_plaintext": "'.'",
+            "is_period_symbol": true
+          }
+        ],
+        "number_of_mapping_changes_required": 1,
+        "final_score_components": {
+          "word": -8.369311410043611,
+          "character": -3.5676598334667218,
+          "class_role": -0.5838524519527712,
+          "formatting": -0.5666580587110673,
+          "punctuation_context": -3.465735902799727,
+          "mb33_boundary": 0.0037325241686637324,
+          "mb33_boundary_weight": 0.08,
+          "mb33_boundary_contribution": 0.0002986019334930986,
+          "mb33_composite": -4.508597935381245
+        },
+        "stored_assignment_score": -4.508597935381245,
+        "stored_assignment_score_delta": 0.0972558399803658
+      },
+      "A_vs_B": {
+        "both_available": true,
+        "A_rank": 3,
+        "B_rank": 3,
+        "A_score": 0.009423730492978954,
+        "B_score": 0.010659229000315129,
+        "A_forced_penalty": -0.008774979675663985,
+        "B_forced_penalty": -0.008658724407021978
+      }
+    },
+    {
+      "episode_id": "test__005",
+      "available": true,
+      "period_ciphertext_ordinal": 57,
+      "period_ciphertext": "'9'",
+      "period_occurrences": 7,
+      "period_positions": [
+        33,
+        149,
+        294,
+        318,
+        431,
+        561,
+        702
+      ],
+      "occurrence_contexts": [
+        {
+          "position": 33,
+          "ciphertext_context": "k)\u000fk\u000f)\u0001\u000b9k{\u0001\u0012\u0012\u0004\bJ",
+          "plaintext_context": " of foam. Passeng"
+        },
+        {
+          "position": 149,
+          "ciphertext_context": "+k\u0012E+\u0001Z\u00129kQ\bk)!?k",
+          "plaintext_context": "r scraps. An old "
+        },
+        {
+          "position": 294,
+          "ciphertext_context": "a\u0012k,)\u00152'9k\u001c)\u0000)?,k",
+          "plaintext_context": "is youth. Nobody "
+        },
+        {
+          "position": 318,
+          "ciphertext_context": "`a2'k'a\u000b9k1'\u0004ka\u0012!",
+          "plaintext_context": "with him. The isl"
+        },
+        {
+          "position": 431,
+          "ciphertext_context": "!!k\u0001!)\bJ9ki\u0004!)`k?",
+          "plaintext_context": "ll along. Below d"
+        },
+        {
+          "position": 561,
+          "ciphertext_context": "\u0001?Z')\b\u0004\u00129k1'\u0004k\u0004\bJ",
+          "plaintext_context": "adphones. The eng"
+        },
+        {
+          "position": 702,
+          "ciphertext_context": "\u0004,k`\u00012\u0004+9z",
+          "plaintext_context": "ey water.\n"
+        }
+      ],
+      "arm_A": {
+        "arm": "A",
+        "available": true,
+        "period_ciphertext_ordinal": 57,
+        "period_ciphertext": "'9'",
+        "true_plaintext": "'.'",
+        "true_candidate_score_delta": -0.02473127086185567,
+        "true_candidate_rank": 4,
+        "candidate_count": 111,
+        "top_candidates_for_period_symbol": [
+          {
+            "plaintext_ordinal": 44,
+            "plaintext": "','",
+            "score_delta": 0.0
+          },
+          {
+            "plaintext_ordinal": 59,
+            "plaintext": "';'",
+            "score_delta": -0.015123768377669045
+          },
+          {
+            "plaintext_ordinal": 45,
+            "plaintext": "'-'",
+            "score_delta": -0.018204917571534196
+          },
+          {
+            "plaintext_ordinal": 0,
+            "plaintext": "'\\x00'",
+            "score_delta": -0.02473127086185567
+          },
+          {
+            "plaintext_ordinal": 1,
+            "plaintext": "'\\x01'",
+            "score_delta": -0.02473127086185567
+          },
+          {
+            "plaintext_ordinal": 2,
+            "plaintext": "'\\x02'",
+            "score_delta": -0.02473127086185567
+          },
+          {
+            "plaintext_ordinal": 3,
+            "plaintext": "'\\x03'",
+            "score_delta": -0.02473127086185567
+          },
+          {
+            "plaintext_ordinal": 4,
+            "plaintext": "'\\x04'",
+            "score_delta": -0.02473127086185567
+          },
+          {
+            "plaintext_ordinal": 5,
+            "plaintext": "'\\x05'",
+            "score_delta": -0.02473127086185567
+          },
+          {
+            "plaintext_ordinal": 6,
+            "plaintext": "'\\x06'",
+            "score_delta": -0.02473127086185567
+          }
+        ],
+        "top_cipher_symbols_for_period_column": [
+          {
+            "ciphertext_ordinal": 28,
+            "ciphertext": "'\\x1c'",
+            "score_delta": -0.0031686752487489755,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 105,
+            "ciphertext": "'i'",
+            "score_delta": -0.00332113711404336,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 53,
+            "ciphertext": "'5'",
+            "score_delta": -0.0033902471736464435,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 30,
+            "ciphertext": "'\\x1e'",
+            "score_delta": -0.003463807745912817,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 123,
+            "ciphertext": "'{'",
+            "score_delta": -0.003700562475981606,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 10,
+            "ciphertext": "'\\n'",
+            "score_delta": -0.008775821387084548,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 122,
+            "ciphertext": "'z'",
+            "score_delta": -0.012511595868168968,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 81,
+            "ciphertext": "'Q'",
+            "score_delta": -0.01696066150334996,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 57,
+            "ciphertext": "'9'",
+            "score_delta": -0.02473127086185567,
+            "is_true_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 42,
+            "ciphertext": "'*'",
+            "score_delta": -0.07502688736491159,
+            "is_true_period_symbol": false
+          }
+        ],
+        "selected_final_plaintext_ordinal": 59,
+        "selected_final_plaintext": "';'",
+        "selected_raw_assignment_plaintext_ordinal": 59,
+        "selected_raw_assignment_plaintext": "';'",
+        "unconstrained_assignment_objective": 0.11967850999788698,
+        "forced_assignment_objective": 0.11007100751370036,
+        "forced_objective_minus_unconstrained": -0.009607502484186625,
+        "unconstrained_assignment_mapping": {
+          "0": 98,
+          "8": 110,
+          "10": 44,
+          "28": 78,
+          "30": 107,
+          "33": 108,
+          "42": 118,
+          "53": 106,
+          "57": 59,
+          "69": 99,
+          "74": 103,
+          "81": 73,
+          "105": 66,
+          "122": 65,
+          "123": 80
+        },
+        "forced_assignment_mapping": {
+          "0": 98,
+          "8": 110,
+          "10": 44,
+          "28": 78,
+          "30": 107,
+          "33": 108,
+          "42": 118,
+          "53": 106,
+          "69": 99,
+          "74": 103,
+          "81": 73,
+          "105": 66,
+          "122": 65,
+          "123": 80,
+          "57": 46
+        },
+        "mapping_changes_required_by_force": [
+          {
+            "ciphertext_ordinal": 57,
+            "ciphertext": "'9'",
+            "unconstrained_plaintext_ordinal": 59,
+            "unconstrained_plaintext": "';'",
+            "forced_plaintext_ordinal": 46,
+            "forced_plaintext": "'.'",
+            "is_period_symbol": true
+          }
+        ],
+        "number_of_mapping_changes_required": 1,
+        "final_score_components": {
+          "word": -7.737965126400542,
+          "character": -3.608392148369313,
+          "class_role": -0.6172067908747931,
+          "formatting": -0.5983447993906474,
+          "punctuation_context": -3.465735902799727,
+          "mb33_boundary": 0.0022310867250465594,
+          "mb33_boundary_weight": 0.0,
+          "mb33_boundary_contribution": 0.0,
+          "mb33_composite": -4.30155564363629
+        },
+        "stored_assignment_score": -4.30155564363629,
+        "stored_assignment_score_delta": 0.11944556971900155
+      },
+      "arm_B": {
+        "arm": "B",
+        "available": true,
+        "period_ciphertext_ordinal": 57,
+        "period_ciphertext": "'9'",
+        "true_plaintext": "'.'",
+        "true_candidate_score_delta": -0.024333940457143655,
+        "true_candidate_rank": 4,
+        "candidate_count": 111,
+        "top_candidates_for_period_symbol": [
+          {
+            "plaintext_ordinal": 44,
+            "plaintext": "','",
+            "score_delta": 0.0
+          },
+          {
+            "plaintext_ordinal": 59,
+            "plaintext": "';'",
+            "score_delta": -0.0148512802784877
+          },
+          {
+            "plaintext_ordinal": 45,
+            "plaintext": "'-'",
+            "score_delta": -0.018904931198027164
+          },
+          {
+            "plaintext_ordinal": 10,
+            "plaintext": "'\\n'",
+            "score_delta": -0.024333940457143655
+          },
+          {
+            "plaintext_ordinal": 33,
+            "plaintext": "'!'",
+            "score_delta": -0.024333940457143655
+          },
+          {
+            "plaintext_ordinal": 34,
+            "plaintext": "'\"'",
+            "score_delta": -0.024333940457143655
+          },
+          {
+            "plaintext_ordinal": 35,
+            "plaintext": "'#'",
+            "score_delta": -0.024333940457143655
+          },
+          {
+            "plaintext_ordinal": 36,
+            "plaintext": "'$'",
+            "score_delta": -0.024333940457143655
+          },
+          {
+            "plaintext_ordinal": 37,
+            "plaintext": "'%'",
+            "score_delta": -0.024333940457143655
+          },
+          {
+            "plaintext_ordinal": 38,
+            "plaintext": "'&'",
+            "score_delta": -0.024333940457143655
+          }
+        ],
+        "top_cipher_symbols_for_period_column": [
+          {
+            "ciphertext_ordinal": 28,
+            "ciphertext": "'\\x1c'",
+            "score_delta": -0.003072391400977814,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 105,
+            "ciphertext": "'i'",
+            "score_delta": -0.0032248532662721985,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 30,
+            "ciphertext": "'\\x1e'",
+            "score_delta": -0.0032870483233775616,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 53,
+            "ciphertext": "'5'",
+            "score_delta": -0.003293963325875282,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 123,
+            "ciphertext": "'{'",
+            "score_delta": -0.0036042786282104444,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 10,
+            "ciphertext": "'\\n'",
+            "score_delta": -0.006785686007368952,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 122,
+            "ciphertext": "'z'",
+            "score_delta": -0.012385233321054123,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 81,
+            "ciphertext": "'Q'",
+            "score_delta": -0.0168643776555788,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 57,
+            "ciphertext": "'9'",
+            "score_delta": -0.024333940457143655,
+            "is_true_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 42,
+            "ciphertext": "'*'",
+            "score_delta": -0.07482827191963004,
+            "is_true_period_symbol": false
+          }
+        ],
+        "selected_final_plaintext_ordinal": 59,
+        "selected_final_plaintext": "';'",
+        "selected_raw_assignment_plaintext_ordinal": 59,
+        "selected_raw_assignment_plaintext": "';'",
+        "unconstrained_assignment_objective": 0.12194113347678393,
+        "forced_assignment_objective": 0.11245847329812797,
+        "forced_objective_minus_unconstrained": -0.009482660178655955,
+        "unconstrained_assignment_mapping": {
+          "0": 98,
+          "8": 110,
+          "10": 44,
+          "28": 78,
+          "30": 107,
+          "33": 108,
+          "42": 118,
+          "53": 106,
+          "57": 59,
+          "69": 99,
+          "74": 103,
+          "81": 73,
+          "105": 66,
+          "122": 65,
+          "123": 80
+        },
+        "forced_assignment_mapping": {
+          "0": 98,
+          "8": 110,
+          "10": 44,
+          "28": 78,
+          "30": 107,
+          "33": 108,
+          "42": 118,
+          "53": 106,
+          "69": 99,
+          "74": 103,
+          "81": 73,
+          "105": 66,
+          "122": 65,
+          "123": 80,
+          "57": 46
+        },
+        "mapping_changes_required_by_force": [
+          {
+            "ciphertext_ordinal": 57,
+            "ciphertext": "'9'",
+            "unconstrained_plaintext_ordinal": 59,
+            "unconstrained_plaintext": "';'",
+            "forced_plaintext_ordinal": 46,
+            "forced_plaintext": "'.'",
+            "is_period_symbol": true
+          }
+        ],
+        "number_of_mapping_changes_required": 1,
+        "final_score_components": {
+          "word": -7.737965126400542,
+          "character": -3.608392148369313,
+          "class_role": -0.6172067908747931,
+          "formatting": -0.5983447993906474,
+          "punctuation_context": -3.465735902799727,
+          "mb33_boundary": 0.0022310867250465594,
+          "mb33_boundary_weight": 0.08,
+          "mb33_boundary_contribution": 0.00017848693800372477,
+          "mb33_composite": -4.301377156698286
+        },
+        "stored_assignment_score": -4.301377156698286,
+        "stored_assignment_score_delta": 0.1217081931978985
+      },
+      "A_vs_B": {
+        "both_available": true,
+        "A_rank": 4,
+        "B_rank": 4,
+        "A_score": -0.02473127086185567,
+        "B_score": -0.024333940457143655,
+        "A_forced_penalty": -0.009607502484186625,
+        "B_forced_penalty": -0.009482660178655955
+      }
+    },
+    {
+      "episode_id": "test__006",
+      "available": true,
+      "period_ciphertext_ordinal": 21,
+      "period_ciphertext": "'\\x15'",
+      "period_occurrences": 5,
+      "period_positions": [
+        123,
+        311,
+        499,
+        617,
+        752
+      ],
+      "occurrence_contexts": [
+        {
+          "position": 123,
+          "ciphertext_context": "^m\u0011[WQ\u0014\u001d\u0015^Sm\u007f^yQ\u0003",
+          "plaintext_context": " history. The Mon"
+        },
+        {
+          "position": 311,
+          "ciphertext_context": "Q\u0003@}\u007f\u0014\u007f5\u0015^Sm\u007f\u0011\u0014^2",
+          "plaintext_context": "onquered. Their c"
+        },
+        {
+          "position": 499,
+          "ciphertext_context": "\u0007^[o\u0005\u007fW\u001d\u0015^F\u0005W\u007f\u0014^W",
+          "plaintext_context": "l safety. After t"
+        },
+        {
+          "position": 617,
+          "ciphertext_context": "\u0003^A}\u0014Q-\u007f\u0015^\u001e\u0011Wm\u0011\u0003^",
+          "plaintext_context": "n Europe. Within "
+        },
+        {
+          "position": 752,
+          "ciphertext_context": "\u0014\u007f2W\u0011Q\u0003[\u0015C",
+          "plaintext_context": "rections.\n"
+        }
+      ],
+      "arm_A": {
+        "arm": "A",
+        "available": true,
+        "period_ciphertext_ordinal": 21,
+        "period_ciphertext": "'\\x15'",
+        "true_plaintext": "'.'",
+        "true_candidate_score_delta": -0.004143925556781447,
+        "true_candidate_rank": 46,
+        "candidate_count": 112,
+        "top_candidates_for_period_symbol": [
+          {
+            "plaintext_ordinal": 59,
+            "plaintext": "';'",
+            "score_delta": 0.0033758358249960096
+          },
+          {
+            "plaintext_ordinal": 0,
+            "plaintext": "'\\x00'",
+            "score_delta": 0.0011050515103274705
+          },
+          {
+            "plaintext_ordinal": 1,
+            "plaintext": "'\\x01'",
+            "score_delta": 0.0011050515103274705
+          },
+          {
+            "plaintext_ordinal": 2,
+            "plaintext": "'\\x02'",
+            "score_delta": 0.0011050515103274705
+          },
+          {
+            "plaintext_ordinal": 3,
+            "plaintext": "'\\x03'",
+            "score_delta": 0.0011050515103274705
+          },
+          {
+            "plaintext_ordinal": 4,
+            "plaintext": "'\\x04'",
+            "score_delta": 0.0011050515103274705
+          },
+          {
+            "plaintext_ordinal": 5,
+            "plaintext": "'\\x05'",
+            "score_delta": 0.0011050515103274705
+          },
+          {
+            "plaintext_ordinal": 6,
+            "plaintext": "'\\x06'",
+            "score_delta": 0.0011050515103274705
+          },
+          {
+            "plaintext_ordinal": 7,
+            "plaintext": "'\\x07'",
+            "score_delta": 0.0011050515103274705
+          },
+          {
+            "plaintext_ordinal": 8,
+            "plaintext": "'\\x08'",
+            "score_delta": 0.0011050515103274705
+          }
+        ],
+        "top_cipher_symbols_for_period_column": [
+          {
+            "ciphertext_ordinal": 67,
+            "ciphertext": "'C'",
+            "score_delta": 0.00019675892820014695,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 114,
+            "ciphertext": "'r'",
+            "score_delta": -5.0107000613586195e-05,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 15,
+            "ciphertext": "'\\x0f'",
+            "score_delta": -0.0038505732204914267,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 21,
+            "ciphertext": "'\\x15'",
+            "score_delta": -0.004143925556781447,
+            "is_true_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 11,
+            "ciphertext": "'\\x0b'",
+            "score_delta": -0.004213690553293681,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 79,
+            "ciphertext": "'O'",
+            "score_delta": -0.007799528802857836,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 121,
+            "ciphertext": "'y'",
+            "score_delta": -0.02042831669830303,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 8,
+            "ciphertext": "'\\x08'",
+            "score_delta": -0.03042076049000464,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 64,
+            "ciphertext": "'@'",
+            "score_delta": -0.03281704248992412,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 83,
+            "ciphertext": "'S'",
+            "score_delta": -0.033809437775863316,
+            "is_true_period_symbol": false
+          }
+        ],
+        "selected_final_plaintext_ordinal": 59,
+        "selected_final_plaintext": "';'",
+        "selected_raw_assignment_plaintext_ordinal": 59,
+        "selected_raw_assignment_plaintext": "';'",
+        "unconstrained_assignment_objective": 0.0259709007380442,
+        "forced_assignment_objective": 0.018451139356266744,
+        "forced_objective_minus_unconstrained": -0.007519761381777457,
+        "unconstrained_assignment_mapping": {
+          "8": 80,
+          "11": 107,
+          "15": 71,
+          "21": 59,
+          "26": 103,
+          "28": 119,
+          "30": 87,
+          "45": 112,
+          "53": 100,
+          "64": 113,
+          "65": 69,
+          "67": 83,
+          "68": 98,
+          "70": 65,
+          "79": 75,
+          "83": 84,
+          "91": 115,
+          "97": 120,
+          "98": 109,
+          "99": 118,
+          "114": 45,
+          "121": 77
+        },
+        "forced_assignment_mapping": {
+          "8": 80,
+          "11": 107,
+          "15": 71,
+          "26": 103,
+          "28": 119,
+          "30": 87,
+          "45": 112,
+          "53": 100,
+          "64": 113,
+          "65": 69,
+          "67": 83,
+          "68": 98,
+          "70": 65,
+          "79": 75,
+          "83": 84,
+          "91": 115,
+          "97": 120,
+          "98": 109,
+          "99": 118,
+          "114": 45,
+          "121": 77,
+          "21": 46
+        },
+        "mapping_changes_required_by_force": [
+          {
+            "ciphertext_ordinal": 21,
+            "ciphertext": "'\\x15'",
+            "unconstrained_plaintext_ordinal": 59,
+            "unconstrained_plaintext": "';'",
+            "forced_plaintext_ordinal": 46,
+            "forced_plaintext": "'.'",
+            "is_period_symbol": true
+          }
+        ],
+        "number_of_mapping_changes_required": 1,
+        "final_score_components": {
+          "word": -8.399545143213055,
+          "character": -3.603155388002189,
+          "class_role": -0.5928244233086668,
+          "formatting": -0.5713585652424035,
+          "punctuation_context": -3.477563527777135,
+          "mb33_boundary": 0.0026713230213928152,
+          "mb33_boundary_weight": 0.0,
+          "mb33_boundary_contribution": 0.0,
+          "mb33_composite": -4.532893194389979
+        },
+        "stored_assignment_score": -4.532893194389979,
+        "stored_assignment_score_delta": 0.025784234152596675
+      },
+      "arm_B": {
+        "arm": "B",
+        "available": true,
+        "period_ciphertext_ordinal": 21,
+        "period_ciphertext": "'\\x15'",
+        "true_plaintext": "'.'",
+        "true_candidate_score_delta": -0.0034608749838653807,
+        "true_candidate_rank": 46,
+        "candidate_count": 112,
+        "top_candidates_for_period_symbol": [
+          {
+            "plaintext_ordinal": 59,
+            "plaintext": "';'",
+            "score_delta": 0.003942322759857397
+          },
+          {
+            "plaintext_ordinal": 10,
+            "plaintext": "'\\n'",
+            "score_delta": 0.0017881020832435368
+          },
+          {
+            "plaintext_ordinal": 0,
+            "plaintext": "'\\x00'",
+            "score_delta": 0.0016672472804835081
+          },
+          {
+            "plaintext_ordinal": 1,
+            "plaintext": "'\\x01'",
+            "score_delta": 0.0016672472804835081
+          },
+          {
+            "plaintext_ordinal": 2,
+            "plaintext": "'\\x02'",
+            "score_delta": 0.0016672472804835081
+          },
+          {
+            "plaintext_ordinal": 3,
+            "plaintext": "'\\x03'",
+            "score_delta": 0.0016672472804835081
+          },
+          {
+            "plaintext_ordinal": 4,
+            "plaintext": "'\\x04'",
+            "score_delta": 0.0016672472804835081
+          },
+          {
+            "plaintext_ordinal": 5,
+            "plaintext": "'\\x05'",
+            "score_delta": 0.0016672472804835081
+          },
+          {
+            "plaintext_ordinal": 6,
+            "plaintext": "'\\x06'",
+            "score_delta": 0.0016672472804835081
+          },
+          {
+            "plaintext_ordinal": 7,
+            "plaintext": "'\\x07'",
+            "score_delta": 0.0016672472804835081
+          }
+        ],
+        "top_cipher_symbols_for_period_column": [
+          {
+            "ciphertext_ordinal": 67,
+            "ciphertext": "'C'",
+            "score_delta": 0.00014397935283394503,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 114,
+            "ciphertext": "'r'",
+            "score_delta": -5.0107000613586195e-05,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 21,
+            "ciphertext": "'\\x15'",
+            "score_delta": -0.0034608749838653807,
+            "is_true_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 15,
+            "ciphertext": "'\\x0f'",
+            "score_delta": -0.0037606742432627627,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 11,
+            "ciphertext": "'\\x0b'",
+            "score_delta": -0.004123791576065017,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 79,
+            "ciphertext": "'O'",
+            "score_delta": -0.007709629825629172,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 121,
+            "ciphertext": "'y'",
+            "score_delta": -0.020338417721074364,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 8,
+            "ciphertext": "'\\x08'",
+            "score_delta": -0.030330861512775975,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 64,
+            "ciphertext": "'@'",
+            "score_delta": -0.03275522760332894,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 83,
+            "ciphertext": "'S'",
+            "score_delta": -0.0336296398214051,
+            "is_true_period_symbol": false
+          }
+        ],
+        "selected_final_plaintext_ordinal": 59,
+        "selected_final_plaintext": "';'",
+        "selected_raw_assignment_plaintext_ordinal": 59,
+        "selected_raw_assignment_plaintext": "';'",
+        "unconstrained_assignment_objective": 0.026537387672905588,
+        "forced_assignment_objective": 0.01913418992918281,
+        "forced_objective_minus_unconstrained": -0.007403197743722778,
+        "unconstrained_assignment_mapping": {
+          "8": 80,
+          "11": 107,
+          "15": 71,
+          "21": 59,
+          "26": 103,
+          "28": 119,
+          "30": 87,
+          "45": 112,
+          "53": 100,
+          "64": 113,
+          "65": 69,
+          "67": 83,
+          "68": 98,
+          "70": 65,
+          "79": 75,
+          "83": 84,
+          "91": 115,
+          "97": 120,
+          "98": 109,
+          "99": 118,
+          "114": 45,
+          "121": 77
+        },
+        "forced_assignment_mapping": {
+          "8": 80,
+          "11": 107,
+          "15": 71,
+          "26": 103,
+          "28": 119,
+          "30": 87,
+          "45": 112,
+          "53": 100,
+          "64": 113,
+          "65": 69,
+          "67": 83,
+          "68": 98,
+          "70": 65,
+          "79": 75,
+          "83": 84,
+          "91": 115,
+          "97": 120,
+          "98": 109,
+          "99": 118,
+          "114": 45,
+          "121": 77,
+          "21": 46
+        },
+        "mapping_changes_required_by_force": [
+          {
+            "ciphertext_ordinal": 21,
+            "ciphertext": "'\\x15'",
+            "unconstrained_plaintext_ordinal": 59,
+            "unconstrained_plaintext": "';'",
+            "forced_plaintext_ordinal": 46,
+            "forced_plaintext": "'.'",
+            "is_period_symbol": true
+          }
+        ],
+        "number_of_mapping_changes_required": 1,
+        "final_score_components": {
+          "word": -8.399545143213055,
+          "character": -3.603155388002189,
+          "class_role": -0.5928244233086668,
+          "formatting": -0.5713585652424035,
+          "punctuation_context": -3.477563527777135,
+          "mb33_boundary": 0.0026713230213928152,
+          "mb33_boundary_weight": 0.08,
+          "mb33_boundary_contribution": 0.0002137058417114252,
+          "mb33_composite": -4.5326794885482675
+        },
+        "stored_assignment_score": -4.5326794885482675,
+        "stored_assignment_score_delta": 0.026350721087458062
+      },
+      "A_vs_B": {
+        "both_available": true,
+        "A_rank": 46,
+        "B_rank": 46,
+        "A_score": -0.004143925556781447,
+        "B_score": -0.0034608749838653807,
+        "A_forced_penalty": -0.007519761381777457,
+        "B_forced_penalty": -0.007403197743722778
+      }
+    },
+    {
+      "episode_id": "test__007",
+      "available": true,
+      "period_ciphertext_ordinal": 100,
+      "period_ciphertext": "'d'",
+      "period_occurrences": 5,
+      "period_positions": [
+        60,
+        237,
+        365,
+        525,
+        742
+      ],
+      "occurrence_contexts": [
+        {
+          "position": 60,
+          "ciphertext_context": "\u000eV<]\u0016=\u0019ZdR\\a<Rz!s",
+          "plaintext_context": "ntervals. The Nyq"
+        },
+        {
+          "position": 237,
+          "ciphertext_context": "=\u0019c=Zc\u000epdR\\acZRcZ",
+          "plaintext_context": "aliasing. This is"
+        },
+        {
+          "position": 365,
+          "ciphertext_context": "Ra<=]c\u000epdR(<\u0004']<R",
+          "plaintext_context": " hearing. Before "
+        },
+        {
+          "position": 525,
+          "ciphertext_context": "\u0019RZcp\u000e=\u0019dR\u001a\u000epc\u000e<<",
+          "plaintext_context": "l signal. Enginee"
+        },
+        {
+          "position": 742,
+          "ciphertext_context": "=\nac\u000e<]!dS",
+          "plaintext_context": "achinery.\n"
+        }
+      ],
+      "arm_A": {
+        "arm": "A",
+        "available": true,
+        "period_ciphertext_ordinal": 100,
+        "period_ciphertext": "'d'",
+        "true_plaintext": "'.'",
+        "true_candidate_score_delta": 0.08586161686211824,
+        "true_candidate_rank": 3,
+        "candidate_count": 109,
+        "top_candidates_for_period_symbol": [
+          {
+            "plaintext_ordinal": 59,
+            "plaintext": "';'",
+            "score_delta": 0.09251091480599882
+          },
+          {
+            "plaintext_ordinal": 45,
+            "plaintext": "'-'",
+            "score_delta": 0.0900613536750301
+          },
+          {
+            "plaintext_ordinal": 0,
+            "plaintext": "'\\x00'",
+            "score_delta": 0.08586161686211824
+          },
+          {
+            "plaintext_ordinal": 1,
+            "plaintext": "'\\x01'",
+            "score_delta": 0.08586161686211824
+          },
+          {
+            "plaintext_ordinal": 2,
+            "plaintext": "'\\x02'",
+            "score_delta": 0.08586161686211824
+          },
+          {
+            "plaintext_ordinal": 3,
+            "plaintext": "'\\x03'",
+            "score_delta": 0.08586161686211824
+          },
+          {
+            "plaintext_ordinal": 4,
+            "plaintext": "'\\x04'",
+            "score_delta": 0.08586161686211824
+          },
+          {
+            "plaintext_ordinal": 5,
+            "plaintext": "'\\x05'",
+            "score_delta": 0.08586161686211824
+          },
+          {
+            "plaintext_ordinal": 6,
+            "plaintext": "'\\x06'",
+            "score_delta": 0.08586161686211824
+          },
+          {
+            "plaintext_ordinal": 7,
+            "plaintext": "'\\x07'",
+            "score_delta": 0.08586161686211824
+          }
+        ],
+        "top_cipher_symbols_for_period_column": [
+          {
+            "ciphertext_ordinal": 100,
+            "ciphertext": "'d'",
+            "score_delta": 0.08586161686211824,
+            "is_true_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 57,
+            "ciphertext": "'9'",
+            "score_delta": 0.024988176489524783,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 91,
+            "ciphertext": "'['",
+            "score_delta": 0.00442167510335878,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 83,
+            "ciphertext": "'S'",
+            "score_delta": -0.0002960724746632337,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 40,
+            "ciphertext": "'('",
+            "score_delta": -0.0021960377897398686,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 122,
+            "ciphertext": "'z'",
+            "score_delta": -0.0033359881914778455,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 79,
+            "ciphertext": "'O'",
+            "score_delta": -0.011280851665732783,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 26,
+            "ciphertext": "'\\x1a'",
+            "score_delta": -0.028336491606152592,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 43,
+            "ciphertext": "'+'",
+            "score_delta": -0.10945546317436072,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 115,
+            "ciphertext": "'s'",
+            "score_delta": -0.12330827403997802,
+            "is_true_period_symbol": false
+          }
+        ],
+        "selected_final_plaintext_ordinal": 59,
+        "selected_final_plaintext": "';'",
+        "selected_raw_assignment_plaintext_ordinal": 59,
+        "selected_raw_assignment_plaintext": "';'",
+        "unconstrained_assignment_objective": 0.2217974577097186,
+        "forced_assignment_objective": 0.215148159765838,
+        "forced_objective_minus_unconstrained": -0.006649297943880583,
+        "unconstrained_assignment_mapping": {
+          "4": 102,
+          "16": 109,
+          "26": 69,
+          "40": 66,
+          "43": 98,
+          "57": 45,
+          "70": 119,
+          "79": 106,
+          "83": 107,
+          "91": 120,
+          "97": 104,
+          "100": 59,
+          "115": 113,
+          "122": 78
+        },
+        "forced_assignment_mapping": {
+          "4": 102,
+          "16": 109,
+          "26": 69,
+          "40": 66,
+          "43": 98,
+          "57": 45,
+          "70": 119,
+          "79": 106,
+          "83": 107,
+          "91": 120,
+          "97": 104,
+          "115": 113,
+          "122": 78,
+          "100": 46
+        },
+        "mapping_changes_required_by_force": [
+          {
+            "ciphertext_ordinal": 100,
+            "ciphertext": "'d'",
+            "unconstrained_plaintext_ordinal": 59,
+            "unconstrained_plaintext": "';'",
+            "forced_plaintext_ordinal": 46,
+            "forced_plaintext": "'.'",
+            "is_period_symbol": true
+          }
+        ],
+        "number_of_mapping_changes_required": 1,
+        "final_score_components": {
+          "word": -8.467558180770686,
+          "character": -3.541723488178451,
+          "class_role": -0.5533847245046132,
+          "formatting": -0.5419513880964931,
+          "punctuation_context": -3.4657359027997265,
+          "mb33_boundary": 0.0023332687543074554,
+          "mb33_boundary_weight": 0.0,
+          "mb33_boundary_contribution": 0.0,
+          "mb33_composite": -4.529542473505937
+        },
+        "stored_assignment_score": -4.529542473505937,
+        "stored_assignment_score_delta": 0.215236244433747
+      },
+      "arm_B": {
+        "arm": "B",
+        "available": true,
+        "period_ciphertext_ordinal": 100,
+        "period_ciphertext": "'d'",
+        "true_plaintext": "'.'",
+        "true_candidate_score_delta": 0.08598409605738855,
+        "true_candidate_rank": 3,
+        "candidate_count": 109,
+        "top_candidates_for_period_symbol": [
+          {
+            "plaintext_ordinal": 59,
+            "plaintext": "';'",
+            "score_delta": 0.09251526364764917
+          },
+          {
+            "plaintext_ordinal": 45,
+            "plaintext": "'-'",
+            "score_delta": 0.08949160151011348
+          },
+          {
+            "plaintext_ordinal": 10,
+            "plaintext": "'\\n'",
+            "score_delta": 0.08598409605738855
+          },
+          {
+            "plaintext_ordinal": 33,
+            "plaintext": "'!'",
+            "score_delta": 0.08598409605738855
+          },
+          {
+            "plaintext_ordinal": 34,
+            "plaintext": "'\"'",
+            "score_delta": 0.08598409605738855
+          },
+          {
+            "plaintext_ordinal": 35,
+            "plaintext": "'#'",
+            "score_delta": 0.08598409605738855
+          },
+          {
+            "plaintext_ordinal": 36,
+            "plaintext": "'$'",
+            "score_delta": 0.08598409605738855
+          },
+          {
+            "plaintext_ordinal": 37,
+            "plaintext": "'%'",
+            "score_delta": 0.08598409605738855
+          },
+          {
+            "plaintext_ordinal": 38,
+            "plaintext": "'&'",
+            "score_delta": 0.08598409605738855
+          },
+          {
+            "plaintext_ordinal": 40,
+            "plaintext": "'('",
+            "score_delta": 0.08598409605738855
+          }
+        ],
+        "top_cipher_symbols_for_period_column": [
+          {
+            "ciphertext_ordinal": 100,
+            "ciphertext": "'d'",
+            "score_delta": 0.08598409605738855,
+            "is_true_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 57,
+            "ciphertext": "'9'",
+            "score_delta": 0.02505082222137034,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 91,
+            "ciphertext": "'['",
+            "score_delta": 0.0045469665670490045,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 83,
+            "ciphertext": "'S'",
+            "score_delta": -0.0002049651778470718,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 40,
+            "ciphertext": "'('",
+            "score_delta": -0.0021049304929237067,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 122,
+            "ciphertext": "'z'",
+            "score_delta": -0.0032448808946616836,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 79,
+            "ciphertext": "'O'",
+            "score_delta": -0.011189744368916621,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 26,
+            "ciphertext": "'\\x1a'",
+            "score_delta": -0.02824538430933643,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 43,
+            "ciphertext": "'+'",
+            "score_delta": -0.1090853113851935,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 115,
+            "ciphertext": "'s'",
+            "score_delta": -0.12305769111259757,
+            "is_true_period_symbol": false
+          }
+        ],
+        "selected_final_plaintext_ordinal": 59,
+        "selected_final_plaintext": "';'",
+        "selected_raw_assignment_plaintext_ordinal": 59,
+        "selected_raw_assignment_plaintext": "';'",
+        "unconstrained_assignment_objective": 0.2218644522832145,
+        "forced_assignment_objective": 0.21533328469295387,
+        "forced_objective_minus_unconstrained": -0.0065311675902606225,
+        "unconstrained_assignment_mapping": {
+          "4": 102,
+          "16": 109,
+          "26": 69,
+          "40": 66,
+          "43": 98,
+          "57": 45,
+          "70": 119,
+          "79": 106,
+          "83": 107,
+          "91": 120,
+          "97": 104,
+          "100": 59,
+          "115": 113,
+          "122": 78
+        },
+        "forced_assignment_mapping": {
+          "4": 102,
+          "16": 109,
+          "26": 69,
+          "40": 66,
+          "43": 98,
+          "57": 45,
+          "70": 119,
+          "79": 106,
+          "83": 107,
+          "91": 120,
+          "97": 104,
+          "115": 113,
+          "122": 78,
+          "100": 46
+        },
+        "mapping_changes_required_by_force": [
+          {
+            "ciphertext_ordinal": 100,
+            "ciphertext": "'d'",
+            "unconstrained_plaintext_ordinal": 59,
+            "unconstrained_plaintext": "';'",
+            "forced_plaintext_ordinal": 46,
+            "forced_plaintext": "'.'",
+            "is_period_symbol": true
+          }
+        ],
+        "number_of_mapping_changes_required": 1,
+        "final_score_components": {
+          "word": -8.467558180770686,
+          "character": -3.541723488178451,
+          "class_role": -0.5533847245046132,
+          "formatting": -0.5419513880964931,
+          "punctuation_context": -3.4657359027997265,
+          "mb33_boundary": 0.0023332687543074554,
+          "mb33_boundary_weight": 0.08,
+          "mb33_boundary_contribution": 0.00018666150034459642,
+          "mb33_composite": -4.529355812005592
+        },
+        "stored_assignment_score": -4.529355812005592,
+        "stored_assignment_score_delta": 0.21530323900724202
+      },
+      "A_vs_B": {
+        "both_available": true,
+        "A_rank": 3,
+        "B_rank": 3,
+        "A_score": 0.08586161686211824,
+        "B_score": 0.08598409605738855,
+        "A_forced_penalty": -0.006649297943880583,
+        "B_forced_penalty": -0.0065311675902606225
+      }
+    },
+    {
+      "episode_id": "test__008",
+      "available": true,
+      "period_ciphertext_ordinal": 125,
+      "period_ciphertext": "'}'",
+      "period_occurrences": 6,
+      "period_positions": [
+        41,
+        235,
+        340,
+        531,
+        655,
+        758
+      ],
+      "occurrence_contexts": [
+        {
+          "position": 41,
+          "ciphertext_context": "H~~>eH~%}\u0003\u001f)\u0003;)$%",
+          "plaintext_context": "accuracy. An enzy"
+        },
+        {
+          "position": 235,
+          "ciphertext_context": "~%3Nt@);}\u0003h;~H>t;",
+          "plaintext_context": "cytosine. Because"
+        },
+        {
+          "position": 340,
+          "ciphertext_context": ";eKH3@K;}\u0003\u000eeNN.e;",
+          "plaintext_context": "ervative. Proofre"
+        },
+        {
+          "position": 531,
+          "ciphertext_context": "KN\u0000>3@N)}\u0003_N';3^;",
+          "plaintext_context": "volution. Togethe"
+        },
+        {
+          "position": 655,
+          "ciphertext_context": "N.\u0003^N>et}\u0003_^;\u0003t^;",
+          "plaintext_context": "of hours. The she"
+        },
+        {
+          "position": 758,
+          "ciphertext_context": "\u0003Q@N\u0000N'%}n",
+          "plaintext_context": " biology.\n"
+        }
+      ],
+      "arm_A": {
+        "arm": "A",
+        "available": true,
+        "period_ciphertext_ordinal": 125,
+        "period_ciphertext": "'}'",
+        "true_plaintext": "'.'",
+        "true_candidate_score_delta": 0.016982744517743065,
+        "true_candidate_rank": 3,
+        "candidate_count": 109,
+        "top_candidates_for_period_symbol": [
+          {
+            "plaintext_ordinal": 59,
+            "plaintext": "';'",
+            "score_delta": 0.025010986111086986
+          },
+          {
+            "plaintext_ordinal": 45,
+            "plaintext": "'-'",
+            "score_delta": 0.022060593107854132
+          },
+          {
+            "plaintext_ordinal": 0,
+            "plaintext": "'\\x00'",
+            "score_delta": 0.016982744517743065
+          },
+          {
+            "plaintext_ordinal": 1,
+            "plaintext": "'\\x01'",
+            "score_delta": 0.016982744517743065
+          },
+          {
+            "plaintext_ordinal": 2,
+            "plaintext": "'\\x02'",
+            "score_delta": 0.016982744517743065
+          },
+          {
+            "plaintext_ordinal": 3,
+            "plaintext": "'\\x03'",
+            "score_delta": 0.016982744517743065
+          },
+          {
+            "plaintext_ordinal": 4,
+            "plaintext": "'\\x04'",
+            "score_delta": 0.016982744517743065
+          },
+          {
+            "plaintext_ordinal": 5,
+            "plaintext": "'\\x05'",
+            "score_delta": 0.016982744517743065
+          },
+          {
+            "plaintext_ordinal": 6,
+            "plaintext": "'\\x06'",
+            "score_delta": 0.016982744517743065
+          },
+          {
+            "plaintext_ordinal": 7,
+            "plaintext": "'\\x07'",
+            "score_delta": 0.016982744517743065
+          }
+        ],
+        "top_cipher_symbols_for_period_column": [
+          {
+            "ciphertext_ordinal": 98,
+            "ciphertext": "'b'",
+            "score_delta": 0.02719187856759575,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 110,
+            "ciphertext": "'n'",
+            "score_delta": 0.02252346524373028,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 5,
+            "ciphertext": "'\\x05'",
+            "score_delta": 0.021543297084281043,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 68,
+            "ciphertext": "'D'",
+            "score_delta": 0.01989204424380997,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 125,
+            "ciphertext": "'}'",
+            "score_delta": 0.016982744517743065,
+            "is_true_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 14,
+            "ciphertext": "'\\x0e'",
+            "score_delta": -0.0025187047867012424,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 36,
+            "ciphertext": "'$'",
+            "score_delta": -0.010391763166365031,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 31,
+            "ciphertext": "'\\x1f'",
+            "score_delta": -0.017363677673232658,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 95,
+            "ciphertext": "'_'",
+            "score_delta": -0.044445887379229276,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 91,
+            "ciphertext": "'['",
+            "score_delta": -0.10168415257429864,
+            "is_true_period_symbol": false
+          }
+        ],
+        "selected_final_plaintext_ordinal": 59,
+        "selected_final_plaintext": "';'",
+        "selected_raw_assignment_plaintext_ordinal": 59,
+        "selected_raw_assignment_plaintext": "';'",
+        "unconstrained_assignment_objective": 0.2185447445282973,
+        "forced_assignment_objective": 0.21156727628233085,
+        "forced_objective_minus_unconstrained": -0.006977468245966456,
+        "unconstrained_assignment_mapping": {
+          "5": 39,
+          "14": 80,
+          "31": 73,
+          "36": 122,
+          "39": 103,
+          "41": 110,
+          "68": 45,
+          "79": 119,
+          "81": 98,
+          "91": 107,
+          "94": 104,
+          "95": 84,
+          "98": 120,
+          "110": 3,
+          "125": 59
+        },
+        "forced_assignment_mapping": {
+          "5": 59,
+          "14": 80,
+          "31": 73,
+          "36": 122,
+          "39": 103,
+          "41": 110,
+          "68": 45,
+          "79": 119,
+          "81": 98,
+          "91": 107,
+          "94": 104,
+          "95": 84,
+          "98": 120,
+          "110": 39,
+          "125": 46
+        },
+        "mapping_changes_required_by_force": [
+          {
+            "ciphertext_ordinal": 5,
+            "ciphertext": "'\\x05'",
+            "unconstrained_plaintext_ordinal": 39,
+            "unconstrained_plaintext": "\"'\"",
+            "forced_plaintext_ordinal": 59,
+            "forced_plaintext": "';'",
+            "is_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 110,
+            "ciphertext": "'n'",
+            "unconstrained_plaintext_ordinal": 3,
+            "unconstrained_plaintext": "'\\x03'",
+            "forced_plaintext_ordinal": 39,
+            "forced_plaintext": "\"'\"",
+            "is_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 125,
+            "ciphertext": "'}'",
+            "unconstrained_plaintext_ordinal": 59,
+            "unconstrained_plaintext": "';'",
+            "forced_plaintext_ordinal": 46,
+            "forced_plaintext": "'.'",
+            "is_period_symbol": true
+          }
+        ],
+        "number_of_mapping_changes_required": 3,
+        "final_score_components": {
+          "word": -8.468829918300136,
+          "character": -3.581820341602743,
+          "class_role": -0.5796030665682483,
+          "formatting": -0.5570277075320363,
+          "punctuation_context": -3.465735902799727,
+          "mb33_boundary": 0.0002550620537358333,
+          "mb33_boundary_weight": 0.0,
+          "mb33_boundary_contribution": 0.0,
+          "mb33_composite": -4.547152825101636
+        },
+        "stored_assignment_score": -4.547152825101636,
+        "stored_assignment_score_delta": 0.19383353340122156
+      },
+      "arm_B": {
+        "arm": "B",
+        "available": true,
+        "period_ciphertext_ordinal": 125,
+        "period_ciphertext": "'}'",
+        "true_plaintext": "'.'",
+        "true_candidate_score_delta": 0.01800690775408853,
+        "true_candidate_rank": 3,
+        "candidate_count": 109,
+        "top_candidates_for_period_symbol": [
+          {
+            "plaintext_ordinal": 59,
+            "plaintext": "';'",
+            "score_delta": 0.025919505948625243
+          },
+          {
+            "plaintext_ordinal": 45,
+            "plaintext": "'-'",
+            "score_delta": 0.022237683758707938
+          },
+          {
+            "plaintext_ordinal": 10,
+            "plaintext": "'\\n'",
+            "score_delta": 0.01800690775408853
+          },
+          {
+            "plaintext_ordinal": 33,
+            "plaintext": "'!'",
+            "score_delta": 0.01800690775408853
+          },
+          {
+            "plaintext_ordinal": 34,
+            "plaintext": "'\"'",
+            "score_delta": 0.01800690775408853
+          },
+          {
+            "plaintext_ordinal": 35,
+            "plaintext": "'#'",
+            "score_delta": 0.01800690775408853
+          },
+          {
+            "plaintext_ordinal": 36,
+            "plaintext": "'$'",
+            "score_delta": 0.01800690775408853
+          },
+          {
+            "plaintext_ordinal": 37,
+            "plaintext": "'%'",
+            "score_delta": 0.01800690775408853
+          },
+          {
+            "plaintext_ordinal": 38,
+            "plaintext": "'&'",
+            "score_delta": 0.01800690775408853
+          },
+          {
+            "plaintext_ordinal": 40,
+            "plaintext": "'('",
+            "score_delta": 0.01800690775408853
+          }
+        ],
+        "top_cipher_symbols_for_period_column": [
+          {
+            "ciphertext_ordinal": 98,
+            "ciphertext": "'b'",
+            "score_delta": 0.027110213932771465,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 110,
+            "ciphertext": "'n'",
+            "score_delta": 0.02243568421905273,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 5,
+            "ciphertext": "'\\x05'",
+            "score_delta": 0.021557940537172193,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 68,
+            "ciphertext": "'D'",
+            "score_delta": 0.01995337111814255,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 125,
+            "ciphertext": "'}'",
+            "score_delta": 0.01800690775408853,
+            "is_true_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 14,
+            "ciphertext": "'\\x0e'",
+            "score_delta": -0.002429515538239002,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 36,
+            "ciphertext": "'$'",
+            "score_delta": -0.010207782543367294,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 31,
+            "ciphertext": "'\\x1f'",
+            "score_delta": -0.017274488424770418,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 95,
+            "ciphertext": "'_'",
+            "score_delta": -0.044267508882305684,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 91,
+            "ciphertext": "'['",
+            "score_delta": -0.10141098270283866,
+            "is_true_period_symbol": false
+          }
+        ],
+        "selected_final_plaintext_ordinal": 59,
+        "selected_final_plaintext": "';'",
+        "selected_raw_assignment_plaintext_ordinal": 59,
+        "selected_raw_assignment_plaintext": "';'",
+        "unconstrained_assignment_objective": 0.2192366210211123,
+        "forced_assignment_objective": 0.21243541460048831,
+        "forced_objective_minus_unconstrained": -0.006801206420623984,
+        "unconstrained_assignment_mapping": {
+          "5": 39,
+          "14": 80,
+          "31": 73,
+          "36": 122,
+          "39": 103,
+          "41": 110,
+          "68": 45,
+          "79": 119,
+          "81": 98,
+          "91": 107,
+          "94": 104,
+          "95": 84,
+          "98": 120,
+          "110": 10,
+          "125": 59
+        },
+        "forced_assignment_mapping": {
+          "5": 59,
+          "14": 80,
+          "31": 73,
+          "36": 122,
+          "39": 103,
+          "41": 110,
+          "68": 45,
+          "79": 119,
+          "81": 98,
+          "91": 107,
+          "94": 104,
+          "95": 84,
+          "98": 120,
+          "110": 10,
+          "125": 46
+        },
+        "mapping_changes_required_by_force": [
+          {
+            "ciphertext_ordinal": 5,
+            "ciphertext": "'\\x05'",
+            "unconstrained_plaintext_ordinal": 39,
+            "unconstrained_plaintext": "\"'\"",
+            "forced_plaintext_ordinal": 59,
+            "forced_plaintext": "';'",
+            "is_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 125,
+            "ciphertext": "'}'",
+            "unconstrained_plaintext_ordinal": 59,
+            "unconstrained_plaintext": "';'",
+            "forced_plaintext_ordinal": 46,
+            "forced_plaintext": "'.'",
+            "is_period_symbol": true
+          }
+        ],
+        "number_of_mapping_changes_required": 2,
+        "final_score_components": {
+          "word": -8.468829918300136,
+          "character": -3.581820341602743,
+          "class_role": -0.5796030665682483,
+          "formatting": -0.5570277075320363,
+          "punctuation_context": -3.465735902799727,
+          "mb33_boundary": 0.0013699276595084695,
+          "mb33_boundary_weight": 0.08,
+          "mb33_boundary_contribution": 0.00010959421276067756,
+          "mb33_composite": -4.5470432308888755
+        },
+        "stored_assignment_score": -4.5470432308888755,
+        "stored_assignment_score_delta": 0.1947302425413051
+      },
+      "A_vs_B": {
+        "both_available": true,
+        "A_rank": 3,
+        "B_rank": 3,
+        "A_score": 0.016982744517743065,
+        "B_score": 0.01800690775408853,
+        "A_forced_penalty": -0.006977468245966456,
+        "B_forced_penalty": -0.006801206420623984
+      }
+    },
+    {
+      "episode_id": "test__009",
+      "available": true,
+      "period_ciphertext_ordinal": 99,
+      "period_ciphertext": "'c'",
+      "period_occurrences": 6,
+      "period_positions": [
+        74,
+        193,
+        269,
+        367,
+        494,
+        740
+      ],
+      "occurrence_contexts": [
+        {
+          "position": 74,
+          "ciphertext_context": "X) 4VpX)c HV xV\\4",
+          "plaintext_context": "ry entry. An inde"
+        },
+        {
+          "position": 193,
+          "ciphertext_context": " X4#\u001fX\\Uc _\u001f\u001f5xVr",
+          "plaintext_context": " records. Looking"
+        },
+        {
+          "position": 269,
+          "ciphertext_context": "!x\u0014\u0014x\u001fVUc la4 \nXx",
+          "plaintext_context": "millions. The pri"
+        },
+        {
+          "position": 367,
+          "ciphertext_context": "a4 xV\\4\u007fc y5x\u0014\u00144\\",
+          "plaintext_context": "he index. Skilled"
+        },
+        {
+          "position": 494,
+          "ciphertext_context": "4X)paxVrc ,(p(\u0005(U",
+          "plaintext_context": "erything. Databas"
+        },
+        {
+          "position": 740,
+          "ciphertext_context": "r\u00144 \u0014xV4cE",
+          "plaintext_context": "gle line.\n"
+        }
+      ],
+      "arm_A": {
+        "arm": "A",
+        "available": true,
+        "period_ciphertext_ordinal": 99,
+        "period_ciphertext": "'c'",
+        "true_plaintext": "'.'",
+        "true_candidate_score_delta": -0.017576144854666076,
+        "true_candidate_rank": 4,
+        "candidate_count": 111,
+        "top_candidates_for_period_symbol": [
+          {
+            "plaintext_ordinal": 44,
+            "plaintext": "','",
+            "score_delta": 0.0
+          },
+          {
+            "plaintext_ordinal": 59,
+            "plaintext": "';'",
+            "score_delta": -0.009774474027620883
+          },
+          {
+            "plaintext_ordinal": 45,
+            "plaintext": "'-'",
+            "score_delta": -0.013287439084436414
+          },
+          {
+            "plaintext_ordinal": 0,
+            "plaintext": "'\\x00'",
+            "score_delta": -0.017576144854666076
+          },
+          {
+            "plaintext_ordinal": 1,
+            "plaintext": "'\\x01'",
+            "score_delta": -0.017576144854666076
+          },
+          {
+            "plaintext_ordinal": 2,
+            "plaintext": "'\\x02'",
+            "score_delta": -0.017576144854666076
+          },
+          {
+            "plaintext_ordinal": 3,
+            "plaintext": "'\\x03'",
+            "score_delta": -0.017576144854666076
+          },
+          {
+            "plaintext_ordinal": 4,
+            "plaintext": "'\\x04'",
+            "score_delta": -0.017576144854666076
+          },
+          {
+            "plaintext_ordinal": 5,
+            "plaintext": "'\\x05'",
+            "score_delta": -0.017576144854666076
+          },
+          {
+            "plaintext_ordinal": 6,
+            "plaintext": "'\\x06'",
+            "score_delta": -0.017576144854666076
+          }
+        ],
+        "top_cipher_symbols_for_period_column": [
+          {
+            "ciphertext_ordinal": 127,
+            "ciphertext": "'\\x7f'",
+            "score_delta": 0.05188416545680141,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 121,
+            "ciphertext": "'y'",
+            "score_delta": 0.026717781488267534,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 44,
+            "ciphertext": "','",
+            "score_delta": -0.003150697944557912,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 91,
+            "ciphertext": "'['",
+            "score_delta": -0.005922886316685805,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 95,
+            "ciphertext": "'_'",
+            "score_delta": -0.00634962984780163,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 108,
+            "ciphertext": "'l'",
+            "score_delta": -0.011527677378666112,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 69,
+            "ciphertext": "'E'",
+            "score_delta": -0.013311116878621299,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 99,
+            "ciphertext": "'c'",
+            "score_delta": -0.017576144854666076,
+            "is_true_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 48,
+            "ciphertext": "'0'",
+            "score_delta": -0.046284717269085895,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 53,
+            "ciphertext": "'5'",
+            "score_delta": -0.08882494665501284,
+            "is_true_period_symbol": false
+          }
+        ],
+        "selected_final_plaintext_ordinal": 59,
+        "selected_final_plaintext": "';'",
+        "selected_raw_assignment_plaintext_ordinal": 59,
+        "selected_raw_assignment_plaintext": "';'",
+        "unconstrained_assignment_objective": 0.27625706277598105,
+        "forced_assignment_objective": 0.26845539194893586,
+        "forced_objective_minus_unconstrained": -0.007801670827045193,
+        "unconstrained_assignment_mapping": {
+          "10": 112,
+          "26": 117,
+          "35": 99,
+          "36": 118,
+          "41": 121,
+          "44": 68,
+          "48": 113,
+          "53": 107,
+          "69": 73,
+          "91": 44,
+          "95": 76,
+          "99": 59,
+          "108": 84,
+          "114": 103,
+          "121": 45,
+          "127": 120
+        },
+        "forced_assignment_mapping": {
+          "10": 112,
+          "26": 117,
+          "35": 99,
+          "36": 118,
+          "41": 121,
+          "44": 68,
+          "48": 113,
+          "53": 107,
+          "69": 73,
+          "91": 44,
+          "95": 76,
+          "108": 84,
+          "114": 103,
+          "121": 45,
+          "127": 120,
+          "99": 46
+        },
+        "mapping_changes_required_by_force": [
+          {
+            "ciphertext_ordinal": 99,
+            "ciphertext": "'c'",
+            "unconstrained_plaintext_ordinal": 59,
+            "unconstrained_plaintext": "';'",
+            "forced_plaintext_ordinal": 46,
+            "forced_plaintext": "'.'",
+            "is_period_symbol": true
+          }
+        ],
+        "number_of_mapping_changes_required": 1,
+        "final_score_components": {
+          "word": -8.001192956335862,
+          "character": -3.514639144671474,
+          "class_role": -0.5630029136157763,
+          "formatting": -0.5473750841501953,
+          "punctuation_context": -3.4657359027997265,
+          "mb33_boundary": 0.00033974904654314084,
+          "mb33_boundary_weight": 0.0,
+          "mb33_boundary_contribution": 0.0,
+          "mb33_composite": -4.356232546251751
+        },
+        "stored_assignment_score": -4.356232546251751,
+        "stored_assignment_score_delta": 0.27544024423964064
+      },
+      "arm_B": {
+        "arm": "B",
+        "available": true,
+        "period_ciphertext_ordinal": 99,
+        "period_ciphertext": "'c'",
+        "true_plaintext": "'.'",
+        "true_candidate_score_delta": -0.017199162907338916,
+        "true_candidate_rank": 4,
+        "candidate_count": 111,
+        "top_candidates_for_period_symbol": [
+          {
+            "plaintext_ordinal": 44,
+            "plaintext": "','",
+            "score_delta": 0.0
+          },
+          {
+            "plaintext_ordinal": 59,
+            "plaintext": "';'",
+            "score_delta": -0.009515940844570636
+          },
+          {
+            "plaintext_ordinal": 45,
+            "plaintext": "'-'",
+            "score_delta": -0.013778078653245984
+          },
+          {
+            "plaintext_ordinal": 10,
+            "plaintext": "'\\n'",
+            "score_delta": -0.017199162907338916
+          },
+          {
+            "plaintext_ordinal": 33,
+            "plaintext": "'!'",
+            "score_delta": -0.017199162907338916
+          },
+          {
+            "plaintext_ordinal": 34,
+            "plaintext": "'\"'",
+            "score_delta": -0.017199162907338916
+          },
+          {
+            "plaintext_ordinal": 35,
+            "plaintext": "'#'",
+            "score_delta": -0.017199162907338916
+          },
+          {
+            "plaintext_ordinal": 36,
+            "plaintext": "'$'",
+            "score_delta": -0.017199162907338916
+          },
+          {
+            "plaintext_ordinal": 37,
+            "plaintext": "'%'",
+            "score_delta": -0.017199162907338916
+          },
+          {
+            "plaintext_ordinal": 38,
+            "plaintext": "'&'",
+            "score_delta": -0.017199162907338916
+          }
+        ],
+        "top_cipher_symbols_for_period_column": [
+          {
+            "ciphertext_ordinal": 127,
+            "ciphertext": "'\\x7f'",
+            "score_delta": 0.051908330382160806,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 121,
+            "ciphertext": "'y'",
+            "score_delta": 0.026809134357312026,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 44,
+            "ciphertext": "','",
+            "score_delta": -0.00305934507551342,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 91,
+            "ciphertext": "'['",
+            "score_delta": -0.004664076516758264,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 95,
+            "ciphertext": "'_'",
+            "score_delta": -0.006258276978757138,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 108,
+            "ciphertext": "'l'",
+            "score_delta": -0.01143632450962162,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 69,
+            "ciphertext": "'E'",
+            "score_delta": -0.013191225728798273,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 99,
+            "ciphertext": "'c'",
+            "score_delta": -0.017199162907338916,
+            "is_true_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 48,
+            "ciphertext": "'0'",
+            "score_delta": -0.0461020115309978,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 53,
+            "ciphertext": "'5'",
+            "score_delta": -0.08853015133627107,
+            "is_true_period_symbol": false
+          }
+        ],
+        "selected_final_plaintext_ordinal": 59,
+        "selected_final_plaintext": "';'",
+        "selected_raw_assignment_plaintext_ordinal": 59,
+        "selected_raw_assignment_plaintext": "';'",
+        "unconstrained_assignment_objective": 0.27769223432477563,
+        "forced_assignment_objective": 0.27000901226200735,
+        "forced_objective_minus_unconstrained": -0.00768322206276828,
+        "unconstrained_assignment_mapping": {
+          "10": 112,
+          "26": 117,
+          "35": 99,
+          "36": 118,
+          "41": 121,
+          "44": 68,
+          "48": 113,
+          "53": 107,
+          "69": 73,
+          "91": 44,
+          "95": 76,
+          "99": 59,
+          "108": 84,
+          "114": 103,
+          "121": 45,
+          "127": 120
+        },
+        "forced_assignment_mapping": {
+          "10": 112,
+          "26": 117,
+          "35": 99,
+          "36": 118,
+          "41": 121,
+          "44": 68,
+          "48": 113,
+          "53": 107,
+          "69": 73,
+          "91": 44,
+          "95": 76,
+          "108": 84,
+          "114": 103,
+          "121": 45,
+          "127": 120,
+          "99": 46
+        },
+        "mapping_changes_required_by_force": [
+          {
+            "ciphertext_ordinal": 99,
+            "ciphertext": "'c'",
+            "unconstrained_plaintext_ordinal": 59,
+            "unconstrained_plaintext": "';'",
+            "forced_plaintext_ordinal": 46,
+            "forced_plaintext": "'.'",
+            "is_period_symbol": true
+          }
+        ],
+        "number_of_mapping_changes_required": 1,
+        "final_score_components": {
+          "word": -8.001192956335862,
+          "character": -3.514639144671474,
+          "class_role": -0.5630029136157763,
+          "formatting": -0.5473750841501953,
+          "punctuation_context": -3.4657359027997265,
+          "mb33_boundary": 0.00033974904654314084,
+          "mb33_boundary_weight": 0.08,
+          "mb33_boundary_contribution": 2.7179923723451267e-05,
+          "mb33_composite": -4.356205366328028
+        },
+        "stored_assignment_score": -4.356205366328028,
+        "stored_assignment_score_delta": 0.2768754157884361
+      },
+      "A_vs_B": {
+        "both_available": true,
+        "A_rank": 4,
+        "B_rank": 4,
+        "A_score": -0.017576144854666076,
+        "B_score": -0.017199162907338916,
+        "A_forced_penalty": -0.007801670827045193,
+        "B_forced_penalty": -0.00768322206276828
+      }
+    },
+    {
+      "episode_id": "test__010",
+      "available": true,
+      "period_ciphertext_ordinal": 25,
+      "period_ciphertext": "'\\x19'",
+      "period_occurrences": 6,
+      "period_positions": [
+        117,
+        227,
+        383,
+        565,
+        691,
+        805
+      ],
+      "occurrence_contexts": [
+        {
+          "position": 117,
+          "ciphertext_context": "\u0004\"\u00037\u000eu\u001a\r\u0019\"B-u\u001a\"\u001ey",
+          "plaintext_context": "n others. Over ma"
+        },
+        {
+          "position": 227,
+          "ciphertext_context": "u\r\r=O\u0010\u0010\u0001\u0019\"{uVVu\u001au",
+          "plaintext_context": "essfully. Peppere"
+        },
+        {
+          "position": 383,
+          "ciphertext_context": "u\r\"yFyY\u0004\u0019\"\u0007u\u0010u(7Y",
+          "plaintext_context": "es again. Selecti"
+        },
+        {
+          "position": 565,
+          "ciphertext_context": "u(7\"\u0003\u0004u\r\u0019\"\u0012y\u001awY\u0004\"",
+          "plaintext_context": "ect ones. Darwin "
+        },
+        {
+          "position": 691,
+          "ciphertext_context": "\"=\u0003\r\rY\u0010\r\u0019\"o\u0003\u0017u\u001a\u0004\"",
+          "plaintext_context": " fossils. Modern "
+        },
+        {
+          "position": 805,
+          "ciphertext_context": "y\u001aYy7Y\u0003\u0004\u0019\f",
+          "plaintext_context": "ariation.\n"
+        }
+      ],
+      "arm_A": {
+        "arm": "A",
+        "available": true,
+        "period_ciphertext_ordinal": 25,
+        "period_ciphertext": "'\\x19'",
+        "true_plaintext": "'.'",
+        "true_candidate_score_delta": 0.020532229040107985,
+        "true_candidate_rank": 3,
+        "candidate_count": 111,
+        "top_candidates_for_period_symbol": [
+          {
+            "plaintext_ordinal": 59,
+            "plaintext": "';'",
+            "score_delta": 0.02795605160942838
+          },
+          {
+            "plaintext_ordinal": 45,
+            "plaintext": "'-'",
+            "score_delta": 0.025449862966778092
+          },
+          {
+            "plaintext_ordinal": 0,
+            "plaintext": "'\\x00'",
+            "score_delta": 0.020532229040107985
+          },
+          {
+            "plaintext_ordinal": 1,
+            "plaintext": "'\\x01'",
+            "score_delta": 0.020532229040107985
+          },
+          {
+            "plaintext_ordinal": 2,
+            "plaintext": "'\\x02'",
+            "score_delta": 0.020532229040107985
+          },
+          {
+            "plaintext_ordinal": 3,
+            "plaintext": "'\\x03'",
+            "score_delta": 0.020532229040107985
+          },
+          {
+            "plaintext_ordinal": 4,
+            "plaintext": "'\\x04'",
+            "score_delta": 0.020532229040107985
+          },
+          {
+            "plaintext_ordinal": 5,
+            "plaintext": "'\\x05'",
+            "score_delta": 0.020532229040107985
+          },
+          {
+            "plaintext_ordinal": 6,
+            "plaintext": "'\\x06'",
+            "score_delta": 0.020532229040107985
+          },
+          {
+            "plaintext_ordinal": 7,
+            "plaintext": "'\\x07'",
+            "score_delta": 0.020532229040107985
+          }
+        ],
+        "top_cipher_symbols_for_period_column": [
+          {
+            "ciphertext_ordinal": 12,
+            "ciphertext": "'\\x0c'",
+            "score_delta": 0.022320902504165296,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 38,
+            "ciphertext": "'&'",
+            "score_delta": 0.021892775854406743,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 25,
+            "ciphertext": "'\\x19'",
+            "score_delta": 0.020532229040107985,
+            "is_true_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 64,
+            "ciphertext": "'@'",
+            "score_delta": 0.004858170169884879,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 66,
+            "ciphertext": "'B'",
+            "score_delta": 0.0033777986676417626,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 7,
+            "ciphertext": "'\\x07'",
+            "score_delta": 0.0010322420986668135,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 18,
+            "ciphertext": "'\\x12'",
+            "score_delta": -0.0007956893841063462,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 123,
+            "ciphertext": "'{'",
+            "score_delta": -0.015263597069694157,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 111,
+            "ciphertext": "'o'",
+            "score_delta": -0.032534551965280656,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 80,
+            "ciphertext": "'P'",
+            "score_delta": -0.033487221766756115,
+            "is_true_period_symbol": false
+          }
+        ],
+        "selected_final_plaintext_ordinal": 59,
+        "selected_final_plaintext": "';'",
+        "selected_raw_assignment_plaintext_ordinal": 59,
+        "selected_raw_assignment_plaintext": "';'",
+        "unconstrained_assignment_objective": 0.12617324411898334,
+        "forced_assignment_objective": 0.12029077981441194,
+        "forced_objective_minus_unconstrained": -0.0058824643045714,
+        "unconstrained_assignment_mapping": {
+          "7": 4,
+          "12": 3,
+          "14": 104,
+          "18": 68,
+          "23": 100,
+          "25": 59,
+          "30": 109,
+          "38": 39,
+          "45": 118,
+          "61": 102,
+          "62": 120,
+          "64": 45,
+          "66": 79,
+          "70": 103,
+          "77": 98,
+          "80": 69,
+          "111": 77,
+          "119": 119,
+          "122": 107,
+          "123": 80
+        },
+        "forced_assignment_mapping": {
+          "7": 39,
+          "12": 3,
+          "14": 104,
+          "18": 68,
+          "23": 100,
+          "30": 109,
+          "38": 59,
+          "45": 118,
+          "61": 102,
+          "62": 120,
+          "64": 45,
+          "66": 79,
+          "70": 103,
+          "77": 98,
+          "80": 69,
+          "111": 77,
+          "119": 119,
+          "122": 107,
+          "123": 80,
+          "25": 46
+        },
+        "mapping_changes_required_by_force": [
+          {
+            "ciphertext_ordinal": 7,
+            "ciphertext": "'\\x07'",
+            "unconstrained_plaintext_ordinal": 4,
+            "unconstrained_plaintext": "'\\x04'",
+            "forced_plaintext_ordinal": 39,
+            "forced_plaintext": "\"'\"",
+            "is_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 25,
+            "ciphertext": "'\\x19'",
+            "unconstrained_plaintext_ordinal": 59,
+            "unconstrained_plaintext": "';'",
+            "forced_plaintext_ordinal": 46,
+            "forced_plaintext": "'.'",
+            "is_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 38,
+            "ciphertext": "'&'",
+            "unconstrained_plaintext_ordinal": 39,
+            "unconstrained_plaintext": "\"'\"",
+            "forced_plaintext_ordinal": 59,
+            "forced_plaintext": "';'",
+            "is_period_symbol": false
+          }
+        ],
+        "number_of_mapping_changes_required": 3,
+        "final_score_components": {
+          "word": -8.991594788141747,
+          "character": -3.685206780840313,
+          "class_role": -0.5771926555915718,
+          "formatting": -0.557754579471465,
+          "punctuation_context": -3.465735902799727,
+          "mb33_boundary": 0.0007573551031318294,
+          "mb33_boundary_weight": 0.0,
+          "mb33_boundary_contribution": 0.0,
+          "mb33_composite": -4.76392065701049
+        },
+        "stored_assignment_score": -4.76392065701049,
+        "stored_assignment_score_delta": 0.099640642962183
+      },
+      "arm_B": {
+        "arm": "B",
+        "available": true,
+        "period_ciphertext_ordinal": 25,
+        "period_ciphertext": "'\\x19'",
+        "true_plaintext": "'.'",
+        "true_candidate_score_delta": 0.021496744603456186,
+        "true_candidate_rank": 3,
+        "candidate_count": 111,
+        "top_candidates_for_period_symbol": [
+          {
+            "plaintext_ordinal": 59,
+            "plaintext": "';'",
+            "score_delta": 0.028811658891371827
+          },
+          {
+            "plaintext_ordinal": 45,
+            "plaintext": "'-'",
+            "score_delta": 0.02561663978790385
+          },
+          {
+            "plaintext_ordinal": 10,
+            "plaintext": "'\\n'",
+            "score_delta": 0.021496744603456186
+          },
+          {
+            "plaintext_ordinal": 33,
+            "plaintext": "'!'",
+            "score_delta": 0.021496744603456186
+          },
+          {
+            "plaintext_ordinal": 34,
+            "plaintext": "'\"'",
+            "score_delta": 0.021496744603456186
+          },
+          {
+            "plaintext_ordinal": 35,
+            "plaintext": "'#'",
+            "score_delta": 0.021496744603456186
+          },
+          {
+            "plaintext_ordinal": 36,
+            "plaintext": "'$'",
+            "score_delta": 0.021496744603456186
+          },
+          {
+            "plaintext_ordinal": 37,
+            "plaintext": "'%'",
+            "score_delta": 0.021496744603456186
+          },
+          {
+            "plaintext_ordinal": 38,
+            "plaintext": "'&'",
+            "score_delta": 0.021496744603456186
+          },
+          {
+            "plaintext_ordinal": 40,
+            "plaintext": "'('",
+            "score_delta": 0.021496744603456186
+          }
+        ],
+        "top_cipher_symbols_for_period_column": [
+          {
+            "ciphertext_ordinal": 12,
+            "ciphertext": "'\\x0c'",
+            "score_delta": 0.022238233881171965,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 38,
+            "ciphertext": "'&'",
+            "score_delta": 0.021906566466793898,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 25,
+            "ciphertext": "'\\x19'",
+            "score_delta": 0.021496744603456186,
+            "is_true_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 64,
+            "ciphertext": "'@'",
+            "score_delta": 0.004915925342737992,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 66,
+            "ciphertext": "'B'",
+            "score_delta": 0.003461793498906296,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 7,
+            "ciphertext": "'\\x07'",
+            "score_delta": 0.0011162369299313468,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 18,
+            "ciphertext": "'\\x12'",
+            "score_delta": -0.0007116945528418128,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 123,
+            "ciphertext": "'{'",
+            "score_delta": -0.015179602238429624,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 111,
+            "ciphertext": "'o'",
+            "score_delta": -0.03245055713401612,
+            "is_true_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 80,
+            "ciphertext": "'P'",
+            "score_delta": -0.03340322693549158,
+            "is_true_period_symbol": false
+          }
+        ],
+        "selected_final_plaintext_ordinal": 59,
+        "selected_final_plaintext": "';'",
+        "selected_raw_assignment_plaintext_ordinal": 59,
+        "selected_raw_assignment_plaintext": "';'",
+        "unconstrained_assignment_objective": 0.12690882028176897,
+        "forced_assignment_objective": 0.12113526425860233,
+        "forced_objective_minus_unconstrained": -0.005773556023166648,
+        "unconstrained_assignment_mapping": {
+          "7": 33,
+          "12": 10,
+          "14": 104,
+          "18": 68,
+          "23": 100,
+          "25": 59,
+          "30": 109,
+          "38": 39,
+          "45": 118,
+          "61": 102,
+          "62": 120,
+          "64": 45,
+          "66": 79,
+          "70": 103,
+          "77": 98,
+          "80": 69,
+          "111": 77,
+          "119": 119,
+          "122": 107,
+          "123": 80
+        },
+        "forced_assignment_mapping": {
+          "7": 39,
+          "12": 10,
+          "14": 104,
+          "18": 68,
+          "23": 100,
+          "30": 109,
+          "38": 59,
+          "45": 118,
+          "61": 102,
+          "62": 120,
+          "64": 45,
+          "66": 79,
+          "70": 103,
+          "77": 98,
+          "80": 69,
+          "111": 77,
+          "119": 119,
+          "122": 107,
+          "123": 80,
+          "25": 46
+        },
+        "mapping_changes_required_by_force": [
+          {
+            "ciphertext_ordinal": 7,
+            "ciphertext": "'\\x07'",
+            "unconstrained_plaintext_ordinal": 33,
+            "unconstrained_plaintext": "'!'",
+            "forced_plaintext_ordinal": 39,
+            "forced_plaintext": "\"'\"",
+            "is_period_symbol": false
+          },
+          {
+            "ciphertext_ordinal": 25,
+            "ciphertext": "'\\x19'",
+            "unconstrained_plaintext_ordinal": 59,
+            "unconstrained_plaintext": "';'",
+            "forced_plaintext_ordinal": 46,
+            "forced_plaintext": "'.'",
+            "is_period_symbol": true
+          },
+          {
+            "ciphertext_ordinal": 38,
+            "ciphertext": "'&'",
+            "unconstrained_plaintext_ordinal": 39,
+            "unconstrained_plaintext": "\"'\"",
+            "forced_plaintext_ordinal": 59,
+            "forced_plaintext": "';'",
+            "is_period_symbol": false
+          }
+        ],
+        "number_of_mapping_changes_required": 3,
+        "final_score_components": {
+          "word": -8.991594788141747,
+          "character": -3.685206780840313,
+          "class_role": -0.5771926555915718,
+          "formatting": -0.557754579471465,
+          "punctuation_context": -3.465735902799727,
+          "mb33_boundary": 0.0028572258847605857,
+          "mb33_boundary_weight": 0.08,
+          "mb33_boundary_contribution": 0.00022857807078084685,
+          "mb33_composite": -4.76369207893971
+        },
+        "stored_assignment_score": -4.76369207893971,
+        "stored_assignment_score_delta": 0.1005691222376397
+      },
+      "A_vs_B": {
+        "both_available": true,
+        "A_rank": 3,
+        "B_rank": 3,
+        "A_score": 0.020532229040107985,
+        "B_score": 0.021496744603456186,
+        "A_forced_penalty": -0.0058824643045714,
+        "B_forced_penalty": -0.005773556023166648
+      }
+    }
+  ],
+  "runtime_seconds": 0.424645667
+}
