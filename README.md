@@ -159,6 +159,47 @@ The most ambitious objective is Level 6: discovering and recovering transformati
 
 ---
 
+## 🏆 Final Research Achievement
+
+<div align="center">
+
+# 98.591%
+
+### CHARACTER ACCURACY — ZERO TARGET-SUPPORT
+
+**Final evaluated pipeline: MB-4.2.1**
+
+| Evaluation metric | Result |
+|:---|---:|
+| Target-specific support | **0%** |
+| Character accuracy | **98.591%** |
+| Mapping accuracy | **79.888%** |
+| Exact plaintext recovery | 0/10 |
+| Exact key recovery | 0/10 |
+| Validation episodes | 10 |
+
+</div>
+
+The final MB-4.2.1 consensus evaluation achieved 98.591% character
+accuracy without using any target-specific support examples.
+
+The underlying selected MB-4.2 model achieved 98.410%. The subsequent
+MB-4.2.1 candidate-consensus forensic evaluation increased the measured
+character accuracy to 98.591%.
+
+**Zero support means zero target-specific support examples.** It does
+not mean the system had no prior training, learned language information,
+or previously acquired knowledge.
+
+The evaluation protocol kept target query labels closed during
+prediction and opened them only after frozen predictions were produced.
+
+The experiment achieved very high character-level accuracy, but did
+not achieve exact plaintext or key recovery in the 10 validation
+episodes. This distinction is essential when interpreting the result.
+
+---
+
 ## Experimental results and accuracy
 
 FlyCipher has progressed through multiple generations of experiments.
