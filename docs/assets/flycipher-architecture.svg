@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101a31"/><stop offset="1" stop-color="#172b42"/></linearGradient>
+ <linearGradient id="blue" x2="1" y2="1"><stop stop-color="#245b91"/><stop offset="1" stop-color="#183d69"/></linearGradient>
+ <linearGradient id="green" x2="1" y2="1"><stop stop-color="#246b61"/><stop offset="1" stop-color="#17473f"/></linearGradient>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6Z" fill="#8db9df"/></marker>
+ <style>
+ .h{font: bold 27px Arial;fill:#f2f6ff}.sub{font:16px Arial;fill:#b8c9df}
+ .t{font:bold 19px Arial;fill:#fff}.s{font:14px Arial;fill:#d4e0ef}
+ .line{stroke:#8db9df;stroke-width:2.5;fill:none;marker-end:url(#arrow)}
+ </style>
+</defs>
+<rect width="1200" height="720" rx="22" fill="url(#bg)"/>
+<text x="600" y="52" text-anchor="middle" class="h">FLYCIPHER — RESEARCH ARCHITECTURE</text>
+<text x="600" y="81" text-anchor="middle" class="sub">FlyWire-inspired neural computation for classical cryptanalysis</text>
+
+<rect x="55" y="145" width="235" height="155" rx="15" fill="url(#blue)" stroke="#5d9bd0"/>
+<text x="172" y="181" text-anchor="middle" class="t">INPUT LAYER</text>
+<text x="172" y="215" text-anchor="middle" class="s">Ciphertext</text>
+<text x="172" y="240" text-anchor="middle" class="s">Symbol sequences</text>
+<text x="172" y="265" text-anchor="middle" class="s">Cipher hypotheses</text>
+
+<rect x="350" y="120" width="500" height="205" rx="18" fill="#182e47" stroke="#5d9bd0" stroke-width="2"/>
+<text x="600" y="155" text-anchor="middle" class="t">MUSHROOM BODY-INSPIRED COMPUTATION</text>
+<rect x="380" y="180" width="190" height="105" rx="12" fill="url(#blue)" stroke="#75a9d2"/>
+<text x="475" y="215" text-anchor="middle" class="t">Kenyon Cells</text>
+<text x="475" y="244" text-anchor="middle" class="s">KC representations</text>
+<text x="475" y="265" text-anchor="middle" class="s">Sparse activity</text>
+<rect x="630" y="180" width="190" height="105" rx="12" fill="url(#green)" stroke="#66bba5"/>
+<text x="725" y="215" text-anchor="middle" class="t">MBON</text>
+<text x="725" y="244" text-anchor="middle" class="s">Output integration</text>
+<text x="725" y="265" text-anchor="middle" class="s">Candidate evaluation</text>
+<path d="M570 232 H625" class="line"/>
+
+<rect x="350" y="385" width="500" height="145" rx="18" fill="#182e47" stroke="#c38c55" stroke-width="2"/>
+<text x="600" y="420" text-anchor="middle" class="t">MODULATION &amp; LEARNING</text>
+<rect x="385" y="442" width="185" height="65" rx="10" fill="#684b32" stroke="#d3a16d"/>
+<text x="477" y="469" text-anchor="middle" class="t">DAN</text>
+<text x="477" y="490" text-anchor="middle" class="s">Learning modulation</text>
+<rect x="630" y="442" width="185" height="65" rx="10" fill="#684b32" stroke="#d3a16d"/>
+<text x="722" y="469" text-anchor="middle" class="t">MBIN</text>
+<text x="722" y="490" text-anchor="middle" class="s">Input modulation</text>
+
+<rect x="910" y="145" width="235" height="155" rx="15" fill="url(#green)" stroke="#66bba5"/>
+<text x="1027" y="181" text-anchor="middle" class="t">OUTPUT</text>
+<text x="1027" y="215" text-anchor="middle" class="s">Candidate plaintext</text>
+<text x="1027" y="240" text-anchor="middle" class="s">Character predictions</text>
+<text x="1027" y="265" text-anchor="middle" class="s">Confidence scores</text>
+
+<rect x="910" y="385" width="235" height="145" rx="15" fill="#26344c" stroke="#879bb7"/>
+<text x="1027" y="421" text-anchor="middle" class="t">EVALUATION</text>
+<text x="1027" y="455" text-anchor="middle" class="s">Held-out queries</text>
+<text x="1027" y="480" text-anchor="middle" class="s">Accuracy and recovery</text>
+<text x="1027" y="505" text-anchor="middle" class="s">Ablation experiments</text>
+
+<path d="M290 220 H345" class="line"/>
+<path d="M850 220 H905" class="line"/>
+<path d="M600 325 V380" class="line"/>
+<path d="M850 455 H905" class="line"/>
+<path d="M1027 300 V380" class="line"/>
+
+<rect x="55" y="385" width="235" height="145" rx="15" fill="#26344c" stroke="#879bb7"/>
+<text x="172" y="421" text-anchor="middle" class="t">FLYWIRE DATA</text>
+<text x="172" y="455" text-anchor="middle" class="s">Connectome records</text>
+<text x="172" y="480" text-anchor="middle" class="s">Neuron annotations</text>
+<text x="172" y="505" text-anchor="middle" class="s">Connectivity structure</text>
+<path d="M290 455 H330 V285 H375" class="line"/>
+
+<text x="600" y="620" text-anchor="middle" class="sub">Conceptual research architecture — not a complete biological simulation</text>
+<text x="600" y="650" text-anchor="middle" class="sub">KC = Kenyon Cells · MBON = Mushroom Body Output Neurons · DAN = Dopaminergic Neurons · MBIN = Mushroom Body Input Neurons</text>
+</svg>
