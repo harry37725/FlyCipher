@@ -159,50 +159,159 @@ The most ambitious objective is Level 6: discovering and recovering transformati
 
 ---
 
-## Experimental results and scientific interpretation
+## Experimental results and accuracy
 
-FlyCipher has undergone multiple experimental iterations, including:
+FlyCipher has progressed through multiple generations of experiments.
+The results below distinguish training accuracy, representation diagnostics,
+episodic cryptanalysis, and exact plaintext recovery. These metrics are not
+interchangeable.
 
-- Classical cipher baselines.
-- Mushroom Body connectivity extraction.
-- Neural population and compartment analysis.
-- Episodic evaluation.
-- Training and ablation experiments.
-- Zero-support prediction experiments.
-- Candidate forensics and confidence analysis.
-- FlyWire-informed meta-learning experiments.
+### 1. Experimental progression
 
-### Reported zero-support experiment
+| Experiment | Character accuracy | Additional measurements |
+|---|---:|---|
+| V1.1 | 9.00% | Training loss: 3.6052 → 25.1407 |
+| V1.2 | 21.50% | Training loss: 3.1589 → 2.5993 |
+| V3 MB-1.5 KC | 29.77% | Macro accuracy: 28.17% |
+| V3 MB-1.5 MBON | 11.63% | Macro accuracy: 12.92% |
+| V3 MB-1.5 majority baseline | 15.81% | Majority-class comparison |
+| MB-2.8 baseline | 97.82% | Unseen character: 86.90%; unseen mapping: 60.90% |
+| MB-2.8 best refinement | 97.83% | Unseen character: 86.91%; unseen mapping: 61.00% |
+| MB-5.0 validation | 9.965% | Exact recoveries: 0/10 |
 
-A previously reported experimental result reached approximately **98.68% character-level accuracy** under a zero-target-support evaluation condition.
+### 2. MB-1.5: Neural representation diagnostic
 
-Important qualifications:
+The MB-1.5 experiment compared the usefulness of KC and MBON
+representations for predicting ciphertext-symbol identity.
 
-- Zero target support means no target-specific support examples were used for that prediction condition.
-- Character-level accuracy is not equivalent to complete plaintext recovery.
-- The reported experiment did not establish perfect exact-message recovery.
-- The result does not establish that the complete biological fruit fly neural network was responsible for the prediction.
-- It does not establish generalization to every unknown cipher family.
+| Representation | Accuracy | Macro accuracy |
+|---|---:|---:|
+| Majority baseline | 15.81% | — |
+| KC | 29.77% | 28.17% |
+| MBON | 11.63% | 12.92% |
 
-The project treats these results as experimental evidence to investigate, not proof that the research objective has been achieved.
+KC exceeded the majority baseline by 13.96 percentage points.
+KC exceeded MBON by 18.14 percentage points.
 
-### Metrics that matter
+**Interpretation:** This experiment provides evidence that the KC
+representation contained useful information for ciphertext-symbol
+classification. It was not a plaintext decryption experiment and must
+not be reported as cryptanalysis accuracy.
 
-Future results should report multiple independent metrics:
+The measured episode contained 722 positions and 38 ciphertext symbols,
+with 507 training positions and 215 test positions. The split was a
+random stratified position split, so this result should not be interpreted
+as a fully independent cipher-instance generalization test.
 
-| Metric | What it measures |
+### 3. MB-2.8: Episodic cryptanalysis
+
+MB-2.8 was evaluated across 60 training episodes.
+
+| Metric | Baseline | Best refinement |
+|---|---:|---:|
+| Character accuracy | 97.82% | 97.83% |
+| Unseen-character accuracy | 86.90% | 86.91% |
+| Unseen-mapping accuracy | 60.90% | 61.00% |
+| Exact plaintext recovery | 0/60 | 0/60 |
+| Exact query mapping | 0/60 | 0/60 |
+| Bijection validity | 60/60 | 60/60 |
+
+The refinement methods included confidence-selective, punctuation-targeted,
+and combined refinement.
+
+The best refinement produced only a 0.01 percentage-point improvement
+in overall character accuracy over the baseline.
+
+**Key finding:** High character accuracy did not translate into exact
+plaintext recovery. This is an important limitation and a central
+reason to report exact recovery separately.
+
+### 4. MB-5.0: Validation result
+
+The recorded MB-5.0 validation result was:
+
+- Character accuracy: 9.965%.
+- Exact plaintext recoveries: 0/10.
+
+This result demonstrates that a more biologically inspired architecture
+does not automatically outperform simpler approaches. Neural architecture
+and learning mechanisms require rigorous validation.
+
+### 5. Zero-target-support research
+
+A major FlyCipher objective is prediction with zero target-specific
+plaintext support.
+
+The intended evaluation protocol is:
+
+1. Generate predictions without opening target query labels.
+2. Freeze and save predictions.
+3. Open the target truth only after prediction is complete.
+4. Calculate character accuracy and exact plaintext recovery.
+5. Report the number of episodes and the support condition.
+
+A later experiment was reported by the project author to achieve
+approximately 98% accuracy under a 0% target-support condition.
+Its exact percentage, episode count, and exact-recovery count must be
+taken from the corresponding final experiment output before being
+published as a verified numerical result.
+
+Zero target support does not necessarily mean zero prior information:
+training data, language statistics, pretrained components, and other
+learned information must also be documented.
+
+### 6. What the numbers mean
+
+| Metric | Definition |
 |---|---|
-| Character accuracy | Percentage of correctly predicted characters |
-| Exact recovery | Percentage of entire messages recovered perfectly |
-| Zero-support accuracy | Performance without target-specific support |
-| Support sensitivity | Change in performance as support is introduced |
-| Generalization | Performance on unseen cipher instances or families |
-| Calibration | Whether confidence reflects actual correctness |
-| Ablation gain | Contribution of individual neural components |
+| Character accuracy | Correctly predicted characters divided by evaluated characters |
+| Macro accuracy | Average accuracy across classes, giving each class equal weight |
+| Unseen-character accuracy | Accuracy on character cases not represented in the relevant training subset |
+| Unseen-mapping accuracy | Accuracy on mappings not observed in the relevant training subset |
+| Exact plaintext recovery | Number of complete messages recovered perfectly |
+| Zero-target-support accuracy | Accuracy when no target-specific support examples are provided |
+| Bijection validity | Whether a predicted substitution mapping satisfies one-to-one mapping constraints |
 
-A high character-level score can still hide substantial errors in complete-message recovery. Both should be reported.
+A model can achieve high character accuracy while failing to recover
+an entire message exactly. Therefore, exact recovery is an essential
+cryptanalysis metric.
 
----
+### 7. Biological contribution and limitations
+
+FlyCipher uses measured FlyWire KC-to-MBON connectivity as a structural
+source for parts of its architecture. Other mechanisms, including
+KC activity, APL competition, plasticity, recurrent decoding, and DAN
+modulation, have been computationally simulated in the relevant
+experiments rather than directly measured as biological activity.
+
+Consequently, a model's accuracy must not automatically be attributed
+to the complete fruit fly neural network.
+
+Future experiments should isolate the contribution of:
+- Connectome-derived connectivity.
+- KC representations.
+- MBON output computation.
+- DAN-mediated modulation.
+- APL-like competition.
+- Plasticity and recurrent decoding.
+
+### 8. Research conclusion
+
+The experiments show both promising results and important limitations:
+
+- Neural representations can contain useful information for
+  ciphertext-symbol classification.
+- High character accuracy does not guarantee exact decryption.
+- Refinement methods may produce only marginal gains.
+- More biologically inspired complexity does not guarantee better
+  performance.
+- Zero-target-support performance requires strict label isolation.
+- Connectome-derived structure and simulated biological mechanisms
+  must be evaluated separately.
+
+FlyCipher's research objective remains the development of a system
+that can generalize across unfamiliar classical cipher structures,
+with transparent evaluation and measurable biological contribution.
 
 ## Repository structure
 
